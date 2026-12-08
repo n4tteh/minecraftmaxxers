@@ -1,0 +1,23 @@
+{
+  "name": "Restless Legions",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "S0IFbs2M",
+      "slug": "restless-legions",
+      "versionId": "4QA2h3St",
+      "versionNumber": "1.0.1",
+      "filename": "restlesslegions-1.0.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/S0IFbs2M/versions/4QA2h3St/restlesslegions-1.0.1.jar",
+      "sha1": "7e1c5d4338b5b5fd13e8087b9b7b5762becf6c73",
+      "sha512": "4f0464c14e13fbab23295bb4d630c1996ac682ba649bb98cf1b492467262091fa28705e835c71c707e055427a2e2fe15d563df479aae00dd577fc5c670ef6697",
+      "fileSize": 8814
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

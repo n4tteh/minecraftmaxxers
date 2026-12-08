@@ -1,0 +1,23 @@
+{
+  "name": "Simple Nicknames",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "EmdnQtis",
+      "slug": "simple-nicknames",
+      "versionId": "nSROHseE",
+      "versionNumber": "1.21.1-neoforge-0.9.0",
+      "filename": "simplenicknames-1.21.1-neoforge-0.9.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/EmdnQtis/versions/nSROHseE/simplenicknames-1.21.1-neoforge-0.9.0.jar",
+      "sha1": "5d14492e69c290a62e3b42246d7b419e3785bd1d",
+      "sha512": "f7554fd44dc25bcbc13af58149db6d4ee7a6eaea384b731c49f357cdca2a86431de2fa034f4283ab1fc5ee3c5a087c5aec165ca58e9ff12924ace0dee8935a76",
+      "fileSize": 1922329
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

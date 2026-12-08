@@ -1,0 +1,26 @@
+[
+    {
+        "inputs": [
+            "caverns_and_chasms:raw_silver_block"
+        ],
+        "output": "modestmining:raw_silver_block"
+    },
+    {
+        "inputs": [
+            "caverns_and_chasms:silver_block"
+        ],
+        "output": "modestmining:silver_block"
+    },
+    {
+        "inputs": [
+            "caverns_and_chasms:silver_ore"
+        ],
+        "output": "modestmining:silver_ore"
+    },
+    {
+        "inputs": [
+            "caverns_and_chasms:deepslate_silver_ore"
+        ],
+        "output": "modestmining:deepslate_silver_ore"
+    }
+]

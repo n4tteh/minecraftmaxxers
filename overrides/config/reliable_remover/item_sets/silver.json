@@ -1,0 +1,51 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "caverns_and_chasms:raw_silver_block"
+        ],
+        "replace_with": "modestmining:raw_silver_block"
+    },
+    {
+        "action": "remove",
+        "items": [
+            "caverns_and_chasms:silver_block"
+        ],
+        "replace_with": "modestmining:silver_block"
+    },
+    {
+        "action": "remove",
+        "items": [
+            "caverns_and_chasms:silver_ore"
+        ],
+        "replace_with": "modestmining:silver_ore"
+    },
+    {
+        "action": "remove",
+        "items": [
+            "caverns_and_chasms:deepslate_silver_ore"
+        ],
+        "replace_with": "modestmining:deepslate_silver_ore"
+    },
+    {
+        "action": "remove",
+        "items": [
+            "caverns_and_chasms:raw_silver"
+        ],
+        "replace_with": "modestmining:raw_silver"
+    },
+    {
+        "action": "remove",
+        "items": [
+            "caverns_and_chasms:silver_ingot"
+        ],
+        "replace_with": "modestmining:silver_ingot"
+    },
+    {
+        "action": "remove",
+        "items": [
+            "caverns_and_chasms:silver_nugget"
+        ],
+        "replace_with": "modestmining:silver_nugget"
+    }
+]

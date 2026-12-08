@@ -1,0 +1,22 @@
+{
+  "name": "Jaden's Nether Expansion",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1111833",
+      "slug": "jadens-nether-expansion",
+      "versionId": "8707156",
+      "versionNumber": "Jadens-Nether-Expansion-2.4.1",
+      "filename": "Jadens-Nether-Expansion-2.4.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/8707/156/Jadens-Nether-Expansion-2.4.1.jar",
+      "sha1": "ccbf6bce83cb9c73c3160a5395fb898132205117",
+      "fileSize": 21052417
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

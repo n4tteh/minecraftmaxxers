@@ -1,0 +1,24 @@
+{
+  "name": "Lodestone",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "616457",
+      "slug": "lodestone",
+      "versionId": "7264731",
+      "versionNumber": "lodestone-1.21.1-1.8.2.jar",
+      "filename": "lodestone-1.21.1-1.8.2.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/7264/731/lodestone-1.21.1-1.8.2.jar",
+      "sha1": "d1f7c638fac5192e01b1873f27e694a3c262ad11",
+      "fileSize": 818829
+    }
+  },
+  "dependents": [
+    "1111833"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

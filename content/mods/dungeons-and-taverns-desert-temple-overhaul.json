@@ -1,0 +1,23 @@
+{
+  "name": "Dungeons and Taverns Desert Temple Overhaul",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "7JTDDmRT",
+      "slug": "dungeons-and-taverns-desert-temple-overhaul",
+      "versionId": "jwKNecIA",
+      "versionNumber": "v1.2+mod",
+      "filename": "dungeons-and-taverns-desert-temple-replacement-v1.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/7JTDDmRT/versions/jwKNecIA/dungeons-and-taverns-desert-temple-replacement-v1.2.jar",
+      "sha1": "93ed4116568023c8992fa8f81eab871158c797fb",
+      "sha512": "7cf39c892417940f8d4dc4efd9ac4ec42af9e8d4ab443356766898ed1a8d4af76cacb4accb1a2c86da536e97263db366e3270fc83b19a63f46a329812c7a1b5e",
+      "fileSize": 870482
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

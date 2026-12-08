@@ -1,0 +1,23 @@
+{
+  "name": "HLScenery - Terrain & Trees",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "OR9xQCav",
+      "slug": "hlscenery",
+      "versionId": "5mhWeLTu",
+      "versionNumber": "4.3.1",
+      "filename": "larion-neoforge-1.21.1-4.3.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/OR9xQCav/versions/5mhWeLTu/larion-neoforge-1.21.1-4.3.1.jar",
+      "sha1": "237d329e024de83e059a8fc45befa7d1b3886891",
+      "sha512": "3c048605b445742eec83a9ca6eb1d73c3870c62fa50f938fca3b1470b0fc58e315c50dc96e8f3a815a4696d6a3f9b5a80300bc7ddb66e62d0c0262bc3528e119",
+      "fileSize": 77431
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

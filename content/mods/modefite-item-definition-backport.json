@@ -1,0 +1,25 @@
+{
+  "name": "Modefite - Item Definition Backport",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "qjlkcVfy",
+      "slug": "modefite-item-definition-backport",
+      "versionId": "cy8BkRZc",
+      "versionNumber": "1.0.1+1.21.1",
+      "filename": "modefite-neoforge-1.0.1+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/qjlkcVfy/versions/cy8BkRZc/modefite-neoforge-1.0.1%2B1.21.1.jar",
+      "sha1": "05deff142c1c9798c53a3339b6e47a66593479d5",
+      "sha512": "2661fcf6bec97acabd6f513b41c41667d2ccc317002b8131ecb568db0c1bf0ffd6595d02790f4f82d1572c27f3e54e3d902fb87f4edf9cc70229b79c92e569b8",
+      "fileSize": 131591
+    }
+  },
+  "dependents": [
+    "RRsJmoGM"
+  ],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Meek's Stylized Water",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ZEkXtOre",
+      "slug": "meeks-stylized-water",
+      "versionId": "LVgPeQ9j",
+      "versionNumber": "1.0",
+      "filename": "Meek's Stylized Water 1.0.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/ZEkXtOre/versions/LVgPeQ9j/Meek%27s%20Stylized%20Water%201.0.zip",
+      "sha1": "239b0671dc0b98cda6c80635e98ad3e7dcfcdbf3",
+      "sha512": "73a5f2ab617f8c7641e6571534e3092115f3bcfb7cf2d4244440f5629edf89c21f8960407ad35176f66a3d262ff5b6d7cb58ac9bb35822734b0644c67faff0e3",
+      "fileSize": 8022
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

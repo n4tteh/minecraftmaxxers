@@ -1,0 +1,28 @@
+{
+  "name": "Moonlight Lib",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "twkfQtEc",
+      "slug": "moonlight",
+      "versionId": "QApXKOnl",
+      "versionNumber": "1.21.1-3.9.3",
+      "filename": "moonlight-1.21.1-3.9.3-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/twkfQtEc/versions/QApXKOnl/moonlight-1.21.1-3.9.3-neoforge.jar",
+      "sha1": "861af69e68d5dfbf3ea1fd62a36ef96bcfbf3244",
+      "sha512": "913510c30b29ebde574e87ebfd8a280b60458c108d4d79498cddf96797585c53b664cdf39f70c9d97054c51f5401fed57afba1fde376e8cc5c568303713e8187",
+      "fileSize": 2394264
+    }
+  },
+  "dependents": [
+    "6iTJugQR",
+    "eiktJyw1",
+    "fFEIiSDQ",
+    "krskFMfA"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

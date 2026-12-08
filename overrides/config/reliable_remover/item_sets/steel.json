@@ -1,0 +1,20 @@
+{
+    "action": "remove",
+    "items": [
+        "modestmining:steel_knife",
+        "modestmining:steel_ingot",
+        "modestmining:steel_nugget",
+        "modestmining:steel_boots",
+        "modestmining:steel_leggings",
+        "modestmining:steel_chestplate",
+        "modestmining:steel_helmet",
+        "modestmining:steel_javelin",
+        "modestmining:steel_sword",
+        "modestmining:steel_hammer",
+        "modestmining:steel_hoe",
+        "modestmining:steel_axe",
+        "modestmining:steel_pickaxe",
+        "modestmining:steel_shovel",
+        "modestmining:steel_block"
+    ]
+}

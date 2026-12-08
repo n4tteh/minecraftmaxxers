@@ -1,0 +1,23 @@
+{
+  "name": "Luki's Ancient Cities",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "13uF4XO7",
+      "slug": "lukis-ancient-cities",
+      "versionId": "8jJSPQok",
+      "versionNumber": "v1.2+mod",
+      "filename": "lukis-ancient-cities-v1.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/13uF4XO7/versions/8jJSPQok/lukis-ancient-cities-v1.2.jar",
+      "sha1": "2c8c3ae40b48a9a762e1cc51fa6f87e9642d5e6e",
+      "sha512": "b0d78aa27e31045f65ac0bc426ec7cba207918a921ce046e2d078695bf0d9253e7ba7210f4b7d4b91b334288c933d4f46e16905b12fdbb7bc6080de49a71fac9",
+      "fileSize": 2994979
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

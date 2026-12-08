@@ -1,0 +1,23 @@
+{
+  "name": "Modest Magic",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "sWRvoDiO",
+      "slug": "modest-magic",
+      "versionId": "57I5nr5j",
+      "versionNumber": "1.4.2-1.21.1-neoforge",
+      "filename": "modestmagic-neoforge-1.21.1-1.4.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/sWRvoDiO/versions/57I5nr5j/modestmagic-neoforge-1.21.1-1.4.2.jar",
+      "sha1": "b596bd08cab748cefa26fbf86da081a222e6e146",
+      "sha512": "84b0f7ad812adb11a8d681499d5096d1b524aa79a716cff5404afcde6f29b2c9237c3cfacc33088c49f6ca7478bd2fe320813718a75788b896402157f8446930",
+      "fileSize": 430645
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

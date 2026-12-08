@@ -1,0 +1,29 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "spelunkery:depth_gauge",
+            "spelunkery:magnetic_compass",
+            "supplementaries:altimeter",
+            "spelunkery:rope_ladder",
+            "nomansland:miners_gill",
+            "minecraft:wolf_armor",
+            "caverns_and_chasms:impact_potion",
+            "caverns_and_chasms:trail_potion",
+            "caverns_and_chasms:tether_potion"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "nomansland:pebbles"
+        ],
+        "replace_with": "spelunkery:stone_pebble"
+    },
+    {
+        "action": "remove",
+        "patterns": [
+            "/^valhesiastructures:(?!explorers_tent).*/"
+        ]
+    }
+]

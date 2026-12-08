@@ -1,0 +1,27 @@
+{
+  "name": "Blueprint",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "VsM5EDoI",
+      "slug": "blueprint",
+      "versionId": "V8XJpyQM",
+      "versionNumber": "8.2.1",
+      "filename": "blueprint-1.21.1-8.2.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/VsM5EDoI/versions/V8XJpyQM/blueprint-1.21.1-8.2.1.jar",
+      "sha1": "ed8f5dfe26795e0f59f8c9156ca19feb9c7ef370",
+      "sha512": "14a80ef6c6c44a9a577a07d687e851a8cc9486d19d926cbefaacd93b8a16754faa415077e960c804f7318196ec36d401e4ee39b279a63df50e1246392be19402",
+      "fileSize": 1235612
+    }
+  },
+  "dependents": [
+    "A4Xrv60A",
+    "M6tSWZ4N",
+    "tfjmPSbI"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

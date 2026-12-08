@@ -1,0 +1,60 @@
+{
+  "config_version": "2.0.43",
+  "config_datetime": "2026-12-08_16-33-55",
+  "general": {},
+  "structure_namespaces": [],
+  "structures": [
+    {
+      "name": "nova_structures:illager_camp",
+      "blacklisted_biomes": [
+        "minecraft:river"
+      ]
+    },
+    {
+      "name": "valhelsia_structures:big_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "valhelsia_structures:castle",
+      "is_disabled": true
+    },
+    {
+      "name": "valhelsia_structures:castle_ruin",
+      "is_disabled": true
+    },
+    {
+      "name": "valhelsia_structures:deep_spawner_room",
+      "is_disabled": true
+    },
+    {
+      "name": "valhelsia_structures:desert_house",
+      "is_disabled": true
+    },
+    {
+      "name": "valhelsia_structures:forge",
+      "is_disabled": true
+    },
+    {
+      "name": "valhelsia_structures:player_house",
+      "is_disabled": true
+    },
+    {
+      "name": "valhelsia_structures:spawner_dungeon",
+      "is_disabled": true
+    },
+    {
+      "name": "valhelsia_structures:spawner_room",
+      "is_disabled": true
+    },
+    {
+      "name": "valhelsia_structures:tower_ruin",
+      "is_disabled": true
+    },
+    {
+      "name": "valhelsia_structures:witch_hut",
+      "is_disabled": true
+    }
+  ],
+  "structure_sets": [],
+  "structure_template_pools": []
+}

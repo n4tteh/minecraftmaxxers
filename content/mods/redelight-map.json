@@ -1,0 +1,23 @@
+{
+  "name": "Redelight-map",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "1Thvj10Q",
+      "slug": "redelight-map",
+      "versionId": "XZAeApry",
+      "versionNumber": "1.3.0+1.20.5-1.21.1-neoforge",
+      "filename": "redelightmap-1.3.0+1.20.5-1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1Thvj10Q/versions/XZAeApry/redelightmap-1.3.0%2B1.20.5-1.21.1-neoforge.jar",
+      "sha1": "d6abcd0420abd4268fe6eb5f63ddfd6a8a1bffde",
+      "sha512": "c3093ffb95b9e7056881a3daf535420963ca9ccd3d5e8d3075e7d95c32794ad10a6ad9938ea92ba5043644ea5a8215858873c1c709eda7f5e165734facfe624f",
+      "fileSize": 45282
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

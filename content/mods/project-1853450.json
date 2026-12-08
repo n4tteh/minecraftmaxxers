@@ -1,0 +1,22 @@
+{
+  "name": "project-1853450",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1853450",
+      "slug": "project-1853450",
+      "versionId": "10059647",
+      "versionNumber": "AE2 & Addons - Traduction FR v1.0 (1.21.1)",
+      "filename": "AE2-Addons-FR-1.21.1.zip",
+      "downloadUrl": "https://edge.forgecdn.net/files/10059/647/AE2-Addons-FR-1.21.1.zip",
+      "sha1": "7cc9e754c763ec56bee037e74c3e983cf018a317",
+      "fileSize": 4019413
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Elysium API",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1158628",
+      "slug": "elysium-api",
+      "versionId": "8707151",
+      "versionNumber": "ElysiumAPI-1.21.1-2.0.1",
+      "filename": "ElysiumAPI-1.21.1-2.0.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/8707/151/ElysiumAPI-1.21.1-2.0.1.jar",
+      "sha1": "01754addbc1d0607d81fcd37e0605138bec4ceaf",
+      "fileSize": 307526
+    }
+  },
+  "dependents": [
+    "1111833"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

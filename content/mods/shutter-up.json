@@ -1,0 +1,23 @@
+{
+  "name": "Shutter Up!",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "xaH4PQRj",
+      "slug": "shutter-up",
+      "versionId": "TD1eSiAd",
+      "versionNumber": "1.2.1-1.21.1-neoforge",
+      "filename": "shutterup-neoforge-1.21.1-1.2.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/xaH4PQRj/versions/TD1eSiAd/shutterup-neoforge-1.21.1-1.2.1.jar",
+      "sha1": "a63264a3c4af56ae4fb7f09436e7f1e84baf7837",
+      "sha512": "bfa0f4946a4bfd2ce0836a5b2a78b58c672a86305552de7c0d39e01417d421818413fd1c392d02b10455c309ecfc85d2cb9922ba6fc079aad6aa3f94cc14f9c8",
+      "fileSize": 263842
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

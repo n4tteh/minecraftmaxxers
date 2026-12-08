@@ -1,0 +1,23 @@
+{
+  "name": "Immersive Pillagers",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "oFiblXl3",
+      "slug": "immersive-pillagers",
+      "versionId": "9EZu4C0P",
+      "versionNumber": "0.1.5+1.21.1",
+      "filename": "immersive_pillagers-neoforge-0.1.5+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/oFiblXl3/versions/9EZu4C0P/immersive_pillagers-neoforge-0.1.5%2B1.21.1.jar",
+      "sha1": "b3530d0a934f5c6649b1ab90d37738a50431c37f",
+      "sha512": "b5ebb6e16b1847a012b65e65f7c25a38cd84b230f9dd9e8fb3c52365ef51a5e928ef777299cce73e6eba702280448a102976379172e10cdb70d7c10fde95e34c",
+      "fileSize": 771239
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Raised",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "nCQRBEiR",
+      "slug": "raised",
+      "versionId": "utAvUolB",
+      "versionNumber": "NeoForge-1.21.1-6.0.2",
+      "filename": "raised-neoforge-1.21.1-6.0.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/nCQRBEiR/versions/utAvUolB/raised-neoforge-1.21.1-6.0.2.jar",
+      "sha1": "cd4b283d812a0da65258e711172f562809a2914c",
+      "sha512": "9fd63b902a2da3647c0c7b7a795bc633786dbac830cb1de7f9aeb892b64e23eb3b1b7608dd190585992221a88d69a7ff49c0df6f0b50b2896894f4b01ad09882",
+      "fileSize": 142358
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

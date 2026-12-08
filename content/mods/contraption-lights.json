@@ -1,0 +1,23 @@
+{
+  "name": "Contraption Lights (Bi-directional Coloured Dynamic Lights)",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "gUdYw8o3",
+      "slug": "contraption-lights",
+      "versionId": "r2P47GFM",
+      "versionNumber": "1.6.1",
+      "filename": "contraption-lights-neoforge-1.21.1-1.6.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/gUdYw8o3/versions/r2P47GFM/contraption-lights-neoforge-1.21.1-1.6.1.jar",
+      "sha1": "ef946915d7fc0b50cc8c612af89a1d585339fc76",
+      "sha512": "d076db6b326d92c2408de3aac2ce391803e5d8b83df5e92afa752f8c9cfc1ed1e4ee756641b96d149164960e598ae4aba0cab5a59321af9af6595879758294e2",
+      "fileSize": 1008169
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

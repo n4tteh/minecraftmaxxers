@@ -1,0 +1,23 @@
+{
+  "name": "Cider Core",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Fg6qWws8",
+      "slug": "cider-core",
+      "versionId": "s38OpPNe",
+      "versionNumber": "5.1.0+1.21.1",
+      "filename": "spicedcider-5.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Fg6qWws8/versions/s38OpPNe/spicedcider-5.1.0.jar",
+      "sha1": "6a973d7088de8ad21fc4105b588f979f4c27f35a",
+      "sha512": "7b038166579a9d34e1e73c5d51d5e5aee0fcfdb9a6b3ebea5eee87f68825e6c1c114a874300865c6145f5d0c467c57ca5bf14f484af80556b21cf1d4dcf39980",
+      "fileSize": 19837578
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

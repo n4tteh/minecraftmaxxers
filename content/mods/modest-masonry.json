@@ -1,0 +1,23 @@
+{
+  "name": "Modest Masonry",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "VAR0JmNn",
+      "slug": "modest-masonry",
+      "versionId": "CbE7zTs8",
+      "versionNumber": "0.3.0-1.21.1",
+      "filename": "modestmasonry-1.21.1-0.3.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/VAR0JmNn/versions/CbE7zTs8/modestmasonry-1.21.1-0.3.0.jar",
+      "sha1": "9bb8a0e914180c291c9a565892837209953bc06e",
+      "sha512": "ae0fcb7418872b55f373b4c658be9af4f5d3b2eb514e6611cb29dbc57fd9d4cd57788fd980fa2e85f2e723660884fd460de90f1c849aa878ef69bbcac37781e3",
+      "fileSize": 936801
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Create: Coasters Simulated",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "W1ZUfWdr",
+      "slug": "create-coasters-simulated",
+      "versionId": "HQOOL6Do",
+      "versionNumber": "0.1.6",
+      "filename": "simulatedcoasters-0.1.6.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/W1ZUfWdr/versions/HQOOL6Do/simulatedcoasters-0.1.6.jar",
+      "sha1": "6e92311ebe385c8be822e8a9946fb70b9bffef1a",
+      "sha512": "51c110b56bf70a2405db5d3f1bb56e79686e9b0f7e96a5246e37d11c6f29e2cd240567893b380d6f6056c1834edebb9e7638aca1538a09ff9e42c3bef2d7fe79",
+      "fileSize": 1907773
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,13 @@
+{
+    "action": "remove",
+    "items": [
+        "modestmining:flint_spade",
+        "modestmining:flint_mattock",
+        "modestmining:flint_hatchet",
+        "modestmining:flint_hoe",
+        "spelunkery:flint_hammer_and_chisel",
+        "modestmining:flint_hammer",
+        "modestmining:flint_blade",
+        "modestmining:flint_javelin"
+    ]
+}

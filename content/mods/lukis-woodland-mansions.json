@@ -1,0 +1,23 @@
+{
+  "name": "Luki's Woodland Mansions",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "RZN5D3zs",
+      "slug": "lukis-woodland-mansions",
+      "versionId": "1fEmTmPi",
+      "versionNumber": "v1.0+mod",
+      "filename": "lukis-woodland-mansions-v1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/RZN5D3zs/versions/1fEmTmPi/lukis-woodland-mansions-v1.0.jar",
+      "sha1": "10b592fd66a2d347448e9a0e0df48df6f6a1a209",
+      "sha512": "9c51dbd4c6d62ea35d8c5e575f1e86283f11ee96cb505f03960aee076c95ca08c0b2cea3bf2320772bcce7c36d80451d42663b7918efea69711b67e777f2dd66",
+      "fileSize": 1512532
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

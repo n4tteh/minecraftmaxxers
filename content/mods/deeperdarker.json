@@ -1,0 +1,23 @@
+{
+  "name": "Deeper and Darker",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "fnAffV0n",
+      "slug": "deeperdarker",
+      "versionId": "TuD0Zvi3",
+      "versionNumber": "1.4.1-neoforge-1.21.1",
+      "filename": "deeperdarker-neoforge-1.21.1-1.4.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/fnAffV0n/versions/TuD0Zvi3/deeperdarker-neoforge-1.21.1-1.4.1.jar",
+      "sha1": "b6094adde68bd4b909bc75c64901e1f3fb99ad8f",
+      "sha512": "38d8d87878f39a063feb029db17702bedadf7554233ae56db6018c21225b6dff4d4cc31f4b0995254fd488e2a687f3b15bf9647c59dd42b9032791d34316ed0c",
+      "fileSize": 3906057
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

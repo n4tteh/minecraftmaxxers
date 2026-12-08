@@ -1,0 +1,23 @@
+{
+  "name": "Aquamirae",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "k23mNPhZ",
+      "slug": "aquamirae",
+      "versionId": "lKu7coya",
+      "versionNumber": "7.2.13",
+      "filename": "aquamirae-neoforge-1.21.1-7.2.13.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/k23mNPhZ/versions/lKu7coya/aquamirae-neoforge-1.21.1-7.2.13.jar",
+      "sha1": "9ecfe49fcdc9266d4e2d3c6a05b7374ebc5f6f45",
+      "sha512": "90fe46c41a0f44b1cdc64cf59e4000b7e20af3edbde8695b5c1350fe044123f02f6ba1f2b50f435bd1e12c5587a21be3cf77f078060a2029a943f8da6d9f9395",
+      "fileSize": 26105694
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

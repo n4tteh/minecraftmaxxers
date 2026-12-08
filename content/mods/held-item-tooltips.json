@@ -1,0 +1,23 @@
+{
+  "name": "Held Item Tooltips",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "3wWtgZGB",
+      "slug": "held-item-tooltips",
+      "versionId": "GLzG8UbN",
+      "versionNumber": "v21.1.0-1.21.1-NeoForge",
+      "filename": "HeldItemTooltips-v21.1.0-1.21.1-NeoForge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/3wWtgZGB/versions/GLzG8UbN/HeldItemTooltips-v21.1.0-1.21.1-NeoForge.jar",
+      "sha1": "421392120dc8362fb1eba482c206a0ce4c825013",
+      "sha512": "e861bf33f854d97d69cc979b16b3a2c2ff8b7b6942add6883f94b4c0112ee325df5f3a7f78e98eebd5dc801131b0d660b4f103c6f156cd72896727e35d145dde",
+      "fileSize": 74451
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}
