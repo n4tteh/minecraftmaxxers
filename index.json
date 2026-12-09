@@ -481,6 +481,10 @@
       "sha1": "524198b96dc71a6a3b33d85e1dc620be8740d302"
     },
     {
+      "path": "content/mods/skinrestorer.json",
+      "sha1": "17dc116af1a9ff91842ea4213ea163bbb1c1152a"
+    },
+    {
       "path": "content/mods/slime-time.json",
       "sha1": "d1b76d69b8a9b79e37243a247ffcdf45b4a79f96"
     },

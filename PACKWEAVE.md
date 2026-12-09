@@ -1,6 +1,6 @@
 # Minecraftmaxxers
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 124 mods (21 dependencies), 9 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 125 mods (21 dependencies), 9 resource packs, 1 shader
 
 ## Contents
 
@@ -114,6 +114,7 @@
 - [Shutter Up!](https://modrinth.com/project/shutter-up) `1.2.1-1.21.1-neoforge`
 - [Simple Nicknames](https://modrinth.com/project/simple-nicknames) `1.21.1-neoforge-0.9.0`
 - [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.22`
+- [Skin Restorer](https://modrinth.com/project/skinrestorer) `2.11.1+1.21-neoforge`
 - [Slime Time](https://modrinth.com/project/slime-time) `1.2.3+1.21.1-neoforge`
 - [Sneaky Link](https://modrinth.com/project/sneaky-link) `3.0.0`
 - [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.13-neoforge`
