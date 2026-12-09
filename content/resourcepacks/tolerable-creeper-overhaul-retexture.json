@@ -1,0 +1,23 @@
+{
+  "name": "Tolerable Creeper Overhaul Retexture",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "sgRmD9ev",
+      "slug": "tolerable-creeper-overhaul-retexture",
+      "versionId": "I6tVbTvg",
+      "versionNumber": "1",
+      "filename": "tolerable_creeper_overhaul_retexture.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/sgRmD9ev/versions/I6tVbTvg/tolerable_creeper_overhaul_retexture.zip",
+      "sha1": "98a071eb20f2b3bd97862a92355035a20ef513b8",
+      "sha512": "fb1ee27ef422f2ee4720174d960040ad515d6ebefca896ba140760b703e8328d55cab07b3bf5746386968464b1f98840fb185cc7c22445bf81a40d8bf709bd03",
+      "fileSize": 173845
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

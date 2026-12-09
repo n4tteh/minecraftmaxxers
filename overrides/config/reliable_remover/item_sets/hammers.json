@@ -1,0 +1,17 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "spelunkery:obsidian_hammer_and_chisel",
+            "modestmining:wooden_hammer",
+            "modestmining:stone_hammer",
+            "modestmining:iron_hammer",
+            "modestmining:golden_hammer",
+            "modestmining:diamond_hammer",
+            "modestmining:netherite_hammer",
+            "modestmining:prismarite_hammer",
+            "modestmining:valkyrium_hammer",
+            "manual_labour:flint_hammer"
+        ]
+    }
+]

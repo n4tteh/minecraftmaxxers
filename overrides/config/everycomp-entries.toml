@@ -55,6 +55,9 @@
 			bloom = true
 			echo = true
 
+		[types.wood_type.newworld]
+			fir = true
+
 		[types.leaves_type.minecraft]
 			pale_oak = true
 			red_poplar = true
@@ -89,6 +92,9 @@
 		[types.leaves_type.deeperdarker]
 			echo = true
 
+		[types.leaves_type.newworld]
+			fir = true
+
 		[entries.wood_type.farmersdelight]
 			cabinet = true
 
@@ -122,19 +128,19 @@
 		[entries.wood_type.another_furniture]
 			flower_box = true
 			shelf = true
-			shutter = true
+			shutter = false
 			bench = true
 			table = true
-			drawer = true
+			drawer = false
 			chair = true
 
 		[entries.wood_type.shutterup]
 			shutter = true
 
 		[entries.wood_type.valhelsia_structures]
-			bundled_stripped_posts = true
-			stripped_post = true
-			cut_post = true
-			bundled_posts = true
-			post = true
-			cut_stripped_post = true
+			bundled_stripped_posts = false
+			stripped_post = false
+			cut_post = false
+			bundled_posts = false
+			post = false
+			cut_stripped_post = false

@@ -1,0 +1,50 @@
+[
+    {
+        "inputs": [
+            "minecraft:copper_chain"
+        ],
+        "output": "caverns_and_chasms:copper_chain"
+    },
+    {
+        "inputs": [
+            "minecraft:exposed_copper_chain"
+        ],
+        "output": "caverns_and_chasms:exposed_copper_chain"
+    },
+    {
+        "inputs": [
+            "minecraft:weathered_copper_chain"
+        ],
+        "output": "caverns_and_chasms:weathered_copper_chain"
+    },
+    {
+        "inputs": [
+            "minecraft:oxidized_copper_chain"
+        ],
+        "output": "caverns_and_chasms:oxidized_copper_chain"
+    },
+    {
+        "inputs": [
+            "minecraft:waxed_copper_chain"
+        ],
+        "output": "caverns_and_chasms:waxed_copper_chain"
+    },
+    {
+        "inputs": [
+            "minecraft:waxed_exposed_copper_chain"
+        ],
+        "output": "caverns_and_chasms:waxed_exposed_copper_chain"
+    },
+    {
+        "inputs": [
+            "minecraft:waxed_weathered_copper_chain"
+        ],
+        "output": "caverns_and_chasms:waxed_weathered_copper_chain"
+    },
+    {
+        "inputs": [
+            "minecraft:waxed_oxidized_copper_chain"
+        ],
+        "output": "caverns_and_chasms:waxed_oxidized_copper_chain"
+    }
+]

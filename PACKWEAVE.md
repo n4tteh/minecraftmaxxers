@@ -1,11 +1,12 @@
 # Minecraftmaxxers
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 119 mods (21 dependencies), 8 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 124 mods (21 dependencies), 9 resource packs, 1 shader
 
 ## Contents
 
 - [(Bee's) Serified Font](https://modrinth.com/project/serified-font) `1.2`
 - [Abundant Atmosphere](https://modrinth.com/project/abundant-atmosphere) `1.21.1-2.0.0-beta2.1`
+- [All Tutta's Needs](https://modrinth.com/project/alltuttasneeds) `3.4.0`
 - [Alternate Current](https://modrinth.com/project/alternate-current) `neoforge-mc1.21-1.9.0`
 - [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.5`
 - [Another Furniture](https://modrinth.com/project/another-furniture) `4.0.3`
@@ -20,15 +21,16 @@
 - [Carry On](https://modrinth.com/project/carry-on) `2.2.6`
 - [Caverns & Chasms](https://modrinth.com/project/caverns-and-chasms) `3.0.1`
 - [Cider Core](https://modrinth.com/project/cider-core) `5.1.0+1.21.1`
-- [Cirrus](https://modrinth.com/project/cirrus) `1.4.2`
+- [Cirrus](https://modrinth.com/project/cirrus) `1.4.3`
 - [Cloth Config API](https://modrinth.com/project/cloth-config) `15.0.140+neoforge`
-- [Clutter No More](https://modrinth.com/project/clutternomore) `3.1.4+1.21.1-neoforge`
+- [Clutter No More](https://modrinth.com/project/clutternomore) `3.1.5+1.21.1-neoforge`
 - [Combat Nouveau](https://modrinth.com/project/combat-nouveau) `v21.1.2-1.21.1-NeoForge`
 - [Comfortable Campfires](https://modrinth.com/project/comfortable-campfires) `2.0.1+1.21.1-neoforge`
 - [Concurrent Chunk Management Engine (NeoForge)](https://modrinth.com/project/c2me-neoforge) `0.4.0-alpha.0.124+1.21.1`
 - [Contraption Lights (Bi-directional Coloured Dynamic Lights)](https://modrinth.com/project/contraption-lights) `1.6.1`
 - [Create Aeronautics](https://modrinth.com/project/create-aeronautics) `1.3.3+mc1.21.1`
 - [Create: Coasters Simulated](https://modrinth.com/project/create-coasters-simulated) `0.1.6`
+- [Curios API](https://modrinth.com/project/curios) `9.6.1+1.21.1`
 - [Deeper and Darker](https://modrinth.com/project/deeperdarker) `1.4.1-neoforge-1.21.1`
 - [Dungeons and Taverns](https://modrinth.com/project/dungeons-and-taverns) `v4.4.4+mod`
 - [Dungeons and Taverns Desert Temple Overhaul](https://modrinth.com/project/dungeons-and-taverns-desert-temple-overhaul) `v1.2+mod`
@@ -39,7 +41,7 @@
 - [Dungeons Dimensions: Nether](https://modrinth.com/project/dungeons-dimensions-nether) `1.3.3`
 - [Easy Anvils](https://modrinth.com/project/easy-anvils) `v21.1.0-1.21.1-NeoForge`
 - [EMI](https://modrinth.com/project/emi) `1.1.24+1.21.1+neoforge`
-- [Entity Culling](https://modrinth.com/project/entityculling) `1.12.2`
+- [Entity Culling](https://modrinth.com/project/entityculling) `1.12.3`
 - [Entity Pin Cushions](https://modrinth.com/project/entity-pin-cushions) `1.0`
 - [Etched](https://modrinth.com/project/etched) `5.1.0`
 - [Every Compat (Wood Good)](https://modrinth.com/project/every-compat) `1.21-2.11.64`
@@ -87,6 +89,7 @@
 - [Modulation](https://modrinth.com/project/modulation) `4.5.1+1.21.1-neoforge`
 - [More Culling](https://modrinth.com/project/moreculling) `1.0.11`
 - [Nethermore](https://modrinth.com/project/nethermore) `1.2.0`
+- [NewWorld](https://modrinth.com/project/new_world) `1.7.3`
 - [Nirvana](https://modrinth.com/project/nirvana-mod) `2.0.11`
 - [NoFun DnT](https://modrinth.com/project/nofun-dnt) `1.1+mod`
 - [Offgrid](https://modrinth.com/project/offgrid) `1.0.7+1.21.1-neoforge`
@@ -95,6 +98,7 @@
 - [Particle Rain](https://modrinth.com/project/particle-rain) `v4.0.4+1.21.1-neoforge`
 - [Particular ✨ Reforged](https://modrinth.com/project/particular-reforged) `1.6.2`
 - [Pet Cemetery](https://modrinth.com/project/pet-cemetery) `3.0.1`
+- [playerAnimator](https://modrinth.com/project/playeranimator) `2.0.4+1.21.1-forge`
 - [project-1853450](https://www.curseforge.com/projects/1853450) `AE2 & Addons - Traduction FR v1.0 (1.21.1)`
 - [quick pack](https://modrinth.com/project/quick-pack) `neoforge-1.5.2+1.21.1`
 - [Raised](https://modrinth.com/project/raised) `NeoForge-1.21.1-6.0.2`
@@ -120,6 +124,8 @@
 - [Subtle Name Tags](https://modrinth.com/project/subtle-name-tags) `0.3`
 - [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-4.1.4`
 - [Teal Lib](https://modrinth.com/project/teallib) `1.3.teal`
+- [Tolerable Creeper Overhaul Retexture](https://modrinth.com/project/tolerable-creeper-overhaul-retexture) `1`
+- [Tolerable Creepers](https://modrinth.com/project/tolerable-creepers) `2.3.0-1.21.1-neoforge`
 - [Tree Physics](https://modrinth.com/project/tree-physics) `neoforge-2.4`
 - [True Darkness Biomes](https://modrinth.com/project/true-darkness-biomes) `1.2.1`
 - [TT20 (TPS Fixer)](https://modrinth.com/project/tt20) `0.9.3`

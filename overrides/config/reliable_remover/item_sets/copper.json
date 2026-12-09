@@ -1,0 +1,47 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "minecraft:copper_bars",
+            "minecraft:copper_chain",
+            "minecraft:weathered_copper_bars",
+            "minecraft:weathered_copper_chain",
+            "minecraft:exposed_copper_bars",
+            "minecraft:waxed_exposed_copper_bars",
+            "minecraft:waxed_weathered_copper_chain",
+            "minecraft:waxed_weathered_copper_bars",
+            "minecraft:waxed_copper_chain",
+            "minecraft:waxed_copper_bars",
+            "minecraft:oxidized_copper_chain",
+            "minecraft:oxidized_copper_bars",
+            "minecraft:exposed_copper_chain",
+            "minecraft:waxed_exposed_copper_chain",
+            "minecraft:waxed_oxidized_copper_bars",
+            "minecraft:waxed_oxidized_copper_chain",
+            "minecraft:copper_lantern",
+            "minecraft:exposed_copper_lantern",
+            "minecraft:weathered_copper_lantern",
+            "minecraft:oxidized_copper_lantern",
+            "minecraft:waxed_copper_lantern",
+            "minecraft:waxed_exposed_copper_lantern",
+            "minecraft:waxed_weathered_copper_lantern",
+            "minecraft:waxed_oxidized_copper_lantern"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "caverns_and_chasms:copper_hoe",
+            "caverns_and_chasms:copper_axe",
+            "caverns_and_chasms:copper_pickaxe",
+            "caverns_and_chasms:copper_shovel",
+            "caverns_and_chasms:copper_boots",
+            "caverns_and_chasms:copper_leggings",
+            "caverns_and_chasms:copper_chestplate",
+            "caverns_and_chasms:copper_helmet",
+            "caverns_and_chasms:copper_sword",
+            "caverns_and_chasms:copper_horse_armor",
+            "caverns_and_chasms:copper_golem_spawn_egg"
+        ]
+    }
+]

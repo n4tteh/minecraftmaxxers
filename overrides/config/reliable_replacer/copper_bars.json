@@ -1,0 +1,50 @@
+[
+    {
+        "inputs": [
+            "minecraft:copper_bars"
+        ],
+        "output": "caverns_and_chasms:copper_bars"
+    },
+    {
+        "inputs": [
+            "minecraft:exposed_copper_bars"
+        ],
+        "output": "caverns_and_chasms:exposed_copper_bars"
+    },
+    {
+        "inputs": [
+            "minecraft:weathered_copper_bars"
+        ],
+        "output": "caverns_and_chasms:weathered_copper_bars"
+    },
+    {
+        "inputs": [
+            "minecraft:oxidized_copper_bars"
+        ],
+        "output": "caverns_and_chasms:oxidized_copper_bars"
+    },
+    {
+        "inputs": [
+            "minecraft:waxed_copper_bars"
+        ],
+        "output": "caverns_and_chasms:waxed_copper_bars"
+    },
+    {
+        "inputs": [
+            "minecraft:waxed_exposed_copper_bars"
+        ],
+        "output": "caverns_and_chasms:waxed_exposed_copper_bars"
+    },
+    {
+        "inputs": [
+            "minecraft:waxed_weathered_copper_bars"
+        ],
+        "output": "caverns_and_chasms:waxed_weathered_copper_bars"
+    },
+    {
+        "inputs": [
+            "minecraft:waxed_oxidized_copper_bars"
+        ],
+        "output": "caverns_and_chasms:waxed_oxidized_copper_bars"
+    }
+]
