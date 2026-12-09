@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","mod_resources","netherexp:jne_retextures","moonlight:merged_pack","file/JavaUI.zip","file/Farcr\u0027s Re-Crafted V2.28.1.zip","file/Farcr\u0027s Re-Create 1.6.zip","file/Farcr\u0027s Better Dirt V1.2.zip","file/Farcrs Better Dirt - Modded Compat.zip","file/Something\u0027s GUI v0.4","file/Meek\u0027s Stylized Water 1.0.zip","file/Blocky-Leaves-1.0.0.zip","file/Serified Font v1.2.zip","generated/fragmentum_layer"]
+resourcePacks:["vanilla","fabric","mod_resources","netherexp:jne_retextures","moonlight:merged_pack","file/JavaUI.zip","file/Farcr\u0027s Re-Crafted V2.28.1.zip","file/Farcr\u0027s Re-Create 1.6.zip","file/Farcr\u0027s Better Dirt V1.2.zip","file/Farcrs Better Dirt - Modded Compat.zip","file/Something\u0027s GUI v0.4","file/Meek\u0027s Stylized Water 1.0.zip","file/Blocky-Leaves-1.0.0.zip","file/Serified Font v1.2.zip","generated/fragmentum_layer","file/tolerable_creeper_overhaul_retexture.zip"]
 incompatibleResourcePacks:["file/Farcrs Better Dirt - Modded Compat.zip","file/Something\u0027s GUI v0.4"]
 lastServer:
 lang:en_us
