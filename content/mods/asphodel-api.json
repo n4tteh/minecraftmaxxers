@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "ZLBHdIxU",
       "slug": "asphodel-api",
-      "versionId": "4LBSnhrb",
-      "versionNumber": "1.4.3+1.21.1-neoforge",
-      "filename": "asphodel_api-1.4.3+1.21.1-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/4LBSnhrb/asphodel_api-1.4.3%2B1.21.1-neoforge.jar",
-      "sha1": "d4680c75bf1f6bfdf058898e2e744286bf5ba103",
-      "sha512": "69d6fea469303417dda5830d93fa31a31e03270e74431849023bc23651a73ea0a9f93d1698252b746d64cb340f031648e530ec5a5f9fdea3dd32e8de16666d33",
-      "fileSize": 438980
+      "versionId": "KYLjBbZ2",
+      "versionNumber": "1.4.5+1.21.1-neoforge",
+      "filename": "asphodel_api-1.4.5+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/KYLjBbZ2/asphodel_api-1.4.5%2B1.21.1-neoforge.jar",
+      "sha1": "099d4cc6630c69da11e18067c27892157ab55714",
+      "sha512": "05a1e061873107843a8351307d6813b27780796983ea7cc4f811794f2416494cb640ee12d904274df39711c431b823a2c716bdb55cffa91064313cbe827af2df",
+      "fileSize": 442372
     }
   },
   "dependents": [

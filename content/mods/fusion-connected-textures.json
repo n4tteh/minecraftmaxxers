@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "p19vrgc2",
       "slug": "fusion-connected-textures",
-      "versionId": "bMsje0Q7",
-      "versionNumber": "1.3.17-neoforge-mc1.21.1",
-      "filename": "fusion-1.3.17-neoforge-mc1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/p19vrgc2/versions/bMsje0Q7/fusion-1.3.17-neoforge-mc1.21.1.jar",
-      "sha1": "bb9e84e5ba3effadc7f58ae7480ef1cf7f6d0ff8",
-      "sha512": "1d7d353816c092b6eab640dc63c7a52615a71572cfecde593d3790b0b47160008b938f50955ff4308fceee67308badcdd215aa8936a1cf2388db0dec9015c986",
-      "fileSize": 949827
+      "versionId": "OrZdS3zr",
+      "versionNumber": "1.3.18-neoforge-mc1.21.1",
+      "filename": "fusion-1.3.18-neoforge-mc1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/p19vrgc2/versions/OrZdS3zr/fusion-1.3.18-neoforge-mc1.21.1.jar",
+      "sha1": "ffe20b476d65a70361e31f7a7972c395f9adfd3c",
+      "sha512": "54bedbc95d05cd7b6484c9debe837d5f17d7ac3c75c94eeaf0302285e668474cd9aa8f43126caaf6b99b10a441c797378bb60b54e3fe89d6ca9a5d2cf8491fcc",
+      "fileSize": 950132
     }
   },
   "dependents": [

@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "fFEIiSDQ",
       "slug": "supplementaries",
-      "versionId": "JuYIXjpy",
-      "versionNumber": "1.21.1-4.1.4",
-      "filename": "supplementaries-1.21.1-4.1.4-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/JuYIXjpy/supplementaries-1.21.1-4.1.4-neoforge.jar",
-      "sha1": "61932662ec2d95634a7685543a58b2cc99125e11",
-      "sha512": "13bee8c952bdcd3ad646da308b0b919be4bb35e19e33481cb9281d67279e63a638213a7064c0528709e4aceec2dea197ea360f0b4b83702e65b28f597bee7e96",
-      "fileSize": 13944698
+      "versionId": "GwU2U74d",
+      "versionNumber": "1.21.1-4.1.7",
+      "filename": "supplementaries-1.21.1-4.1.7-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/GwU2U74d/supplementaries-1.21.1-4.1.7-neoforge.jar",
+      "sha1": "d83da9f46b2125f6ebb9a9161db25e674b29e54c",
+      "sha512": "71f8ff9daaa5f7e260802999b6463c47fb34d024ebd2be4052e1fc0af82b989ebec3c2b92d14cf3f50cdeb1e1f75e2621840db2c6f64373455af8058faf789f2",
+      "fileSize": 13947648
     }
   },
   "dependents": [],

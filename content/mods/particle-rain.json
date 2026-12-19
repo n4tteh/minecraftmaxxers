@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "nrikgvxm",
       "slug": "particle-rain",
-      "versionId": "DW2m22Qi",
-      "versionNumber": "v4.0.4+1.21.1-neoforge",
-      "filename": "particlerain-4.0.4+1.21.1-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/nrikgvxm/versions/DW2m22Qi/particlerain-4.0.4%2B1.21.1-neoforge.jar",
-      "sha1": "0a8c52eea34e3bf9edcc7b2b03d1f8a100cb71be",
-      "sha512": "0e3ba8f5f83904ff8979d8d69f8e5be0eef340b6d1e326762ec9ab933c088ab63ef3b88117dc1023000ade11e9ad23d84390e3840b08519bb20638c131b08151",
-      "fileSize": 626707
+      "versionId": "fUkofi3G",
+      "versionNumber": "v4.0.5+1.21.1-neoforge",
+      "filename": "particlerain-4.0.5+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/nrikgvxm/versions/fUkofi3G/particlerain-4.0.5%2B1.21.1-neoforge.jar",
+      "sha1": "4d2063c6128353f4b4d21cf6bfe2e46808a0f781",
+      "sha512": "46ed00ab13c5db66ed02105fa3a63bde67dcf12be5ff6810fd0c16915224f1c0db8b10992743ef64ee41782db88686c059934382f5cfaa674afaf479b44e9dfc",
+      "fileSize": 626924
     }
   },
   "dependents": [],

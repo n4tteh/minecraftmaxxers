@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "s4OWxYQQ",
       "slug": "irons-spells-n-spellbooks",
-      "versionId": "Gzh2DpBL",
-      "versionNumber": "1.21.1-3.16.4",
-      "filename": "irons_spellbooks-1.21.1-3.16.4.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/Gzh2DpBL/irons_spellbooks-1.21.1-3.16.4.jar",
-      "sha1": "6a3758ab1861176cebe5fb0b3b536a0b3f678213",
-      "sha512": "05309957ea3fee35c337b001b8a6d9d457a2d299f1c36ab376de18fae10a8d7ae61688b0a746ddde15667bab532627999e7c8ae140f23e9af721c4a0e642d957",
-      "fileSize": 13900016
+      "versionId": "ZRR0xe46",
+      "versionNumber": "1.21.1-3.16.5",
+      "filename": "irons_spellbooks-1.21.1-3.16.5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/ZRR0xe46/irons_spellbooks-1.21.1-3.16.5.jar",
+      "sha1": "c64909cff66a7ed2ea5e932ca5e65d6cdcf6ad6c",
+      "sha512": "fc8eb198ee072765719ad520a45324ebc35df22b6323d689ae814a033953dd7ed378da713605fc698ac2962cead56f58f3bf5d0e1f0e86604c6fa429fdb7ffec",
+      "fileSize": 14079219
     }
   },
   "dependents": [

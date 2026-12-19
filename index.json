@@ -14,7 +14,7 @@
     },
     {
       "path": "content/mods/amendments.json",
-      "sha1": "dc6df3bf4a66c46ce4781b9d514494f831ee27e6"
+      "sha1": "fb84bc50a4e08f925d9aa89e69d2e8660b5b2709"
     },
     {
       "path": "content/mods/another-furniture.json",
@@ -30,7 +30,7 @@
     },
     {
       "path": "content/mods/asphodel-api.json",
-      "sha1": "a49747ba2541de79d7af75f96c755bdd909e8cab"
+      "sha1": "338367bcf85c7f1da8109f7b1f55daf4dc9585af"
     },
     {
       "path": "content/mods/better-advanced-tooltips.json",
@@ -38,7 +38,7 @@
     },
     {
       "path": "content/mods/better-cloud-shadows.json",
-      "sha1": "ca029e564e5e67ad199de8a11c9bec216f929f37"
+      "sha1": "688cf8d574ca22bec97b968ce279bfec398a4461"
     },
     {
       "path": "content/mods/betterdays.json",
@@ -54,7 +54,7 @@
     },
     {
       "path": "content/mods/blueprint.json",
-      "sha1": "feeb64dec726f2bf44a592f361920f85249f6f42"
+      "sha1": "3e0c218ba699475923599d73b15ddcb431482d51"
     },
     {
       "path": "content/mods/bossesrise.json",
@@ -70,11 +70,11 @@
     },
     {
       "path": "content/mods/caverns-and-chasms.json",
-      "sha1": "82f508b9dac92201b375151d8cd27b6256a3aafc"
+      "sha1": "ae0df6fa52a58512bc46f5266c59eab94033892f"
     },
     {
       "path": "content/mods/cider-core.json",
-      "sha1": "ad2b09c8a1a3d2d31b5498d66ccf5390f6d3f962"
+      "sha1": "01f32d604c6aaa64b249802b069afd7646292bc6"
     },
     {
       "path": "content/mods/cirrus.json",
@@ -82,15 +82,15 @@
     },
     {
       "path": "content/mods/cloth-config.json",
-      "sha1": "ebebe27666d6811cc588e5af3abde16210e5e63d"
+      "sha1": "43fb04959eb56e184fede34525df38706db5204b"
     },
     {
       "path": "content/mods/clutternomore.json",
-      "sha1": "4f58f83d84a95a41a522c9a5e1f9ce11a4bb817c"
+      "sha1": "19d1cdbb44f52d902ea8fe2bc2ed98f3c507c30f"
     },
     {
       "path": "content/mods/collective.json",
-      "sha1": "d0c986b65be04c5b272613195ab2524d806be79f"
+      "sha1": "496ec9716fb6994c670ef716b363e7108b199226"
     },
     {
       "path": "content/mods/combat-nouveau.json",
@@ -102,7 +102,7 @@
     },
     {
       "path": "content/mods/contraption-lights.json",
-      "sha1": "cf8340bb1f03aa0a711fd7b0b454a4dd9d74112c"
+      "sha1": "a43cdb08fb681ce6a92ab124a1ff3cdb283245bc"
     },
     {
       "path": "content/mods/create-aeronautics.json",
@@ -118,7 +118,7 @@
     },
     {
       "path": "content/mods/curios.json",
-      "sha1": "e94fa280785753b98bcab1c7405f752ec46ee64a"
+      "sha1": "813d9f6eeee484384a63a9f6fffa2c085df661a2"
     },
     {
       "path": "content/mods/deeperdarker.json",
@@ -189,6 +189,10 @@
       "sha1": "d376d86db0cd3ab373f2b64ec6b84b115ff02b4c"
     },
     {
+      "path": "content/mods/farlands-nostalgia.json",
+      "sha1": "3f3ad3bc61fdac2350cb02d85a0a5f2a5c2622f9"
+    },
+    {
       "path": "content/mods/farmers-delight.json",
       "sha1": "1a2f4f5119ab12d3c4c9216d4d98926c4d3a4cc3"
     },
@@ -202,7 +206,7 @@
     },
     {
       "path": "content/mods/field-guide.json",
-      "sha1": "6ceac05abd913f2ddb49ba90e0e3311447a6c308"
+      "sha1": "412b95460b4f5f0c8b9372de9360d6157ae1ec13"
     },
     {
       "path": "content/mods/forgified-fabric-api.json",
@@ -214,7 +218,7 @@
     },
     {
       "path": "content/mods/fusion-connected-textures.json",
-      "sha1": "6e9a3b56ad9ba87b6952f0dd289052b0f0818a3d"
+      "sha1": "8ead9e8fb225fc1a8ca162582e336a03d0601dfd"
     },
     {
       "path": "content/mods/fzzy-config.json",
@@ -222,7 +226,7 @@
     },
     {
       "path": "content/mods/geckolib.json",
-      "sha1": "03167527e8e8e9f79fecdb9cb1f37e56028a78a0"
+      "sha1": "54f3ddaac1290b2ec97773c18dcba9bde1d3341d"
     },
     {
       "path": "content/mods/held-item-tooltips.json",
@@ -266,7 +270,7 @@
     },
     {
       "path": "content/mods/irons-lib.json",
-      "sha1": "c409997e5da4c3626e6d41a54ddde0fb0d6d0993"
+      "sha1": "34b5eca2e07f08ccca9d9610fa4aff75ee6780a0"
     },
     {
       "path": "content/mods/irons-spells-n-spellbooks-restricitons.json",
@@ -274,7 +278,7 @@
     },
     {
       "path": "content/mods/irons-spells-n-spellbooks.json",
-      "sha1": "e0ef927c8c81c66872285110dd4bec719fd69d30"
+      "sha1": "101abd0235c484b2711952487ddd8fece9860541"
     },
     {
       "path": "content/mods/item-descriptions.json",
@@ -282,7 +286,7 @@
     },
     {
       "path": "content/mods/ixeris.json",
-      "sha1": "860cf4422093bdd660394e82051d436cd70cf808"
+      "sha1": "3c788dbc0fe4110eac1da867003494e57b97ba68"
     },
     {
       "path": "content/mods/jadens-nether-expansion.json",
@@ -326,7 +330,7 @@
     },
     {
       "path": "content/mods/manual-labour.json",
-      "sha1": "a94e6fa0a866c86055a9d4248f6af586ab3c5fb5"
+      "sha1": "27dbbed06c3c530ebceffe5a345869f143c5fb32"
     },
     {
       "path": "content/mods/modefite-item-definition-backport.json",
@@ -350,11 +354,11 @@
     },
     {
       "path": "content/mods/modulation.json",
-      "sha1": "59940c5d9389e8dd1f9863815831fd6444e9bad2"
+      "sha1": "6040365148a9a307af88dcf1e12facc995332068"
     },
     {
       "path": "content/mods/moonlight.json",
-      "sha1": "b39aba9fd0d6256e222612b7056b6983c579e928"
+      "sha1": "5db50e28d3eebe5c55332ab214592d4c9404c479"
     },
     {
       "path": "content/mods/moreculling.json",
@@ -366,7 +370,7 @@
     },
     {
       "path": "content/mods/new_world.json",
-      "sha1": "9d06cf78ca2929b1a8e3d1c08596af9a8a79fb9a"
+      "sha1": "a29597b8811dca2c3255d182ff0edc9b392cd06d"
     },
     {
       "path": "content/mods/nirvana-mod.json",
@@ -390,11 +394,11 @@
     },
     {
       "path": "content/mods/particle-rain.json",
-      "sha1": "009ea17ff42a2eee9e194492ee10f79a96d01630"
+      "sha1": "db9559afd38513ade97f2c970defaa3f4fc756d7"
     },
     {
       "path": "content/mods/particular-reforged.json",
-      "sha1": "fceb89498c822254f4a1eaf13824c207b10b8552"
+      "sha1": "6d30eb905fdf9142e550034c34115797dcce4474"
     },
     {
       "path": "content/mods/pet-cemetery.json",
@@ -406,7 +410,7 @@
     },
     {
       "path": "content/mods/playeranimator.json",
-      "sha1": "8905ff57e53f15e715eec94b30182ecce7fa6b52"
+      "sha1": "7ee3a2826bcb850807118d002cf0678aa1d2ccde"
     },
     {
       "path": "content/mods/project-1853450.json",
@@ -422,11 +426,11 @@
     },
     {
       "path": "content/mods/raised.json",
-      "sha1": "a12e8d9c9f1ad1bd44e6c09963d55bde2c8f4a97"
+      "sha1": "e5cabeb558087b2bd9a1e6c5ea640031d152ff4b"
     },
     {
       "path": "content/mods/reconnectible-chains.json",
-      "sha1": "043ffb7edf1d0fde1a825ba4d5a22be53148cef7"
+      "sha1": "a77746f3f3d3b840c953a1459b6919dbb51a5638"
     },
     {
       "path": "content/mods/redelight-map.json",
@@ -442,19 +446,19 @@
     },
     {
       "path": "content/mods/reliable-emi.json",
-      "sha1": "1a23a659b2abe8911004aa46c08011c893849c3a"
+      "sha1": "4b461579f26e99dadce6eb0c939f63b6f31784e2"
     },
     {
       "path": "content/mods/reliable-recipes.json",
-      "sha1": "3e6993cdedf4a2ab543fcc3f6d3c510b05362c5e"
+      "sha1": "a78f15d2199628ffe2736cf62fd59c3e67e2bc88"
     },
     {
       "path": "content/mods/reliable-remover.json",
-      "sha1": "5ef9c918b0aa3790e7af07498835364313ccf3c6"
+      "sha1": "dbfb4de30df91dc0a223039bbb06853a3c4e01ad"
     },
     {
       "path": "content/mods/reliable-replacer.json",
-      "sha1": "0d4e1818c6b1042b43d4503363b049fab79dffeb"
+      "sha1": "fa6ad646af762a99c91ff7bb1cab9b8aa3286c05"
     },
     {
       "path": "content/mods/restless-legions.json",
@@ -470,11 +474,11 @@
     },
     {
       "path": "content/mods/shutter-up.json",
-      "sha1": "4a6875706c32ab1d9e6cfb1c5ed668b3bd36dce0"
+      "sha1": "54e8233a2d65966163b6def9fec7c2c77383ad1d"
     },
     {
       "path": "content/mods/simple-nicknames.json",
-      "sha1": "e10276c4e19ebf74ce9a3a3525cd01abc928f1b8"
+      "sha1": "51f5d6721c8d734437f58a198dd8dae19e62a5d0"
     },
     {
       "path": "content/mods/simple-voice-chat.json",
@@ -494,7 +498,7 @@
     },
     {
       "path": "content/mods/sodium.json",
-      "sha1": "01a99c6374c32b118fda79c207c7f3c69cef5d5c"
+      "sha1": "66222e54c8362619039a768f8c90bfa8c8e62265"
     },
     {
       "path": "content/mods/spawn-mod.json",
@@ -506,7 +510,7 @@
     },
     {
       "path": "content/mods/stormies-spiders.json",
-      "sha1": "5c8bee3f665ee3cd6b555c7200047e85c7f2f277"
+      "sha1": "c5fa460f38370f0c055c093e98c10d5a491dc457"
     },
     {
       "path": "content/mods/structurify.json",
@@ -518,7 +522,7 @@
     },
     {
       "path": "content/mods/supplementaries.json",
-      "sha1": "86d7fa17b835591fb1c374b56ab4159edd48e1a7"
+      "sha1": "6f74e2c4a2d8982e1b63b2c4f67d22f974833396"
     },
     {
       "path": "content/mods/teallib.json",
@@ -554,11 +558,11 @@
     },
     {
       "path": "content/mods/veil-bonk.json",
-      "sha1": "53a69b702ecc95583aeb5c8814498c6c91c9e0e5"
+      "sha1": "0e1725700382cef56f96a208429bde13ac7a23be"
     },
     {
       "path": "content/mods/veil.json",
-      "sha1": "03e7041281e25c17f96bcdfb98f843eadaca5761"
+      "sha1": "5f81ff67cd567dd17cb58b3a29f1ac6ef41eea3b"
     },
     {
       "path": "content/mods/voxy.json",
@@ -566,11 +570,11 @@
     },
     {
       "path": "content/mods/wakes-reforged.json",
-      "sha1": "b41bccee9caa9930622aab5f9ab2edf51023e4cf"
+      "sha1": "a31043eaa3fc7337e7c516104b58a5253ad6bf86"
     },
     {
       "path": "content/mods/weaker-spiderwebs.json",
-      "sha1": "ad295c1e9a49cbc32544cd5add04f7edec550d5f"
+      "sha1": "47942ba9c6caf285728fc60cb79459b749237934"
     },
     {
       "path": "content/mods/when-dungeons-arise-seven-seas.json",

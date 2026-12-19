@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "ewyjbmG4",
       "slug": "clutternomore",
-      "versionId": "NJqJV2Jb",
-      "versionNumber": "3.1.5+1.21.1-neoforge",
-      "filename": "clutternomore-neoforge-3.1.5+1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/ewyjbmG4/versions/NJqJV2Jb/clutternomore-neoforge-3.1.5%2B1.21.1.jar",
-      "sha1": "adcf7f9a411c5e170ba513f5e967013b387f17a9",
-      "sha512": "d80db775d0f7f6eb632e39ce85ac5b9b179dedf13be4b53bf759f171c939ba1a1d65665e8ef34173dda82b2a0d3594b4406adb942f436d3e70d7c8abd22f783f",
-      "fileSize": 850415
+      "versionId": "ScAXu7TY",
+      "versionNumber": "3.1.6+1.21.1-neoforge",
+      "filename": "clutternomore-neoforge-3.1.6+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ewyjbmG4/versions/ScAXu7TY/clutternomore-neoforge-3.1.6%2B1.21.1.jar",
+      "sha1": "21d729af1b3b10191769323455f661b1267fab9d",
+      "sha512": "621d1d32cedf60ffe95e1c9698a9daeb841fa211ed744116eda447e01255b54b663118fb0b9a189f78c90839fe14c305eefc63c44f8d17d6b0f172abcbeb7d44",
+      "fileSize": 851998
     }
   },
   "dependents": [],

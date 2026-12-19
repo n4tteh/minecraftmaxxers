@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "EmdnQtis",
       "slug": "simple-nicknames",
-      "versionId": "nSROHseE",
-      "versionNumber": "1.21.1-neoforge-0.9.0",
-      "filename": "simplenicknames-1.21.1-neoforge-0.9.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/EmdnQtis/versions/nSROHseE/simplenicknames-1.21.1-neoforge-0.9.0.jar",
-      "sha1": "5d14492e69c290a62e3b42246d7b419e3785bd1d",
-      "sha512": "f7554fd44dc25bcbc13af58149db6d4ee7a6eaea384b731c49f357cdca2a86431de2fa034f4283ab1fc5ee3c5a087c5aec165ca58e9ff12924ace0dee8935a76",
-      "fileSize": 1922329
+      "versionId": "am1VougE",
+      "versionNumber": "1.21.1-neoforge-0.10.0",
+      "filename": "simplenicknames-1.21.1-neoforge-0.10.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/EmdnQtis/versions/am1VougE/simplenicknames-1.21.1-neoforge-0.10.0.jar",
+      "sha1": "0e25e58dfae83587e711f9bee6110c3207cbc813",
+      "sha512": "51f7e9159c2ac142a4d7a516ff43c6e6f449872a129de86a6b2bc88bcbeebbdfbdde10a164c01478a6d29a1103a5116f2e21717d2bc655c606dd4544a7e0ce4e",
+      "fileSize": 1953665
     }
   },
   "dependents": [],

@@ -1,6 +1,6 @@
 # Minecraftmaxxers
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 125 mods (21 dependencies), 9 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 126 mods (21 dependencies), 9 resource packs, 1 shader
 
 ## Contents
 
@@ -8,26 +8,26 @@
 - [Abundant Atmosphere](https://modrinth.com/project/abundant-atmosphere) `1.21.1-2.0.0-beta2.1`
 - [All Tutta's Needs](https://modrinth.com/project/alltuttasneeds) `3.4.0`
 - [Alternate Current](https://modrinth.com/project/alternate-current) `neoforge-mc1.21-1.9.0`
-- [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.5`
+- [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.7`
 - [Another Furniture](https://modrinth.com/project/another-furniture) `4.0.3`
 - [Aquamirae](https://modrinth.com/project/aquamirae) `7.2.13`
 - [Better Advanced Tooltips](https://modrinth.com/project/better-advanced-tooltips) `2101.1.0-build.5`
-- [Better Cloud Shadows](https://modrinth.com/project/better-cloud-shadows) `1.4.2-1.21.1-neoforge`
+- [Better Cloud Shadows](https://modrinth.com/project/better-cloud-shadows) `1.4.4-1.21.1-neoforge`
 - [Better Days](https://modrinth.com/project/betterdays) `1.21.1-3.3.6.3-NEOFORGE`
 - [Big Water](https://modrinth.com/project/big-water) `1.2.0-neoforge+mc1.21.1`
 - [Blocky Leaves](https://modrinth.com/project/blocky-leaves) `1.0.0`
 - [Bosses'Rise](https://modrinth.com/project/bossesrise) `2.1.2`
 - [BSL Shaders](https://modrinth.com/project/bsl-shaders) `10.1.8`
 - [Carry On](https://modrinth.com/project/carry-on) `2.2.6`
-- [Caverns & Chasms](https://modrinth.com/project/caverns-and-chasms) `3.0.1`
-- [Cider Core](https://modrinth.com/project/cider-core) `5.1.0+1.21.1`
+- [Caverns & Chasms](https://modrinth.com/project/caverns-and-chasms) `3.1.1`
+- [Cider Core](https://modrinth.com/project/cider-core) `5.3.0+1.21.1`
 - [Cirrus](https://modrinth.com/project/cirrus) `1.4.3`
-- [Cloth Config API](https://modrinth.com/project/cloth-config) `15.0.140+neoforge`
-- [Clutter No More](https://modrinth.com/project/clutternomore) `3.1.5+1.21.1-neoforge`
+- [Cloth Config API](https://modrinth.com/project/cloth-config) `15.0.166+neoforge`
+- [Clutter No More](https://modrinth.com/project/clutternomore) `3.1.6+1.21.1-neoforge`
 - [Combat Nouveau](https://modrinth.com/project/combat-nouveau) `v21.1.2-1.21.1-NeoForge`
 - [Comfortable Campfires](https://modrinth.com/project/comfortable-campfires) `2.0.1+1.21.1-neoforge`
 - [Concurrent Chunk Management Engine (NeoForge)](https://modrinth.com/project/c2me-neoforge) `0.4.0-alpha.0.124+1.21.1`
-- [Contraption Lights (Bi-directional Coloured Dynamic Lights)](https://modrinth.com/project/contraption-lights) `1.6.1`
+- [Contraption Lights (Bi-directional Coloured Dynamic Lights)](https://modrinth.com/project/contraption-lights) `1.6.2`
 - [Create Aeronautics](https://modrinth.com/project/create-aeronautics) `1.3.3+mc1.21.1`
 - [Create: Coasters Simulated](https://modrinth.com/project/create-coasters-simulated) `0.1.6`
 - [Curios API](https://modrinth.com/project/curios) `9.6.1+1.21.1`
@@ -51,13 +51,14 @@
 - [Farcr's Better Dirt - Modded Compat](https://modrinth.com/project/farcrs-better-dirt-modded-compat) `1.1`
 - [Farcr's Re-Crafted](https://modrinth.com/project/farcrs-re-crafted) `2.28.1`
 - [Farcr's Re-Create](https://modrinth.com/project/farcrs-re-create) `V1.6`
+- [Farlands Nostalgia](https://modrinth.com/project/farlands-nostalgia) `1.0.1`
 - [Farmer's Delight](https://modrinth.com/project/farmers-delight) `1.21.1-1.3.4`
 - [Featurify - WorldGen Control](https://modrinth.com/project/featurify) `neoforge-2.0.17+mc1.21.1`
 - [FerriteCore](https://modrinth.com/project/ferrite-core) `7.0.3-neoforge`
-- [Field Guide](https://modrinth.com/project/field-guide) `1.27.2+1.21.1-neoforge`
+- [Field Guide](https://modrinth.com/project/field-guide) `1.27.6+1.21.1-neoforge`
 - [Forgified Fabric API](https://modrinth.com/project/forgified-fabric-api) `0.116.15+2.3.6+1.21.1`
 - [Fragmentum](https://modrinth.com/project/fragmentum) `5.6.0`
-- [Fusion (Connected Textures)](https://modrinth.com/project/fusion-connected-textures) `1.3.17-neoforge-mc1.21.1`
+- [Fusion (Connected Textures)](https://modrinth.com/project/fusion-connected-textures) `1.3.18-neoforge-mc1.21.1`
 - [Geckolib](https://modrinth.com/project/geckolib) `4.9.6`
 - [Held Item Tooltips](https://modrinth.com/project/held-item-tooltips) `v21.1.0-1.21.1-NeoForge`
 - [HLScenery - Terrain & Trees](https://modrinth.com/project/hlscenery) `4.3.1`
@@ -68,9 +69,9 @@
 - [Iris Shaders](https://modrinth.com/project/iris) `1.8.14-beta.1+1.21.1-neoforge`
 - [Iris Veil Compat](https://modrinth.com/project/iris-veil-compat) `1.21.1+0.4.0-alpha`
 - [Iron's Arms 'n Artifice](https://modrinth.com/project/irons-artifice) `1.21.1-1.2.0`
-- [Iron's Lib](https://modrinth.com/project/irons-lib) `1.21.1-2.4.0`
+- [Iron's Lib](https://modrinth.com/project/irons-lib) `1.21.1-2.5.0`
 - [Irons Spells 'n Spellbooks Restrictions](https://modrinth.com/project/irons-spells-n-spellbooks-restricitons) `1.21.1-5.2.0`
-- [Ixeris](https://modrinth.com/project/ixeris) `4.6.11+1.21.1-neoforge`
+- [Ixeris](https://modrinth.com/project/ixeris) `4.7.1+1.21.1-neoforge`
 - [Jaden's Nether Expansion](https://www.curseforge.com/projects/1111833) `Jadens-Nether-Expansion-2.4.1`
 - [JavaUI](https://modrinth.com/project/javaui) `1.0`
 - [KubeJS](https://modrinth.com/project/kubejs) `2101.7.2-build.381`
@@ -80,50 +81,50 @@
 - [Luki's Grand Capitals](https://modrinth.com/project/lukis-grand-capitals) `1.1.3+mod`
 - [Luki's Strongholds](https://modrinth.com/project/lukis-strongholds) `v1.0+mod`
 - [Luki's Woodland Mansions](https://modrinth.com/project/lukis-woodland-mansions) `v1.0+mod`
-- [Manual Labour](https://modrinth.com/project/manual-labour) `2.6.3-1.21.1`
+- [Manual Labour](https://modrinth.com/project/manual-labour) `2.8.3-1.21.1`
 - [Meek's Stylized Water](https://modrinth.com/project/meeks-stylized-water) `1.0`
 - [ModernFix](https://modrinth.com/project/modernfix) `5.28.0+mc1.21.1`
 - [Modest Magic](https://modrinth.com/project/modest-magic) `1.4.2-1.21.1-neoforge`
 - [Modest Masonry](https://modrinth.com/project/modest-masonry) `0.3.0-1.21.1`
 - [Modest Mining](https://modrinth.com/project/modest-mining) `1.5.0-1.21.1`
-- [Modulation](https://modrinth.com/project/modulation) `4.5.1+1.21.1-neoforge`
+- [Modulation](https://modrinth.com/project/modulation) `4.5.3+1.21.1-neoforge`
 - [More Culling](https://modrinth.com/project/moreculling) `1.0.11`
 - [Nethermore](https://modrinth.com/project/nethermore) `1.2.0`
-- [NewWorld](https://modrinth.com/project/new_world) `1.7.3`
+- [NewWorld](https://modrinth.com/project/new_world) `2.1.0`
 - [Nirvana](https://modrinth.com/project/nirvana-mod) `2.0.11`
 - [NoFun DnT](https://modrinth.com/project/nofun-dnt) `1.1+mod`
 - [Offgrid](https://modrinth.com/project/offgrid) `1.0.7+1.21.1-neoforge`
 - [Particle Core](https://modrinth.com/project/particle-core) `0.3.3+1.21+neoforge`
 - [Particle Interactions](https://modrinth.com/project/particle-interactions) `0.4.1`
-- [Particle Rain](https://modrinth.com/project/particle-rain) `v4.0.4+1.21.1-neoforge`
-- [Particular ✨ Reforged](https://modrinth.com/project/particular-reforged) `1.6.2`
+- [Particle Rain](https://modrinth.com/project/particle-rain) `v4.0.5+1.21.1-neoforge`
+- [Particular ✨ Reforged](https://modrinth.com/project/particular-reforged) `1.6.3`
 - [Pet Cemetery](https://modrinth.com/project/pet-cemetery) `3.0.1`
 - [playerAnimator](https://modrinth.com/project/playeranimator) `2.0.4+1.21.1-forge`
 - [project-1853450](https://www.curseforge.com/projects/1853450) `AE2 & Addons - Traduction FR v1.0 (1.21.1)`
 - [quick pack](https://modrinth.com/project/quick-pack) `neoforge-1.5.2+1.21.1`
-- [Raised](https://modrinth.com/project/raised) `NeoForge-1.21.1-6.0.2`
-- [Reconnectible Chains](https://modrinth.com/project/reconnectible-chains) `2.6.1+1.21.1-neoforge`
+- [Raised](https://modrinth.com/project/raised) `NeoForge-1.21.1-6.0.3`
+- [Reconnectible Chains](https://modrinth.com/project/reconnectible-chains) `2.7.0+1.21.1-neoforge`
 - [Redelight-map](https://modrinth.com/project/redelight-map) `1.3.0+1.20.5-1.21.1-neoforge`
 - [Reliable Advancements](https://modrinth.com/project/reliable-advancements) `6.4.0+1.21.1-neoforge`
 - [Reliable Backpacks](https://modrinth.com/project/reliable-backpacks) `1.10.0-1.21.1-neoforge`
-- [Reliable EMI (REMI)](https://modrinth.com/project/reliable-emi) `4.9.2-1.21.1-neoforge`
-- [Reliable Recipes](https://modrinth.com/project/reliable-recipes) `3.9.0+1.21.1-neoforge`
-- [Reliable Remover](https://modrinth.com/project/reliable-remover) `3.10.0+1.21.1-neoforge`
-- [Reliable Replacer](https://modrinth.com/project/reliable-replacer) `1.9.1+1.21.1-neoforge`
+- [Reliable EMI (REMI)](https://modrinth.com/project/reliable-emi) `4.10.0-1.21.1-neoforge`
+- [Reliable Recipes](https://modrinth.com/project/reliable-recipes) `3.9.1+1.21.1-neoforge`
+- [Reliable Remover](https://modrinth.com/project/reliable-remover) `3.10.1+1.21.1-neoforge`
+- [Reliable Replacer](https://modrinth.com/project/reliable-replacer) `1.10.0+1.21.1-neoforge`
 - [Restless Legions](https://modrinth.com/project/restless-legions) `1.0.1`
-- [Shutter Up!](https://modrinth.com/project/shutter-up) `1.2.1-1.21.1-neoforge`
-- [Simple Nicknames](https://modrinth.com/project/simple-nicknames) `1.21.1-neoforge-0.9.0`
+- [Shutter Up!](https://modrinth.com/project/shutter-up) `1.2.2-1.21.1-neoforge`
+- [Simple Nicknames](https://modrinth.com/project/simple-nicknames) `1.21.1-neoforge-0.10.0`
 - [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.22`
 - [Skin Restorer](https://modrinth.com/project/skinrestorer) `2.11.1+1.21-neoforge`
 - [Slime Time](https://modrinth.com/project/slime-time) `1.2.3+1.21.1-neoforge`
 - [Sneaky Link](https://modrinth.com/project/sneaky-link) `3.0.0`
-- [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.13-neoforge`
+- [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.15-neoforge`
 - [Spawn](https://modrinth.com/project/spawn-mod) `4.0.8`
 - [Spelunkery](https://modrinth.com/project/spelunkery) `1.21.1-0.4.5`
-- [Stormie's Spiders](https://modrinth.com/project/stormies-spiders) `3.3.2-neoforge`
+- [Stormie's Spiders](https://modrinth.com/project/stormies-spiders) `3.3.3-neoforge`
 - [Structurify - Structure Control](https://modrinth.com/project/structurify) `neoforge-2.0.43+mc1.21.1`
 - [Subtle Name Tags](https://modrinth.com/project/subtle-name-tags) `0.3`
-- [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-4.1.4`
+- [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-4.1.7`
 - [Teal Lib](https://modrinth.com/project/teallib) `1.3.teal`
 - [Tolerable Creeper Overhaul Retexture](https://modrinth.com/project/tolerable-creeper-overhaul-retexture) `1`
 - [Tolerable Creepers](https://modrinth.com/project/tolerable-creepers) `2.3.0-1.21.1-neoforge`
@@ -133,10 +134,10 @@
 - [Valhelsia Core](https://modrinth.com/project/valhelsia-core) `1.1.4`
 - [Valhelsia Structures](https://modrinth.com/project/valhelsia-structures) `1.1.2`
 - [Vanilla Backport](https://modrinth.com/project/vanillabackport) `1.2.2`
-- [Veil Bonk](https://modrinth.com/project/veil-bonk) `1.21.1-0.3.2`
+- [Veil Bonk](https://modrinth.com/project/veil-bonk) `1.21.1-0.3.4`
 - [voxy](https://modrinth.com/project/voxy) `0.2.16-beta`
-- [Wakes Reforged](https://modrinth.com/project/wakes-reforged) `1.4.1`
-- [Weaker Spiderwebs](https://modrinth.com/project/weaker-spiderwebs) `1.21.1-4.0-fabric+forge+neo`
+- [Wakes Reforged](https://modrinth.com/project/wakes-reforged) `1.4.2`
+- [Weaker Spiderwebs](https://modrinth.com/project/weaker-spiderwebs) `1.21.1-4.1-fabric+forge+neo`
 - [When Dungeons Arise](https://modrinth.com/project/when-dungeons-arise) `2.1.68`
 - [When Dungeons Arise: Seven Seas](https://modrinth.com/project/when-dungeons-arise-seven-seas) `1.0.4`
 

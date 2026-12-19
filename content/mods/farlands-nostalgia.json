@@ -1,0 +1,23 @@
+{
+  "name": "Farlands Nostalgia",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "qBEF3f1H",
+      "slug": "farlands-nostalgia",
+      "versionId": "47MRRNd8",
+      "versionNumber": "1.0.1",
+      "filename": "Farlands_Nostalgia-1.0.1-MC1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/qBEF3f1H/versions/47MRRNd8/Farlands_Nostalgia-1.0.1-MC1.21.1.jar",
+      "sha1": "6766abb20fe44c6b2d245d044825cd11db3bad30",
+      "sha512": "25ab4854e23422a6de17f23153278503ba7bd066a9ddefd0bbb9acbb7e05cd633728c0d1a3e6a8ac27d5d20ccff917e6adcac12cf6334a244f0234e255cf75e1",
+      "fileSize": 125074
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}
