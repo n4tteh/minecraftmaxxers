@@ -1,5 +1,0 @@
-{
-  "type": "minecraft:add",
-  "left": "farlands:in_farlands_nether_x",
-  "right": "farlands:in_farlands_nether_z"
-}
