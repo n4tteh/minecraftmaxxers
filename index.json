@@ -365,6 +365,10 @@
       "sha1": "51646bac92d67a45e0680dbecbac070b5aedd7a4"
     },
     {
+      "path": "content/mods/neoenchant.json",
+      "sha1": "9219753eefda09647c96712bb6dd4323a607d227"
+    },
+    {
       "path": "content/mods/nethermore.json",
       "sha1": "3bf0c51df20a856e88779be65bbd3a873a29d6e0"
     },

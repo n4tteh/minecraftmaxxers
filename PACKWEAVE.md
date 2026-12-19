@@ -1,6 +1,6 @@
 # Minecraftmaxxers
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 126 mods (21 dependencies), 9 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 127 mods (21 dependencies), 9 resource packs, 1 shader
 
 ## Contents
 
@@ -89,6 +89,7 @@
 - [Modest Mining](https://modrinth.com/project/modest-mining) `1.5.0-1.21.1`
 - [Modulation](https://modrinth.com/project/modulation) `4.5.3+1.21.1-neoforge`
 - [More Culling](https://modrinth.com/project/moreculling) `1.0.11`
+- [Neo Enchant+](https://modrinth.com/project/neoenchant) `5.14.0`
 - [Nethermore](https://modrinth.com/project/nethermore) `1.2.0`
 - [NewWorld](https://modrinth.com/project/new_world) `2.1.0`
 - [Nirvana](https://modrinth.com/project/nirvana-mod) `2.0.11`
