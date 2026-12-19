@@ -149,7 +149,6 @@ key_key.voice_chat_adjust_volumes:key.keyboard.unknown
 key_key.immersiveoverlays.toggle:key.keyboard.unknown
 key_key.immersiveoverlays.settings:key.keyboard.unknown
 key_key.ponder.ponder:key.keyboard.w
-key_key.clutternomore.change_block_shape:key.keyboard.left.alt
 key_key.irons_artifice.open_modifier_menu:key.keyboard.g
 key_key.irons_artifice.reload:key.keyboard.r
 key_simulated.keyinfo.rotate_mode:key.keyboard.tab
@@ -185,6 +184,9 @@ key_key.irons_spellbooks.spell_quick_cast_13:key.keyboard.unknown
 key_key.irons_spellbooks.spell_quick_cast_14:key.keyboard.unknown
 key_key.irons_spellbooks.spell_quick_cast_15:key.keyboard.unknown
 key_key.raised.options:key.keyboard.unknown
+key_key.spicedcider.toggle_helmet_light:key.keyboard.h
+key_key.spicedcider.item_wheel:key.keyboard.left.alt
+key_key.clutternomore.change_block_shape:key.keyboard.left.alt
 key_key.entityculling.toggle:key.keyboard.unknown
 soundCategory_master:1.0
 soundCategory_music:1.0

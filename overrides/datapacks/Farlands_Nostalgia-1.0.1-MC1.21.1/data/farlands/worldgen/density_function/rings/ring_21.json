@@ -1,0 +1,85 @@
+{
+  "type": "minecraft:max",
+  "left": "minecraft:overworld_amplified/final_density",
+  "right": {
+    "type": "minecraft:max",
+    "left": {
+      "type": "minecraft:add",
+      "left": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:noise",
+          "noise": "farlands:rings/macro_a",
+          "xz_scale": 1,
+          "y_scale": 0,
+          "shift_x": 0,
+          "shift_y": 0,
+          "shift_z": 0
+        },
+        "right": 1.05
+      },
+      "right": {
+        "type": "minecraft:gradient",
+        "axis": "y",
+        "tiling": "clamp_to_edge",
+        "from_coordinate": 15,
+        "to_coordinate": 120,
+        "from_value": 0.9,
+        "to_value": -1.3
+      }
+    },
+    "right": {
+      "type": "minecraft:max",
+      "left": {
+        "type": "minecraft:add",
+        "left": {
+          "type": "minecraft:mul",
+          "left": {
+            "type": "minecraft:noise",
+            "noise": "farlands:rings/macro_b",
+            "xz_scale": 1,
+            "y_scale": 0,
+            "shift_x": 0,
+            "shift_y": 0,
+            "shift_z": 0
+          },
+          "right": 1.35
+        },
+        "right": {
+          "type": "minecraft:gradient",
+          "axis": "y",
+          "tiling": "clamp_to_edge",
+          "from_coordinate": 90,
+          "to_coordinate": 210,
+          "from_value": 0.9,
+          "to_value": -1.4
+        }
+      },
+      "right": {
+        "type": "minecraft:add",
+        "left": {
+          "type": "minecraft:mul",
+          "left": {
+            "type": "minecraft:noise",
+            "noise": "farlands:rings/palette_c",
+            "xz_scale": 1,
+            "y_scale": 0,
+            "shift_x": 0,
+            "shift_y": 0,
+            "shift_z": 0
+          },
+          "right": 1.0
+        },
+        "right": {
+          "type": "minecraft:gradient",
+          "axis": "y",
+          "tiling": "clamp_to_edge",
+          "from_coordinate": 170,
+          "to_coordinate": 290,
+          "from_value": 0.75,
+          "to_value": -1.5
+        }
+      }
+    }
+  }
+}

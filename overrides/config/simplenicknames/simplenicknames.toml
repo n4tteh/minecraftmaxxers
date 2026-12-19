@@ -29,16 +29,18 @@ forceClientMod = true
 # If forceClientMod is set to false, players will receive this message when they join without Simple Nicknames.
 # Leave empty to disable.
 modMissingMessage = "This server uses the \"§lSimple Nicknames§r\" mod, but you don't have it installed. Consider installing it to see nicknames in all places!"
-# The MiniMessage formatting preset, see: https://docs.papermc.io/adventure/minimessage/api/#presets
-# Allowed options are: "FORMATTED_TEXT" (1.21.1+), "NON_INTERACTABLE" (1.21.1+), "DEFAULT" or "NONE" to disable MiniMessage formatting.
-# Using "DEFAULT" is not recommended as players could attach malicious links to their name.
-# Enabling MiniMessage formatting could allow players to impersonate others.
-# "FORMATTED_TEXT" and "NON_INTERACTABLE" are not available for 1.20.X.
-miniMessageFormattingPreset = "NONE"
 # A regex that nicknames must match to be valid. Leave empty to disable.
 # For example, to only allow letters, numbers and underscores use "[a-zA-Z0-9_]*".
 nicknameRegex = ""
+# The text formatting preset, allowed options are:
+# "NONE": players can't color/format their names in any way
+# "LEGACY": players can use formatting codes with the '&' symbol to color/format their names: "&cCool&2Test&9Name" (https://minecraft.wiki/w/Formatting_codes)
+# !!! Using "DEFAULT" is not recommended for large communities, as players can attach malicious links to their name !!!
+# "DEFAULT" (Neoforge/Fabric): players can use MiniMessage to format their names (https://docs.papermc.io/adventure/minimessage/api/#presets)
+# "FORMATTED_TEXT" (Neoforge/Fabric 1.21.1+): a safer MiniMessage preset
+# "NON_INTERACTABLE" (Neoforge/Fabric 1.21.1+): a safer MiniMessage preset
+textFormattingPreset = "NONE"
 
 # Konfig internal metadata. Safe to ignore.
 [__konfig]
-	version = 0
+	version = 1

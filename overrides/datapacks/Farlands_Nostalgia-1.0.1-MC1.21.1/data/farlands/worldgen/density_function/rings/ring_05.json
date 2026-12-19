@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:add",
+  "left": "minecraft:overworld_amplified/final_density",
+  "right": {
+    "type": "minecraft:mul",
+    "left": {
+      "type": "minecraft:noise",
+      "noise": "farlands:rings/macro_a",
+      "xz_scale": 1.0,
+      "y_scale": 0.0,
+      "shift_x": 0,
+      "shift_y": 0,
+      "shift_z": 0
+    },
+    "right": 0.75
+  }
+}

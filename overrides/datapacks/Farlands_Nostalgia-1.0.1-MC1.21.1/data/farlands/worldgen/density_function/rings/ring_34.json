@@ -1,0 +1,24 @@
+﻿{
+  "type": "minecraft:min",
+  "left": {
+    "type": "minecraft:add",
+    "left": {
+      "type": "minecraft:mul",
+      "left": { "type": "minecraft:noise", "noise": "farlands:rings/macro_a", "xz_scale": 1.0, "y_scale": 0.0, "shift_x": 0, "shift_y": 0, "shift_z": 0 },
+      "right": 0.6
+    },
+    "right": {
+      "type": "minecraft:gradient",
+      "axis": "y", "tiling": "clamp_to_edge",
+      "from_coordinate": 40, "to_coordinate": 140, "from_value": 1.2, "to_value": -1.4
+    }
+  },
+  "right": {
+    "type": "minecraft:add",
+    "left": {
+      "type": "minecraft:abs",
+      "input": { "type": "minecraft:noise", "noise": "farlands:rings/vein_b", "xz_scale": 1.0, "y_scale": 1.0, "shift_x": 0, "shift_y": 0, "shift_z": 0 }
+    },
+    "right": -0.18
+  }
+}

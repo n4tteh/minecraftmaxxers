@@ -1,8 +1,6 @@
 [compat]
 	#Use Environmental's old 1.19 wisteria tree leaf generation instead of the current sparse/patchy one. Requires Environmental (obviously).
 	oldWisteriaTrees = false
-	#Disables Slime Time's feature where clicking slimeballs together in inventory merges them. Requires Slime Time.
-	slimeTimeDisableItemMerging = true
 	#Anvil repairs and renames cost no experience. Requires Easy Anvils.
 	easyAnvilsFreeRepairs = true
 	#Fire rings no longer take potions to spread their effects. Requires Piglin Proliferation.
@@ -31,7 +29,7 @@
 	jackOStrawRotation = false
 	#Each Treeliable chop costs half a bolt of Modest Meals stamina. Without stamina, logs break normally without counting as a chop. Requires Treeliable and Modest Meals.
 	treeChoppingStamina = false
-	#Get Over It only pulls you up ledges taller than a jump, and only while you hold or have just pressed jump at the ledge, so it never triggers by accident. Requires Get Over It.
+	#Get Over It only pulls you up ledges taller than a jump, and only after you jump, so it never triggers by accident. Requires Get Over It.
 	ledgeClimbRework = false
 	#Pulling yourself up a ledge costs half a bolt of Modest Meals stamina, and you can't climb while exhausted. Requires Get Over It and Modest Meals.
 	ledgeClimbStamina = false
@@ -91,6 +89,22 @@
 	goldenDandelionTempting = false
 	#Ocean ruins generate prismarine chests instead of regular chests. Requires Quark. Only affects newly generated terrain.
 	oceanRuinPrismarineChests = false
+	#Shows the charm and belt slots in the inventory above the offhand slot, instead of in a separate screen.
+	curiosInventorySlots = true
+	#Taps are closed when placed and must be opened by hand. Requires No Man's Land.
+	tapsPlaceClosed = true
+	#After running out of stamina mid-glide, press Jump or switch back to the glider while falling to reopen it once for a short, steep descent that breaks the fall. Requires Reliable Gliders and Modest Meals.
+	gliderClutch = false
+	#You can't sit on a cushion while already sitting on one, so lines of cushions can't be used to travel. Requires Vanilla Backport.
+	noCushionHopping = true
+	#Food fills a hunger bar instead of healing directly. Hunger turns into health a few seconds after you were last hurt, and a fuller bar refills stamina faster. Better food tiers can fill more of the bar. Tuned in config/spicedcider/food_tiers.json. Requires Modest Meals.
+	hungerBar = false
+	#Quark's Forgotten spawn with a Musket instead of a bow. Their shots blind, like their arrows did. Requires Quark.
+	forgottenMuskets = false
+	#Item id of the sword Quark's Forgotten keep sheathed. Leave empty for an Iron Sword. Requires Quark.
+	forgottenSword = ""
+	#Creepers that get the Peace effect, from someone smoking nearby or from a weed cloud, turn into Reefers. Requires Nirvana.
+	nirvanaHighCreepers = false
 
 [features]
 	#Combine a named name tag with an item in the crafting grid to rename it. Takes effect after /reload.
@@ -113,8 +127,6 @@
 	strawGolems = true
 	#Sputters can be built from a barrel and a carved pumpkin.
 	sputters = true
-	#Sporals spawn in lush caves, swamps and jungles, where they follow other monsters and give them speed and strength.
-	sporals = true
 	#Wraiths haunt Soul Sand Valleys, teleporting around and hurling soul fireballs.
 	wraiths = true
 	#Wildfires guard Nether fortresses: shielded blaze lords that shoot fireballs, slam the ground and summon blazes.
@@ -133,8 +145,6 @@
 	deposits = true
 	#Wormy dirt generates underground. Needs a world restart and only affects new chunks.
 	wormyDirt = true
-	#Rich gravel, which drops several flint, generates in gravel patches. Needs a world restart and only affects new chunks.
-	richGravel = true
 	#Small, shallow pools of spring water form on mountainsides. Requires Spelunkery. Needs a world restart and only affects new chunks.
 	springPools = true
 	#Patches of smoldering basalt form on the Abyss floor and in basalt deltas, some erupting in plumes of smoke or fire. Needs a world restart and only affects new chunks.
@@ -163,9 +173,27 @@
 	bottleCraftingRemainder = true
 	#Cats that spawn naturally stay in the world like other animals instead of despawning when nobody is near.
 	persistentWildCats = true
+	#Lumberjack Dwarves can be built from a log and a carved pumpkin.
+	lumberjackDwarves = true
+	#Steaming Thermal Calcite generates around sulfur pools and spring pools; when off, plain Calcite generates instead. Only affects new chunks.
+	thermalCalcite = true
+	#Glimmering spots appear in shallow water near players carrying a Pan, and can be sifted with it. Takes effect after /reload.
+	panning = true
+	#Fish fed with bait breed and lay roe on the surface, which hatches into new fish.
+	fishBreeding = true
+	#Mobs never drop the weapons and armor they spawned with. Items they picked up still drop.
+	mobsKeepSpawnedGear = true
+	#Adds charms that grant movement and survival bonuses while worn, found in structure chests and craftable. Takes effect after /reload.
+	charms = true
+	#Adds a craftable pouch that holds musket ammo, collects it on pickup and lets you pick which ammo to fire. Takes effect after /reload.
+	ammoPouch = true
+	#Bookshelves and Chiseled Bookshelves drop themselves when broken without Silk Touch, instead of Books.
+	bookshelvesDropThemselves = true
+	#Dropped Concrete Powder turns into Concrete when it lands in water.
+	concretePowderItemsHarden = true
 
 	[features.gameplay]
-		#Using a damaged tool on a grindstone sharpens it back up to 70% durability. Broken tools have to be repaired at an anvil instead.
+		#Using a bladed tool or weapon on a grindstone sharpens it once, giving it 20% more max durability.
 		grindstoneSharpening = true
 		#Gem shards can't turn a grindstone into a diamond grindstone.
 		noDiamondGrindstones = true
@@ -197,7 +225,7 @@
 		stepUp = true
 		#Hammers (c:tools/hammer) break blocks at hand speed and don't count as the right tool for drops.
 		hammersCannotMine = true
-		#Beams have collision like blocks: you can stand on them, mobs path around them, blocks can't be placed where a beam passes through, and beams can't be placed through blocks.
+		#Beams have collision like blocks: you can stand on them and mobs path around them.
 		solidBeams = true
 		#Beam ends snap to the corners, edge middles and centre of a block face, and those nine spots are shown while holding a beam.
 		beamGridSnapping = true
@@ -257,7 +285,7 @@
 		skeletonCrudeBows = true
 		#Arrows shot by skeletons deal 70% damage.
 		skeletonArrowNerf = true
-		#Skeleton horses catch fire in sunlight unless they wear horse armor. Horse armor with durability wears down in the sun instead.
+		#Skeleton horses catch fire in sunlight unless they wear horse armor.
 		skeletonHorsesBurn = true
 		#At night, Evokers come for players on the surface of Dark Forests every few minutes, outside the normal monster cap.
 		darkForestEvokers = true
@@ -283,6 +311,32 @@
 		tameableSkeletonHorses = true
 		#Entries like 'mod:used_item=mod:leftover': when the first item breaks in a hand or armor slot, the second takes its place.
 		breakRemainders = []
+		#The grindstone no longer combines two damaged tools into one; repair them at an anvil instead.
+		grindstoneNoMerging = true
+		#Prismarite tools mine at full speed while you're wet, even underwater or swimming, and deal 2 extra damage when you or your target is wet. Prismarite armor gives extra air instead of magic resistance, and the helmet lets you see clearly underwater. Requires Modest Mining.
+		tidalPrismarite = true
+		#Sluice Grates can be placed as blocks of their own, with an inventory like a channel sluice. Flowing water, lava or spring water over one slowly sifts out finds, and it catches and sifts loose blocks floating past. Requires Spelunkery.
+		placeableSluiceGrates = true
+		#Channels fill with water, lava or spring water from a bucket or from fluid touching them, and it flows along connected channels at its usual pace. Loose items float along at a steady pace and stop at grates, and sluices sift whenever fluid flows through them. Wooden channels can't hold lava.
+		channelsHoldWater = true
+		#Loose items in flowing water drift along at a steady walking pace down the middle of the stream, instead of being flung along quickly.
+		gentleWaterCurrents = true
+		#Blocks can't be placed where a beam passes through, and beams can't be placed through blocks.
+		beamPlacementRestrictions = true
+		#Shift-right-click your tamed pets with an empty hand to pet them.
+		petTamedAnimals = true
+		#1% of skeletons spawn holding a Musket. They load it, take aim and fire.
+		musketSkeletons = true
+		#Wither skeletons spawn holding a Flint Hatchet instead of a stone sword or axe.
+		witherSkeletonHatchets = false
+		#Items you fish up fly straight to you.
+		magneticFishing = true
+		#Saplings falling from leaves sometimes plant themselves where they land.
+		saplingsReplant = true
+		#The Builder's Wrench connects and disconnects the sides of fences, walls, panes and bars. Requires Supplementaries.
+		wrenchConnections = true
+		#Supplementaries Keys can lock chests and Create Item Vaults. Players without the key can't open them; automation still works. Requires Supplementaries.
+		keyLockContainers = true
 
 	[features.voidWater]
 		#Fluids at the bottom of the world spill into the void as fading trails you can swim in. Takes effect when a world is next loaded.
@@ -421,3 +475,5 @@
 		# Default: 100
 		# Range: 10 ~ 2000
 		lodGenerationSendRate = 100
+		#Shows a quick rough shape of far-off land first, then replaces it with full detail as it generates.
+		lodGenerationPreview = true

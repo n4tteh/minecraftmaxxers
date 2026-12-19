@@ -1,0 +1,344 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "farlands:rings/gate_25",
+  "min_inclusive": -100,
+  "max_exclusive": 0,
+  "when_in_range": {
+    "type": "minecraft:range_choice",
+    "input": "farlands:rings/gate_12",
+    "min_inclusive": -100,
+    "max_exclusive": 0,
+    "when_in_range": {
+      "type": "minecraft:range_choice",
+      "input": "farlands:rings/gate_06",
+      "min_inclusive": -100,
+      "max_exclusive": 0,
+      "when_in_range": {
+        "type": "minecraft:range_choice",
+        "input": "farlands:rings/gate_03",
+        "min_inclusive": -100,
+        "max_exclusive": 0,
+        "when_in_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_01",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": "farlands:rings/ring_00",
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_02",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_01",
+            "when_out_of_range": "farlands:rings/ring_02"
+          }
+        },
+        "when_out_of_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_04",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": "farlands:rings/ring_03",
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_05",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_04",
+            "when_out_of_range": "farlands:rings/ring_05"
+          }
+        }
+      },
+      "when_out_of_range": {
+        "type": "minecraft:range_choice",
+        "input": "farlands:rings/gate_09",
+        "min_inclusive": -100,
+        "max_exclusive": 0,
+        "when_in_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_07",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": "farlands:rings/ring_06",
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_08",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_07",
+            "when_out_of_range": "farlands:rings/ring_08"
+          }
+        },
+        "when_out_of_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_10",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": "farlands:rings/ring_09",
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_11",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_10",
+            "when_out_of_range": "farlands:rings/ring_11"
+          }
+        }
+      }
+    },
+    "when_out_of_range": {
+      "type": "minecraft:range_choice",
+      "input": "farlands:rings/gate_18",
+      "min_inclusive": -100,
+      "max_exclusive": 0,
+      "when_in_range": {
+        "type": "minecraft:range_choice",
+        "input": "farlands:rings/gate_15",
+        "min_inclusive": -100,
+        "max_exclusive": 0,
+        "when_in_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_13",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": "farlands:rings/ring_12",
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_14",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_13",
+            "when_out_of_range": "farlands:rings/ring_14"
+          }
+        },
+        "when_out_of_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_16",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": "farlands:rings/ring_15",
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_17",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_16",
+            "when_out_of_range": "farlands:rings/ring_17"
+          }
+        }
+      },
+      "when_out_of_range": {
+        "type": "minecraft:range_choice",
+        "input": "farlands:rings/gate_21",
+        "min_inclusive": -100,
+        "max_exclusive": 0,
+        "when_in_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_19",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": "farlands:rings/ring_18",
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_20",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_19",
+            "when_out_of_range": "farlands:rings/ring_20"
+          }
+        },
+        "when_out_of_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_23",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_22",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_21",
+            "when_out_of_range": "farlands:rings/ring_22"
+          },
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_24",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_23",
+            "when_out_of_range": "farlands:rings/ring_24"
+          }
+        }
+      }
+    }
+  },
+  "when_out_of_range": {
+    "type": "minecraft:range_choice",
+    "input": "farlands:rings/gate_37",
+    "min_inclusive": -100,
+    "max_exclusive": 0,
+    "when_in_range": {
+      "type": "minecraft:range_choice",
+      "input": "farlands:rings/gate_31",
+      "min_inclusive": -100,
+      "max_exclusive": 0,
+      "when_in_range": {
+        "type": "minecraft:range_choice",
+        "input": "farlands:rings/gate_28",
+        "min_inclusive": -100,
+        "max_exclusive": 0,
+        "when_in_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_26",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": "farlands:rings/ring_25",
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_27",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_26",
+            "when_out_of_range": "farlands:rings/ring_27"
+          }
+        },
+        "when_out_of_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_29",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": "farlands:rings/ring_28",
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_30",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_29",
+            "when_out_of_range": "farlands:rings/ring_30"
+          }
+        }
+      },
+      "when_out_of_range": {
+        "type": "minecraft:range_choice",
+        "input": "farlands:rings/gate_34",
+        "min_inclusive": -100,
+        "max_exclusive": 0,
+        "when_in_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_32",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": "farlands:rings/ring_31",
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_33",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_32",
+            "when_out_of_range": "farlands:rings/ring_33"
+          }
+        },
+        "when_out_of_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_35",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": "farlands:rings/ring_34",
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_36",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_35",
+            "when_out_of_range": "farlands:rings/ring_36"
+          }
+        }
+      }
+    },
+    "when_out_of_range": {
+      "type": "minecraft:range_choice",
+      "input": "farlands:rings/gate_43",
+      "min_inclusive": -100,
+      "max_exclusive": 0,
+      "when_in_range": {
+        "type": "minecraft:range_choice",
+        "input": "farlands:rings/gate_40",
+        "min_inclusive": -100,
+        "max_exclusive": 0,
+        "when_in_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_38",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": "farlands:rings/ring_37",
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_39",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_38",
+            "when_out_of_range": "farlands:rings/ring_39"
+          }
+        },
+        "when_out_of_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_41",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": "farlands:rings/ring_40",
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_42",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_41",
+            "when_out_of_range": "farlands:rings/ring_42"
+          }
+        }
+      },
+      "when_out_of_range": {
+        "type": "minecraft:range_choice",
+        "input": "farlands:rings/gate_46",
+        "min_inclusive": -100,
+        "max_exclusive": 0,
+        "when_in_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_44",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": "farlands:rings/ring_43",
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_45",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_44",
+            "when_out_of_range": "farlands:rings/ring_45"
+          }
+        },
+        "when_out_of_range": {
+          "type": "minecraft:range_choice",
+          "input": "farlands:rings/gate_48",
+          "min_inclusive": -100,
+          "max_exclusive": 0,
+          "when_in_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_47",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_46",
+            "when_out_of_range": "farlands:rings/ring_47"
+          },
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": "farlands:rings/gate_49",
+            "min_inclusive": -100,
+            "max_exclusive": 0,
+            "when_in_range": "farlands:rings/ring_48",
+            "when_out_of_range": "farlands:rings/ring_49"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:add",
+  "left": "minecraft:overworld_amplified/final_density",
+  "right": -0.31999999999999995
+}

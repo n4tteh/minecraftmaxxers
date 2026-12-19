@@ -1,6 +1,6 @@
 [compat]
 	#Hides the voice chat HUD while playing in a world that isn't open to LAN. Requires Simple Voice Chat.
-	voiceChatHideSingleplayerHud = false
+	voiceChatHideSingleplayerHud = true
 	#Adds an EMI category for tapping trees with a tap. Requires EMI and No Man's Land. Reload EMI or rejoin the world to apply.
 	emiTappingCategory = true
 	#Adds an EMI category for what sluices filter out of each fluid. Requires EMI and Spelunkery. Reload EMI or rejoin the world to apply.
@@ -25,7 +25,7 @@
 	roughGemsOnGrindstone = true
 	#Removes the smithing table category from EMI. Requires EMI.
 	emiHideSmithingCategory = false
-	#EMI shows haunting under a soul campfire instead of an encased fan, and hides the fan washing, smoking and blasting categories. Requires EMI and Create.
+	#EMI lists the soul campfire as a haunting station next to the encased fan, and hides the fan washing and blasting categories. Requires EMI and Create.
 	emiCreateFanRework = true
 	#Fluids in a Create Basin look full at one bucket instead of two, matching how high molten metal and glass sit while casting. Requires Create.
 	fullerBasinFluids = true
@@ -35,7 +35,7 @@
 	quarkHideHints = false
 	#Your graves show on the locator bar as tombstone icons, even in singleplayer. Requires Vanilla Backport.
 	graveLocatorBar = true
-	#How other players show in the locator bar.
+	#How other players show in the locator bar. With Dots, holding the player list key shows their heads.
 	#Allowed Values: HEAD, DOT
 	locatorBarStyle = "DOT"
 	#Golden dandelions give off drifting golden specks. Requires Tiny Takeover Backport.
@@ -52,6 +52,10 @@
 	stepUpSprintOnly = true
 	#Pull yourself up ledges by jumping at them.
 	ledgeClimbing = true
+	#Picking from a Lunch Basket, Quiver or Toolbox shows a radial wheel of its contents instead of a bar. Hold the Open Item Wheel key (Left Alt) to open it.
+	itemWheels = true
+	#When a tool breaks or the last item of a stack is used, a matching one from your inventory takes its place in your hand.
+	quarkAutoRestock = true
 
 [naming]
 	#Auto-generates a random world name on the world creation screen, with a reroll button if Modern World Creation is present.
@@ -61,7 +65,7 @@
 	#Spawns sparks, plays hit sounds, and displays a warning message when attempting to mine a block that requires a stronger tool.
 	unmineableBlockSparks = true
 	#Explorer's Tents can be targeted anywhere on their canvas, and their outline follows the sloped shape of the tent instead of a single block.
-	tentHitbox = false
+	tentHitbox = true
 	#Plays C418 - Death when you die.
 	customDeathSound = false
 	#Customize the OS window title bar text.
@@ -78,8 +82,8 @@
 	anvilHideNameField = true
 	#While sleeping, the chat box is replaced by gameplay tips.
 	bedScreenTips = false
-	#Moves the recipe book button in the inventory screen to the right, beside the crafting grid.
-	moveRecipeBookButton = false
+	#Centers the recipe book button under the crafting grid in the inventory screen and keeps it there when the inventory moves.
+	moveRecipeBookButton = true
 	#Click and drag your player model in the inventory to turn it around.
 	inventoryModelRotation = true
 	#Dragging your player model in the inventory turns it the other way.
@@ -110,6 +114,20 @@
 	waterDepthFog = true
 	#Sunlight shining into water casts shifting ripples of light across the bottom. Brightest at midday in shallow water, faint by moonlight, and absent where the sky can't reach.
 	waterCaustics = true
+	#The gamemode switcher and the armor stand equipment tab show Bronze gear instead of Iron. Requires Modest Mining.
+	bronzeMenuIcons = false
+	#Armor Stands no longer explain how to open their configuration screen in their tooltip. Requires Armor Statues.
+	hideArmorStandHint = false
+	#Shows chat messages as "Name: message" with a grey message, instead of "<Name> message".
+	plainChatFormat = true
+	#Detects and uses connected controllers. Turn off if a controller or Steam Input sends stray inputs. Takes effect after restarting.
+	controllerSupport = true
+	#Adds tabs above the inventory for advancements, plus the Field Guide and Map Atlas while you carry them.
+	inventoryTabs = true
+	#Super Glue selection outlines are honey-coloured instead of green.
+	honeySuperGlue = false
+	#Holding Shift over an item with durability shows what repairs it, and whether it can still be sharpened on a grindstone.
+	repairMaterialTooltip = true
 
 [vista]
 	#Applies performance fixes to Vista's mirror/TV reflection rendering (better culling, better shared-states, re-render throttling). Requires Vista (obviously).
@@ -158,6 +176,10 @@
 	hangingFruitSway = true
 	#Lanterns, banners and buntings hung from chains and ropes sway in the wind. Requires the Wind option.
 	chainDecorationSway = true
+	#Raises or lowers every cloud layer in the Overworld, in blocks.
+	# Default: 0
+	# Range: -64 ~ 128
+	cloudHeightOffset = 0
 
 [windfx]
 	#Plants and leaves are animated by the wind on the graphics card. Needed for foliage motion, shimmer, tint and pushing.
@@ -344,7 +366,79 @@
 	# Default: 60
 	# Range: 0 ~ 100
 	netherAmbientTint = 60
-	#Renders the world at a different resolution than the window. Above 100% smooths jagged edges at a large performance cost. Below 100% runs faster but looks blurrier.
+	#Renders the world at a different resolution than the window. Above 100% smooths jagged edges at a large performance cost. Below 100% runs faster but looks more pixelated.
 	# Default: 100
-	# Range: 50 ~ 200
+	# Range: 10 ~ 200
 	renderScale = 100
+
+[ponders]
+	#Building an Iron Golem
+	iron_golem = true
+	#Building a Snow Golem
+	snow_golem = true
+	#Building a Pinecone Golem
+	pinecone_golem = true
+	#Building a Gingerbread Golem
+	gingerbread_golem = true
+	#Building a Copper Golem
+	copper_golem = true
+	#Sorting items with Copper Golems
+	copper_golem_sorting = true
+	#Building a Sputter
+	sputter = true
+	#Building a Straw Golem
+	straw_golem = true
+	#Summoning the Wither
+	wither = true
+	#Conducting Copper Golems
+	tuning_fork_golems = true
+	#Building a Nether Portal
+	nether_portal = true
+	#Building a Beacon Pyramid
+	beacon = true
+	#Activating a Conduit
+	conduit = true
+	#Comparing and subtracting signals
+	comparator_modes = true
+	#Measuring containers with Comparators
+	comparator_containers = true
+	#Delaying and locking signals with Repeaters
+	repeater = true
+	#Detecting changes with Observers
+	observer = true
+	#Sensing the sun with Daylight Detectors
+	daylight_detector = true
+	#Moving items with Hoppers
+	hopper = true
+	#Automatic crafting with the Crafter
+	crafter = true
+	#Playing music with Note Blocks
+	note_block = true
+	#Moving Fluids and Items with Channels
+	channels = true
+	#Sifting with a Sluice
+	sluice = true
+	#Sifting with a Sluice Grate
+	sluice_grate = true
+	#Collecting sap with Taps
+	tapping = true
+	#Heating the Cooking Pot
+	cooking_pot_heat = true
+	#Farming Lava with Pointed Dripstone
+	dripstone_lava_farm = true
+	#Farming Salt with Pointed Dripstone
+	dripstone_salt_farm = true
+	#Collecting Dimensional Tears
+	weeping_obsidian = true
+	#Brewing Potions in a Basin
+	basin_brewing = true
+	#Mixing in a Basin by hand
+	ladle_mixing = true
+	#Melting and pouring metal with a Crucible
+	crucible = true
+	#Melting and alloying metal in a Smeltery
+	smeltery = true
+	#Printing Photographs
+	lightroom = true
+	#Developing Film
+	film_developing = true

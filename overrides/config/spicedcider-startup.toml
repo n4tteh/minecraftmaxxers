@@ -22,3 +22,7 @@ brightCageLanterns = false
 customWindowIcon = false
 #Item ids that lose their durability entirely and never wear out. Requires a restart.
 unbreakableItems = []
+#Glow lights give off light level 10 instead of 6. Requires Snowy Spirit. Requires a restart to take effect.
+brightGlowLights = false
+#Weed Brownies give 8 minutes of Peace instead of 40 seconds, like a real edible. Requires Nirvana. Requires a restart to take effect.
+nirvanaLongBrownieHigh = false

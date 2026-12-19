@@ -189,10 +189,6 @@
       "sha1": "d376d86db0cd3ab373f2b64ec6b84b115ff02b4c"
     },
     {
-      "path": "content/mods/farlands-nostalgia.json",
-      "sha1": "3f3ad3bc61fdac2350cb02d85a0a5f2a5c2622f9"
-    },
-    {
       "path": "content/mods/farmers-delight.json",
       "sha1": "1a2f4f5119ab12d3c4c9216d4d98926c4d3a4cc3"
     },
@@ -374,7 +370,7 @@
     },
     {
       "path": "content/mods/new_world.json",
-      "sha1": "a29597b8811dca2c3255d182ff0edc9b392cd06d"
+      "sha1": "9d06cf78ca2929b1a8e3d1c08596af9a8a79fb9a"
     },
     {
       "path": "content/mods/nirvana-mod.json",
@@ -403,6 +399,10 @@
     {
       "path": "content/mods/particular-reforged.json",
       "sha1": "6d30eb905fdf9142e550034c34115797dcce4474"
+    },
+    {
+      "path": "content/mods/paxi.json",
+      "sha1": "f53a13964a16c88e195f202608cb26afe1559f54"
     },
     {
       "path": "content/mods/pet-cemetery.json",
@@ -593,6 +593,10 @@
       "sha1": "512dd122c06fb575a45a33922e25bf5822efbd8c"
     },
     {
+      "path": "content/mods/yungs-api.json",
+      "sha1": "240c680d6ad45d7e0e475bd84f73e21267a463a2"
+    },
+    {
       "path": "content/resourcepacks/blocky-leaves.json",
       "sha1": "4bc17ebd4d0b4afb2979336d276fe35944d286d8"
     },
@@ -738,7 +742,7 @@
     },
     {
       "path": "overrides/config/caverns_and_chasms-common.toml",
-      "sha1": "5dba21a74b0414f92fa624d6e6d53e41fc252d95"
+      "sha1": "fb88fe1530f56d21c0fb38bbcb2461617b7b5277"
     },
     {
       "path": "overrides/config/cirrus-client.json",
@@ -898,7 +902,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "557c545971ec8cc88a2ae028c34ca2d44553cd6f"
+      "sha1": "b2a9601feedfd716cbc46fe8893a69ca451b816b"
     },
     {
       "path": "overrides/config/farmersdelight-client.toml",
@@ -974,7 +978,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "30e96280d4d9a62c0e11ff5d3dc8cf90b38ab6f5"
+      "sha1": "f932432c7f6237b7608623ad7cbdbef3afdd432f"
     },
     {
       "path": "overrides/config/irons_artifice-client.toml",
@@ -1054,7 +1058,7 @@
     },
     {
       "path": "overrides/config/moonlight-client.toml",
-      "sha1": "8841055c7986019791c4633ff6d088f5077f9659"
+      "sha1": "e0f2f6be9333f09818fe27e5b15291760000ca0f"
     },
     {
       "path": "overrides/config/moonlight-common.toml",
@@ -1146,7 +1150,7 @@
     },
     {
       "path": "overrides/config/particular-common.toml",
-      "sha1": "e9b0645797bab097665e8a152b54f83a12e49eea"
+      "sha1": "9b3f157725ed7bebc0d5b5517f8c475c1caefcb0"
     },
     {
       "path": "overrides/config/ponder-client.toml",
@@ -1158,7 +1162,7 @@
     },
     {
       "path": "overrides/config/raised.json",
-      "sha1": "5610cea936fad3b0bea9acc714cb774b64eac9c9"
+      "sha1": "24e0ed15e3714a838d910e97faa30cc0d3e566f4"
     },
     {
       "path": "overrides/config/reliable_advancements.json",
@@ -1278,7 +1282,7 @@
     },
     {
       "path": "overrides/config/serilum/collective.json",
-      "sha1": "c92ebcfb9fec122ec7bcbb61ecc48838d697579c"
+      "sha1": "5b828dfa1ad0faa45f15184a4c713b0b3adb1caa"
     },
     {
       "path": "overrides/config/serilum/weakerspiderwebs.json",
@@ -1286,7 +1290,7 @@
     },
     {
       "path": "overrides/config/simplenicknames/simplenicknames.toml",
-      "sha1": "2c3b9346aeafef3bedfefc319c68e6a69348ad27"
+      "sha1": "ded58ca67b119ddc6a94720e91d963893c241919"
     },
     {
       "path": "overrides/config/simulated-client.toml",
@@ -1299,6 +1303,10 @@
     {
       "path": "overrides/config/simulatedcoasters-common.toml",
       "sha1": "951bfbf6e95fdaabd6b70d59b7fe218a55c807b1"
+    },
+    {
+      "path": "overrides/config/skinrestorer/config.json",
+      "sha1": "2a889942ea0d4d0ebaa5375698050afff74facf0"
     },
     {
       "path": "overrides/config/slime_time.toml",
@@ -1334,15 +1342,15 @@
     },
     {
       "path": "overrides/config/spicedcider-client.toml",
-      "sha1": "fa00d3ec2d6afca27284a3b37f6fce93662ef858"
+      "sha1": "0fba91fa09bd33d33442cdef6e6f7a43fdb2c6b6"
     },
     {
       "path": "overrides/config/spicedcider-common.toml",
-      "sha1": "cfef38fa44fbd767eeae6ed855b7cd179316215f"
+      "sha1": "f799e608372482f3632b63f199ffc4f224e7c43f"
     },
     {
       "path": "overrides/config/spicedcider-startup.toml",
-      "sha1": "a02e4d4e899412a2621ef225a1df46dea954c518"
+      "sha1": "251fad81d26a9a2b0c877d922d4f9505db7fab95"
     },
     {
       "path": "overrides/config/stormiespiders/non-climbable-blocks.json",
@@ -1378,7 +1386,7 @@
     },
     {
       "path": "overrides/config/supplementaries-common.toml",
-      "sha1": "5925a96fc9a255364b1026f4b78e51c16c80f080"
+      "sha1": "d4c4e3603b85e646cbef4b3ff348a20e08e05d46"
     },
     {
       "path": "overrides/config/teallib-client.toml",
@@ -1473,6 +1481,594 @@
       "sha1": "508877395138d80547b5cb76e38f36b3ca982b98"
     },
     {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/LEIAME.txt",
+      "sha1": "9eca223d38168ffbef0772450d2d84dd1416e875"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/amplified/density.json",
+      "sha1": "cb5e502897c8087efdaa4326ea9f6fce2c25da22"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/amplified/surface_level.json",
+      "sha1": "755bc2217c68c392bdafa999bfec431bd4fa70a5"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/caves/density.json",
+      "sha1": "abd00bf9888812c8713ceede7d512ac59c0dcaf7"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/corner_farlands.json",
+      "sha1": "c49598bbd40ddebaf113ce028a753493cb43927b"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/corner_farlands_final.json",
+      "sha1": "0584dd0a769da7f1fb55518ce7f8c20d244607b7"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/corner_farlands_hills.json",
+      "sha1": "3737de21e9922e2d9e89c52de12b960ab00bd2b5"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/corner_farlands_layers.json",
+      "sha1": "2086b03d045386b413520471e9f372a613a33032"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/end/density.json",
+      "sha1": "7f27685c69e04c9deda5ad06cf8d1a32a80b7589"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/floating_islands/density.json",
+      "sha1": "2e84655c35a401c0b691c180d3233b8e6def32b6"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/in_farlands.json",
+      "sha1": "6ae0884c6848abf542aab682e70f18644f5fd817"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/in_farlands_nether.json",
+      "sha1": "9d7ce19e350ecf48caadbc3a69dea6471d941f03"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/in_farlands_nether_x.json",
+      "sha1": "11463c5b3f2043b6bcb1bb66535429169f8860b3"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/in_farlands_nether_z.json",
+      "sha1": "daf796b4c2322385b9f1e5b3a1bd15f1de216027"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/in_farlands_x.json",
+      "sha1": "11463c5b3f2043b6bcb1bb66535429169f8860b3"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/in_farlands_z.json",
+      "sha1": "daf796b4c2322385b9f1e5b3a1bd15f1de216027"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/large_biomes/density.json",
+      "sha1": "c70bf16e5ff23867253ada6634b9a8c2dd57b09a"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/large_biomes/surface_level.json",
+      "sha1": "09bf5b9495889e9d4dd0c8738a15549944af5f65"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/nether/density.json",
+      "sha1": "1514763242377cb32d29968ee85639c8c28213f4"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/overworld/density.json",
+      "sha1": "77e45f80ee561fc94a4018b388dea7604cda5689"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/overworld/surface_level.json",
+      "sha1": "b7ecbbfee0994cb8d7e5ea870cf5b11ab221cf60"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_00.json",
+      "sha1": "a45fc7c0dbc1605537d6fb9299b90e2877692df0"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_01.json",
+      "sha1": "07cf047467ae685b09808c5278a36661648ae991"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_02.json",
+      "sha1": "a727ea6c73ffc8f31f7e6281ca05a5ca978ca9db"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_03.json",
+      "sha1": "c195d19008bbff56aadb02191e5b8cc84cd556a8"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_04.json",
+      "sha1": "b7fad673194921646099f7601176a37dafd54126"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_05.json",
+      "sha1": "31292981ee491abc9c62839a75b5aef34459ec16"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_06.json",
+      "sha1": "185708fb1a3ac74c047aa86327158e039da3700a"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_07.json",
+      "sha1": "aeb2f26bb9452004210974b305670d6a9b937721"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_08.json",
+      "sha1": "1f689a4d952af221f6c353d28d1897fbf6f5902d"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_09.json",
+      "sha1": "d220935ea9561489698039ef166763ba738bf8f7"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_10.json",
+      "sha1": "22ca7a900528e06dda13a8fb7f9ccf06b2be1782"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_11.json",
+      "sha1": "3c2317c0f930a871d7dbca51969b70fc8d218017"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_12.json",
+      "sha1": "7b7b6011d0e7ca1501b64a497756497d86b296bc"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_13.json",
+      "sha1": "c0b134ea2f27d0403bdb3ef5bd2c3252433adc36"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_14.json",
+      "sha1": "b1c84f6ba3a73b4fd81c0db0365956f941e0dbd4"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_15.json",
+      "sha1": "047846cb72b3d713bd92aeb2f202392199020d3c"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_16.json",
+      "sha1": "df9d92314bc0738f7fff706c8b400547ff951be5"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_17.json",
+      "sha1": "d87bf1176ae122e2a641ed2aa8a71c89eb7ba9af"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_18.json",
+      "sha1": "176d9ff5eba9de103d5ce25dde414f5cf427d930"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_19.json",
+      "sha1": "84f990983bc14b1085807e7fbf41f3ae235b1012"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_20.json",
+      "sha1": "2a7f1850f1fbbcf738098ac36969aabd32299ff9"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_21.json",
+      "sha1": "f6027c5a585b96514c0da1ae31948a1d8d89b90b"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_22.json",
+      "sha1": "f7676c0447114f24ebcad4d18f92af23e9030e61"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_23.json",
+      "sha1": "841e2f34987dfcf7c01cf7b3f07f54797824415e"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_24.json",
+      "sha1": "e6000aaa36265b2d9fd683942d14edd582bf03bb"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_25.json",
+      "sha1": "35d17e13800703cecb0f2685c7cddf16fc529791"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_26.json",
+      "sha1": "e35acd28f110c5f6ed46c753ff050b3adfdf78c3"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_27.json",
+      "sha1": "e89194dfdb437ffa61454e9598080494b79da20a"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_28.json",
+      "sha1": "314cecaf231e53c269b5ff60fe87789e5173c974"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_29.json",
+      "sha1": "e8739c744576f625fe91c039cc90eee154c09823"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_30.json",
+      "sha1": "6c0d9b4fb344662822a7ec265dba2b830ac61066"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_31.json",
+      "sha1": "f03329fa79dd1e584e52dc917a85f724cb4bf2d2"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_32.json",
+      "sha1": "a42cc8359687345b5af72895bd3c2a866f63e714"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_33.json",
+      "sha1": "e79083d7b76605bc7726619ed7c35536f5953f7a"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_34.json",
+      "sha1": "e0e982ad8d1c56bdb416ba1cbf8385eaebabc569"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_35.json",
+      "sha1": "acc07b335b9a4e5e67d2262c4264b59ff5188c4a"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_36.json",
+      "sha1": "32118a99e30ea6db49cf3663658a129278904f4f"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_37.json",
+      "sha1": "3e4f0db4b74f1dd5583a112b63b64938036a3898"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_38.json",
+      "sha1": "7bdeede4c98cf8879cc8c28dd5c23c2fb65b8644"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_39.json",
+      "sha1": "0f9215b91ce6625e4d19a7585f2a61f4f485d7bb"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_40.json",
+      "sha1": "df70e4d5267ac92de92dcea5855ccd357972f8aa"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_41.json",
+      "sha1": "8d9408312ce3896a1db8f55bb99a4070b30f89cf"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_42.json",
+      "sha1": "6d1afb340ba6cb0cae4dd0ac677aeecd1baf189e"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_43.json",
+      "sha1": "fe5a645050aafb1c0f52d305e5d41402bcca1332"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_44.json",
+      "sha1": "1f2dafe7bf30fcedcac6d7329377caefb0d712f3"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_45.json",
+      "sha1": "a9ce2482798d436a9b7473eeb6af63872bc3c2fc"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_46.json",
+      "sha1": "95290b8b1e46644b022ff5a45e7cd4513b7a1364"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_47.json",
+      "sha1": "5ac1f567fbd5334d9abf3f8b67ddeec887136382"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_48.json",
+      "sha1": "9b24f38ba5e053b6a4d6d8c8d97820ced52e1f60"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/gate_49.json",
+      "sha1": "0ea40575572ec7af4c0d426ff6b2a6d4d23afa5d"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_00.json",
+      "sha1": "9bc5d159706eaaebfd2545d857b08f23eb71be87"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_01.json",
+      "sha1": "54a7699ac796d5fd831baf5ef25de10a584667ce"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_02.json",
+      "sha1": "706e5305e75120b99cc595bf09931106f03fd413"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_03.json",
+      "sha1": "5c623e8d534c089d035fdad74a51f47b8b9f65d0"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_04.json",
+      "sha1": "694def3fa8ef6c3ad52b446770d755bfe505dc74"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_05.json",
+      "sha1": "7253a03ae414d0b93b253233c8f5ed5984479da3"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_06.json",
+      "sha1": "8986d82f235e4d4a4d8227b5badc29994db62fe3"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_07.json",
+      "sha1": "6b581d38bf0c8921b64429065c9677f8d1cc01c0"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_08.json",
+      "sha1": "7a1bf40c6fe4edec75c06dad037f1f748f4cc95f"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_09.json",
+      "sha1": "2a7d40408b7627fcd58ba4c8e6d9d2770f454105"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_10.json",
+      "sha1": "d54cbba826b791aa0be4cb80b38953515e11e386"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_11.json",
+      "sha1": "80e978d1a493dafeab38bcc96bf39063a25969a5"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_12.json",
+      "sha1": "9b452fa705bbf0ebb2d8e4986b195b3f40cec685"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_13.json",
+      "sha1": "e47036fd915ff10bf437c168e28199f13e71e685"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_14.json",
+      "sha1": "fceb8ff8353f31765c59ceb0e3ad75d8395863ea"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_15.json",
+      "sha1": "7ef928ee71527cf376e4d2978ec8f99884351ca8"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_16.json",
+      "sha1": "54a7699ac796d5fd831baf5ef25de10a584667ce"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_17.json",
+      "sha1": "e4a0c3d1ce0a26bf90a1a3d06e3708c52aae7a45"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_18.json",
+      "sha1": "3e98f8cae5682483baad9ccfde6e97f6d9eafaf1"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_19.json",
+      "sha1": "d5e60b0146a4709850d08f671d853aa557f7a58c"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_20.json",
+      "sha1": "b84f4aac3cf67218709fc77797ad6c4a4dfbcf3d"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_21.json",
+      "sha1": "9bc5d159706eaaebfd2545d857b08f23eb71be87"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_22.json",
+      "sha1": "e4a0c3d1ce0a26bf90a1a3d06e3708c52aae7a45"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_23.json",
+      "sha1": "e6ca5fdafc3031796480b56108f18bd0d2949e9d"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_24.json",
+      "sha1": "2a7d40408b7627fcd58ba4c8e6d9d2770f454105"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_25.json",
+      "sha1": "7253a03ae414d0b93b253233c8f5ed5984479da3"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_26.json",
+      "sha1": "4b53f09c14c6c3cfa81d43625550e456457adda6"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_27.json",
+      "sha1": "99edb38b96aed7f9a22fed5b23d7fb270480a7d9"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_28.json",
+      "sha1": "e6ca5fdafc3031796480b56108f18bd0d2949e9d"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_29.json",
+      "sha1": "b784622132b534c9c6c910ea6eee1d54f296dee5"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_30.json",
+      "sha1": "bc0e79d95036eabad1cbad89cf3e334bbea748d1"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_31.json",
+      "sha1": "360f718ff63bfedbc66c2c5b35f3e53e3a4805a4"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_32.json",
+      "sha1": "e4a0c3d1ce0a26bf90a1a3d06e3708c52aae7a45"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_33.json",
+      "sha1": "f58c8c87197ff78cd7cf8c09f470f7fd8ad6d8d2"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_34.json",
+      "sha1": "f5b76c82076a02eba4e312d4f04874764dcd0783"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_35.json",
+      "sha1": "868c1f4fb2db7b66d67f9c07e20f7ed8855c31f6"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_36.json",
+      "sha1": "f416d057f4d51b7da9999492c448051b6b8090bf"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_37.json",
+      "sha1": "3e98f8cae5682483baad9ccfde6e97f6d9eafaf1"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_38.json",
+      "sha1": "868c1f4fb2db7b66d67f9c07e20f7ed8855c31f6"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_39.json",
+      "sha1": "eb17aaff9223fd9090faaaf61f658938818e4a15"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_40.json",
+      "sha1": "1622b9f82b3ece5ae0473e2e76e48a2057c30fc5"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_41.json",
+      "sha1": "b88159debd9ca3503864a9ea200882a8abd81cd4"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_42.json",
+      "sha1": "9b452fa705bbf0ebb2d8e4986b195b3f40cec685"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_43.json",
+      "sha1": "aab7132c53d2ae997d8ca4a3ccc58acb7dbdee8c"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_44.json",
+      "sha1": "87923a8b877346a2cd38603c6a676891e24133f9"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_45.json",
+      "sha1": "ae7eea05ccad4139f013503b93a9e05d8d9e9b58"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_46.json",
+      "sha1": "ad6df0f6536c03dda1b1b24ad6f8dfe98b88b369"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_47.json",
+      "sha1": "71b90a329a5c1384d77a679746c80ced4f98724b"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_48.json",
+      "sha1": "28d3237d10b71a09600d6100c21c474755cf3317"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/ring_49.json",
+      "sha1": "fc9a27758307500c9995f9468fa86b3d2ede0cbd"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/rings/select.json",
+      "sha1": "15b15890870201324141a473877a4c635ab32fd7"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/x_farlands.json",
+      "sha1": "6eab52af4630255972fd01a8719fd9e2b63c0d48"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/density_function/z_farlands.json",
+      "sha1": "d7b0038cb71eba77852f9e902de662a37209218f"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/farlands.json",
+      "sha1": "bee67993df09115c468c95849544c6b2745fb25c"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/rings/detail_a.json",
+      "sha1": "1d7c9a05455072def289acfd35edbd253b8d87ab"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/rings/detail_b.json",
+      "sha1": "9e23538542fb895b60a95d45af32f21500c0e496"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/rings/macro_a.json",
+      "sha1": "f5a82c1d30ad718d1669ae3567bfae5673d1d7c9"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/rings/macro_b.json",
+      "sha1": "d12e52686c3c2d7c200f96e436ef9707a0937285"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/rings/macro_c.json",
+      "sha1": "ff4c5e8415c3dc673b6618f28e99cbcf7e7eec88"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/rings/palette_a.json",
+      "sha1": "6c0334af8023c2176a79ea7bcd33f47aee13de7d"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/rings/palette_b.json",
+      "sha1": "c471a48dd39d85e1aa7738717173f7d9b67f25bc"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/rings/palette_c.json",
+      "sha1": "70c3d6dd518b94086c96a0ef060b3a6503617b28"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/rings/sheet_a.json",
+      "sha1": "990c82c02ce031944654db9ce461578f57daafff"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/rings/sheet_b.json",
+      "sha1": "70c3d6dd518b94086c96a0ef060b3a6503617b28"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/rings/spike_a.json",
+      "sha1": "70c3d6dd518b94086c96a0ef060b3a6503617b28"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/rings/spike_b.json",
+      "sha1": "990c82c02ce031944654db9ce461578f57daafff"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/rings/vein_a.json",
+      "sha1": "9e23538542fb895b60a95d45af32f21500c0e496"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/farlands/worldgen/noise/rings/vein_b.json",
+      "sha1": "5946b3cc4084d3687ce8461cf716f1f9561d1de5"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/minecraft/worldgen/noise_settings/amplified.json",
+      "sha1": "3beaa49f504819bde301f3fd37abd77c9c27919d"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/minecraft/worldgen/noise_settings/caves.json",
+      "sha1": "ec8706d60deb2fdcc697ecd6a57542c19a425ee5"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/minecraft/worldgen/noise_settings/end.json",
+      "sha1": "0e8cb113e110425a8366f211ebd924844b24ca84"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/minecraft/worldgen/noise_settings/floating_islands.json",
+      "sha1": "f849aa030ec32d275f26533e9e3aab5f6395d6bc"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/minecraft/worldgen/noise_settings/large_biomes.json",
+      "sha1": "328fbffd82fcec1c0f0af5cccb998eba5b1f1479"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/minecraft/worldgen/noise_settings/nether.json",
+      "sha1": "ee6356ce83ed90a2eea02695bf3835bbd7b319c8"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/data/minecraft/worldgen/noise_settings/overworld.json",
+      "sha1": "e593f41c92859e35397431f635f2bb5a0bcda211"
+    },
+    {
+      "path": "overrides/datapacks/Farlands_Nostalgia-1.0.1-MC1.21.1/pack.mcmeta",
+      "sha1": "a6cd984cdbc85a52f3a4eec0749802879955f215"
+    },
+    {
       "path": "overrides/defaultconfigs/biolith/general.json",
       "sha1": "67fc13adf7658431900e6a4a8c686644764dfb1e"
     },
@@ -1506,7 +2102,7 @@
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "ff2b85d3dc8629a58535414406960ddbf3bc5042"
+      "sha1": "a3d5f145ffb418f4d0eae42d9f7c6e8be5d145ba"
     },
     {
       "path": "overrides/packweaver.jar",
@@ -1531,6 +2127,658 @@
     {
       "path": "overrides/particular_cache/sp_The_Wicked_Mire_of_Dogs/notice_1.6.0",
       "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/appleskin/textures/gui/sprites/tooltip_hunger_outline.png",
+      "sha1": "90603f246bab26e4e674d3f87e8f27b390c32d86"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/appleskin/textures/icons.png",
+      "sha1": "564671575774df557041763328a6330212b0aac5"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/farmersdelight/textures/gui/cooking_pot.png",
+      "sha1": "66f2d59f36d1c6e79219956738bcba535eb56369"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/farmersdelight/textures/gui/fd_icons.png",
+      "sha1": "2cbd3e74a8514e661ccefca106850d90f48de651"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/anvil.png",
+      "sha1": "3e835df1b9b4d4d191c49daa0f9f986d9b3d1682"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/beacon.png",
+      "sha1": "ff3b0bd3596e780b428778917ef4fb80f6acae77"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/blast_furnace.png",
+      "sha1": "442f781f2192be1f3c5c62dd3cdaf84b799b501a"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/brewing_stand.png",
+      "sha1": "7f7c8cad9ab8fb08b0c7beb1f72236c444b349c7"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/cartography_table.png",
+      "sha1": "3502eef1054ce461b0fb516e0d4c520a637b0024"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/crafter.png",
+      "sha1": "c3ff07cd385547a6682441174b9b5b16f8dd8258"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/crafting_table.png",
+      "sha1": "dff0ec5e4beded6cfd9e513f1bd7c90282a2c4d8"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/creative_inventory/tab_inventory.png",
+      "sha1": "c2171ad0be4ad4105ecf06d1543d612b5fea57c2"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/creative_inventory/tab_item_search.png",
+      "sha1": "0ae332808292be51efe1e397f94ade078f360793"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/creative_inventory/tab_items.png",
+      "sha1": "f7d7288a8bc06880d12e267315bd208cc9775587"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/dispenser.png",
+      "sha1": "2386b5476ec44d39b2f4565e99ee13ffe485ea09"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/enchanting_table.png",
+      "sha1": "608d78868eebcbab183ec66301fe660a840647c5"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/furnace.png",
+      "sha1": "442f781f2192be1f3c5c62dd3cdaf84b799b501a"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/generic_54.png",
+      "sha1": "51d997adca2fc2b5adaaedf15c3e9b067d3c73ce"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/grindstone.png",
+      "sha1": "34968fcc56c4db9bb7aad3b5a14665ea4adce1f7"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/hopper.png",
+      "sha1": "1e0cebb03a8b1f6e2e5e554577886f9f0da01ee9"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/horse.png",
+      "sha1": "6b42f8f75b9f7cd4f1f0311b77b222a27814f8de"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/inventory.png",
+      "sha1": "c043166fdcd9b1f4b0c8c5f7eb74c33004bd4c3f"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/loom.png",
+      "sha1": "e8aead1d29b6e71d530b175e1262ba7263a1f70b"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/nautilus.png",
+      "sha1": "40b7e0dd4ebe2af42408cc8b307ab9deb7760ed9"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/shulker_box.png",
+      "sha1": "3c2f43133f62b3279159b66092f06bb0c1d07a46"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/smithing.png",
+      "sha1": "168357b73cb11dabe63bf0e89fe41cc04905b0a6"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/smoker.png",
+      "sha1": "442f781f2192be1f3c5c62dd3cdaf84b799b501a"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/stonecutter.png",
+      "sha1": "681f1a68afbe550ee33db9c6071f2da9f08a29bd"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/container/villager.png",
+      "sha1": "39ad2ae7a14d26e54ff06afbf30cb46696a2b505"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/anvil/error.png",
+      "sha1": "58e9ab6f554173e0a7f40f80ee4c47c4ca1da9ad"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/anvil/text_field.png",
+      "sha1": "545aa80ff474fd05e84ec18bcaf829000908c54c"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/anvil/text_field_disabled.png",
+      "sha1": "70c9a0f6c3b9588c4f7dbbf4e9a216e0d768a97e"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/beacon/button.png",
+      "sha1": "9a41173645cf31b903687e428e019dbc5dcfa924"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/beacon/button_selected.png",
+      "sha1": "ea759b5681e647d04df56670391f83989312b3db"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/blast_furnace/burn_progress.png",
+      "sha1": "8b18b72ae19a6a4baf4d01c5fd90b891182da999"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/blast_furnace/lit_progress.png",
+      "sha1": "cfd29dcfd7693eb4c4e89c75951b7c32603e8145"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/crafter/disabled_slot.png",
+      "sha1": "e1b697e9558aa16963a186785840a5f7ead4282e"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/scroller.png",
+      "sha1": "4fc48e17083cef96885ef97cb52052b9498a10e6"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/scroller_disabled.png",
+      "sha1": "86e068437544a158491f80d513c8323767e43a40"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_1.png",
+      "sha1": "3979a527482e5b8c5c768d7dbc01dbc056bf1658"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_2.png",
+      "sha1": "708e22493f638aa6e739473fb5a9a01783af6f6e"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_3.png",
+      "sha1": "708e22493f638aa6e739473fb5a9a01783af6f6e"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_4.png",
+      "sha1": "708e22493f638aa6e739473fb5a9a01783af6f6e"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_5.png",
+      "sha1": "708e22493f638aa6e739473fb5a9a01783af6f6e"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_6.png",
+      "sha1": "708e22493f638aa6e739473fb5a9a01783af6f6e"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_7.png",
+      "sha1": "6c2d2250b36622e6b25a5a282a3f6aadda9a73bc"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_1.png",
+      "sha1": "cd5c6b6524c7fa1daefa66793b60e1dda408f411"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_2.png",
+      "sha1": "cd5c6b6524c7fa1daefa66793b60e1dda408f411"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_3.png",
+      "sha1": "cd5c6b6524c7fa1daefa66793b60e1dda408f411"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_4.png",
+      "sha1": "cd5c6b6524c7fa1daefa66793b60e1dda408f411"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_5.png",
+      "sha1": "cd5c6b6524c7fa1daefa66793b60e1dda408f411"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_6.png",
+      "sha1": "cd5c6b6524c7fa1daefa66793b60e1dda408f411"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_7.png",
+      "sha1": "cd5c6b6524c7fa1daefa66793b60e1dda408f411"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_1.png",
+      "sha1": "a4381066fd31fc7559f31dde0732d73fd3a9f89c"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_2.png",
+      "sha1": "c44d3db9c12ac10cfe5a5b2119f2f71c0e385961"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_3.png",
+      "sha1": "c44d3db9c12ac10cfe5a5b2119f2f71c0e385961"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_4.png",
+      "sha1": "c44d3db9c12ac10cfe5a5b2119f2f71c0e385961"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_5.png",
+      "sha1": "c44d3db9c12ac10cfe5a5b2119f2f71c0e385961"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_6.png",
+      "sha1": "c44d3db9c12ac10cfe5a5b2119f2f71c0e385961"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_7.png",
+      "sha1": "2d2110c5beddf2cee034f27355255bcab2f112ae"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_1.png",
+      "sha1": "661fb7b8fb6bd3142914248256e249fc5171ecf9"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_2.png",
+      "sha1": "661fb7b8fb6bd3142914248256e249fc5171ecf9"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_3.png",
+      "sha1": "661fb7b8fb6bd3142914248256e249fc5171ecf9"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_4.png",
+      "sha1": "661fb7b8fb6bd3142914248256e249fc5171ecf9"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_5.png",
+      "sha1": "661fb7b8fb6bd3142914248256e249fc5171ecf9"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_6.png",
+      "sha1": "661fb7b8fb6bd3142914248256e249fc5171ecf9"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_7.png",
+      "sha1": "661fb7b8fb6bd3142914248256e249fc5171ecf9"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot.png",
+      "sha1": "1f273508bf75e0fcb1ef704451049c2707901d46"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot_disabled.png",
+      "sha1": "a0f30e3d75eba71b5da3dd386a8a46f753ed720b"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot_highlighted.png",
+      "sha1": "9e75a410a79ec55a26e2f85471d0c9fdfaf23d67"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/furnace/burn_progress.png",
+      "sha1": "8b18b72ae19a6a4baf4d01c5fd90b891182da999"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/furnace/lit_progress.png",
+      "sha1": "cfd29dcfd7693eb4c4e89c75951b7c32603e8145"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/loom/pattern.png",
+      "sha1": "54b9e5a55c33fcd939af376ff577b8f58d33bd9f"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/loom/pattern_highlighted.png",
+      "sha1": "745d2fc521e026caf611e5f3a90eeeb8018e97b2"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/loom/pattern_selected.png",
+      "sha1": "0924c03a12d410560a7ac7e238d159fe9563135e"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/loom/scroller.png",
+      "sha1": "4fc48e17083cef96885ef97cb52052b9498a10e6"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/loom/scroller_disabled.png",
+      "sha1": "86e068437544a158491f80d513c8323767e43a40"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/slot.png",
+      "sha1": "5c9dc51a1e0fe1edf668b58ac70c49f63381f88f"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/smithing/error.png",
+      "sha1": "58e9ab6f554173e0a7f40f80ee4c47c4ca1da9ad"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/smithing/text_field_disabled.png",
+      "sha1": "70c9a0f6c3b9588c4f7dbbf4e9a216e0d768a97e"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/smoker/burn_progress.png",
+      "sha1": "8b18b72ae19a6a4baf4d01c5fd90b891182da999"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/smoker/lit_progress.png",
+      "sha1": "cfd29dcfd7693eb4c4e89c75951b7c32603e8145"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/stonecutter/recipe.png",
+      "sha1": "352d94148706354ad02f148d7ae4764d2221ee6e"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/stonecutter/recipe_highlighted.png",
+      "sha1": "1e0b63ba8e46c645a89a592c6dbd48c4fc5339bf"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/stonecutter/recipe_selected.png",
+      "sha1": "d4b4277c6869928f9ef61f8c8488cc2880a12b4e"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/stonecutter/scroller.png",
+      "sha1": "4fc48e17083cef96885ef97cb52052b9498a10e6"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/stonecutter/scroller_disabled.png",
+      "sha1": "86e068437544a158491f80d513c8323767e43a40"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/villager/out_of_stock.png",
+      "sha1": "0b2db43d3ce80177772c5b32bed5af261e030dc5"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/villager/scroller.png",
+      "sha1": "2f4b69ebc8a79ded8f0769500e8fd2f46a589f35"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/container/villager/scroller_disabled.png",
+      "sha1": "3aea0d149a0bc53db8c00e65b549a309883fd8de"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/air.png",
+      "sha1": "58aa2f0765a7bdc498e1090bedbc4a7f210d1b7a"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/air_bursting.png",
+      "sha1": "cb4aae0664f3886a498121a83636423fce2d772b"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/air_empty.png",
+      "sha1": "86e492bdecea128b47cb54e996b97bf55826d5b5"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/armor_empty.png",
+      "sha1": "8f226893e90f69a3101b3f2476198b0c84e4a980"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/armor_full.png",
+      "sha1": "64118dd97271f2807cef446f2721ff4fed499e53"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/armor_half.png",
+      "sha1": "e9fa80e29aad1a9247dff205c5cb206ed083b7a1"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/crosshair.png",
+      "sha1": "965f5e1ad362da3265c3d9ff44e8a290853d870b"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/experience_bar_background.png",
+      "sha1": "625435ec8171b5ced331cf63e99dd25ab8c85975"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/experience_bar_progress.png",
+      "sha1": "a96cf67e7cc17503b6b44a0597cdb02f73ced410"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/food_empty.png",
+      "sha1": "0bf0d5d1fa2dbf87718d22d887426b78ecabf129"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/food_empty_hunger.png",
+      "sha1": "954025822bc59a095f630e7af912568900712da2"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/food_full.png",
+      "sha1": "75844aed65e888983616097c2413b5e6802109dd"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/food_full_hunger.png",
+      "sha1": "18634c3b6f275ec55695a22b6094fec3cda2e035"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/food_half.png",
+      "sha1": "17763164c6c26415b03b3453e4035471abb40c15"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/food_half_hunger.png",
+      "sha1": "98f8a2f60bfa69d428c1c51a6f3d22c1aad2501a"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_full.png",
+      "sha1": "cf1d75c2f5e98f2ea6566da3124bd4e011e71e2a"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_full_blinking.png",
+      "sha1": "bd9729728a69bd4a55b5b0fd8ea880f46ed3b7b1"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_half.png",
+      "sha1": "bb6f9b039f7ff56b2898b3970bb816316a2c7567"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_half_blinking.png",
+      "sha1": "670b8e6a9fb8a5afa78ff3b0e430cb7df1147d7a"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_full.png",
+      "sha1": "e3c172c6262074f2101013dd50fa1bbcc959b969"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_full_blinking.png",
+      "sha1": "e3c172c6262074f2101013dd50fa1bbcc959b969"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_half.png",
+      "sha1": "b4af357387a43b8fc1fea4615fc69455d7eb2255"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_half_blinking.png",
+      "sha1": "b4af357387a43b8fc1fea4615fc69455d7eb2255"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/container.png",
+      "sha1": "aca9c08b565bda72345f27bb8b6a3f9ed5bea38b"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/container_blinking.png",
+      "sha1": "a28e6c49cddad29bd35aef8c5678ad20c0bdaa5a"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/container_blinking_hardcore.png",
+      "sha1": "a28e6c49cddad29bd35aef8c5678ad20c0bdaa5a"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/container_hardcore.png",
+      "sha1": "aca9c08b565bda72345f27bb8b6a3f9ed5bea38b"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/frozen_full.png",
+      "sha1": "771fa2ab43b5cddb2d5fa063c082c07d28d89950"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/frozen_full_blinking.png",
+      "sha1": "1dd2584cb67f141bc0bfae0643f37bcbd2e8a3d9"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/frozen_half.png",
+      "sha1": "b09f4591c95bc1d71d507b7bd77c608bb4cc7b83"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/frozen_half_blinking.png",
+      "sha1": "f4cd5c6372005bc5a84f929717055012ea9c3261"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/frozen_harcore_half_blinking.png",
+      "sha1": "2603f213f4701ce9ea05684cf5edf7e948169dea"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_full.png",
+      "sha1": "ccd09287465a8434270d3c6854daaf74eae1e850"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_full_blinking.png",
+      "sha1": "177450e1a484c01e44edbc6a182d81d19b1b2264"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_half.png",
+      "sha1": "8dfb8851a8ab3c3f7aea8f1a5a204a1dd157bc32"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/full.png",
+      "sha1": "0f29f18cd8622917564586bf70f38e800d1ffa32"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/full_blinking.png",
+      "sha1": "b586b0385b27ebd31771825c75a991088771cc12"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/half.png",
+      "sha1": "342b58235bcb55e12af843dcf354e6e03bf2257b"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/half_blinking.png",
+      "sha1": "51781e9f28e6fc7cc1efe578b6cede41625b12e7"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/hardcore_full.png",
+      "sha1": "ed98f67bee57882889c16e5bd885db62c32625eb"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/hardcore_full_blinking.png",
+      "sha1": "dd5987f9cefa90157e26adf1e9e227d8f3e4c408"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/hardcore_half.png",
+      "sha1": "54ffc61013909058630245f41dd0ab3b7f841ca4"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/hardcore_half_blinking.png",
+      "sha1": "7e6b27c1def37f10e9af0f3b504fb2e954722c1c"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_full.png",
+      "sha1": "3c614901e457c1430bedb6dbc503914cefc7f159"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_full_blinking.png",
+      "sha1": "631f046afc64bb3067819cb970a6540e2fb863a1"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_half.png",
+      "sha1": "33c14683a672de1106087f3642a0d0e9d0f7d983"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_half_blinking.png",
+      "sha1": "94546660058c32f3cbf4486153bb1c4f89e1d8b3"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_full.png",
+      "sha1": "03ecaea26fb8fb9a9bbbb5ee22a9ce5d7256d696"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_full_blinking.png",
+      "sha1": "89443110fe81061c3be09d8ea3d0e8f1ddc191f3"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_half.png",
+      "sha1": "208281d5d1de1a6d015433e02066835d3ec14bee"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_half_blinking.png",
+      "sha1": "ae89e895904ac0a1c62ee677629de467cb029cc3"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/vehicle_container.png",
+      "sha1": "5f3409f356a48db110dc5584d75a99a861838f95"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/vehicle_full.png",
+      "sha1": "bb89437201ee732886268e2075ec6d3f222bc6d8"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/vehicle_half.png",
+      "sha1": "a9ccd6557c91498c88a13b53e5ea6f30b4753994"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/withered_full.png",
+      "sha1": "a0dbc992723d7b74774a54bd90c7aa1c7a3ff314"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/withered_full_blinking.png",
+      "sha1": "93d03d85557d21e4537f2dcbc9460c035f0f6b5b"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/withered_half.png",
+      "sha1": "cddef9f5b8079bda2a2899d3761b3ebfc3c14f9e"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/withered_half_blinking.png",
+      "sha1": "0a1ac6fd74174b8a39f0cd87f7131138b5eae1d2"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_full.png",
+      "sha1": "fc93d62d896adba66ec0580ee0bdf3da9333a3b6"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_full_blinking.png",
+      "sha1": "ea0c96e21f28455f899124ef805f3bba534a6fd9"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_half.png",
+      "sha1": "24103b2c35df062cdde336e9613adf8ff40ed6a0"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_half_blinking.png",
+      "sha1": "261873aedd9d837dac07668873e8b9b29f2402cc"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/hotbar.png",
+      "sha1": "b4cb164e69c1fdc057411a6aeec1b6df4ba10f08"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_left.png",
+      "sha1": "42056b130ed9ac98d8813a14dd971ac32eb8fac2"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_right.png",
+      "sha1": "cdd3a87ea2c27b47b170b50341c7b9895cb152ef"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/hotbar_selection.png",
+      "sha1": "0cab3261ed9e7ce31298ff64816d4aed26dfd3d5"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/jump_bar_background.png",
+      "sha1": "e483354b416373312cd8897d3b2d493a20e77149"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/jump_bar_cooldown.png",
+      "sha1": "c668ec5e70b891212322535b3853f4ff8c9d5e6c"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/jump_bar_progress.png",
+      "sha1": "3868e4a11f7d46ec12d07008986d5127cb517068"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/minecraft/textures/gui/sprites/hud/locator_bar_background.png",
+      "sha1": "885531c2989df4001ebea092faccfe99a4c177f6"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/assets/overflowingbars/textures/gui/icons.png",
+      "sha1": "6eaeaa38f27c386a0e528a09420ba7b4a1f15ede"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/pack.mcmeta",
+      "sha1": "ced1c55cfb32809b7a30d8514d0b455d359b7ed1"
+    },
+    {
+      "path": "overrides/resourcepacks/Something's GUI v0.4/pack.png",
+      "sha1": "c1eea19af9f1d8815b14b3ec5dc6af32343fb808"
     }
   ]
 }

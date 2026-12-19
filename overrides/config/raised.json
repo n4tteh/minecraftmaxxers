@@ -11,6 +11,9 @@
         },
         "minecraft:hotbar": {
           "position": "BOTTOM"
+        },
+        "spicedcider:hunger": {
+          "position": "BOTTOM"
         }
       }
     }

@@ -1,0 +1,9 @@
+﻿{
+  "type": "minecraft:gradient",
+  "axis": "y",
+  "tiling": "clamp_to_edge",
+  "from_coordinate": 63,
+  "to_coordinate": 64,
+  "from_value": 1.0,
+  "to_value": -1.0
+}

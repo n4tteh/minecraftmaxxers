@@ -1,0 +1,63 @@
+{
+  "type": "minecraft:max",
+  "left": "minecraft:overworld_amplified/final_density",
+  "right": {
+    "type": "minecraft:max",
+    "left": {
+      "type": "minecraft:add",
+      "left": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:abs",
+          "input": {
+            "type": "minecraft:noise",
+            "noise": "farlands:rings/macro_a",
+            "xz_scale": 1,
+            "y_scale": 0,
+            "shift_x": 0,
+            "shift_y": 0,
+            "shift_z": 0
+          }
+        },
+        "right": 1.65
+      },
+      "right": {
+        "type": "minecraft:gradient",
+        "axis": "y",
+        "tiling": "clamp_to_edge",
+        "from_coordinate": 20,
+        "to_coordinate": 180,
+        "from_value": 0.9,
+        "to_value": -1.8
+      }
+    },
+    "right": {
+      "type": "minecraft:add",
+      "left": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:abs",
+          "input": {
+            "type": "minecraft:noise",
+            "noise": "farlands:rings/macro_c",
+            "xz_scale": 1,
+            "y_scale": 0,
+            "shift_x": 0,
+            "shift_y": 0,
+            "shift_z": 0
+          }
+        },
+        "right": 1.45
+      },
+      "right": {
+        "type": "minecraft:gradient",
+        "axis": "y",
+        "tiling": "clamp_to_edge",
+        "from_coordinate": 120,
+        "to_coordinate": 280,
+        "from_value": 0.75,
+        "to_value": -1.8
+      }
+    }
+  }
+}
