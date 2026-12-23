@@ -12,3 +12,4 @@ options.txt
 servers.dat
 mods/
 resourcepacks/
+config/babble-client.toml
