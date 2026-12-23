@@ -1,0 +1,9 @@
+{
+  "id": "voyaged:shieldss",
+  "type": "remi:group",
+  "contents": [
+    "#shieldexp:shield",
+    "c:tools/shield",
+    "subterrous:bulwark"
+  ]
+}

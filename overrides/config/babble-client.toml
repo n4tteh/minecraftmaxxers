@@ -1,0 +1,25 @@
+[voice]
+	# Your voice pitch
+	# Default: 1.0
+	# Range: 0.5 ~ 2.0
+	pitch = 1.0
+	# How fast your text is typed out, in characters per second
+	# Default: 18.0
+	# Range: 4.0 ~ 40.0
+	speed = 18.0
+	# Your text outline color
+	outlineColor = "#000000"
+	# Your voice type
+	voiceType = "male"
+
+[display]
+	# Show babbles above other players' heads
+	showBubbles = true
+	# Play babble sounds
+	playBabble = true
+	# Babble volume
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	volume = 0.5
+	# Animate heads while players babble
+	headBob = true

@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:cushions",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:cushions"
+  ]
+}

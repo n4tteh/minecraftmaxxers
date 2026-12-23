@@ -1,0 +1,23 @@
+{
+  "name": "Big Brain",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "jRRBLkzK",
+      "slug": "big-brain",
+      "versionId": "oECiw0mD",
+      "versionNumber": "2.2.10",
+      "filename": "bigbrain-2.2.10-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/jRRBLkzK/versions/oECiw0mD/bigbrain-2.2.10-1.21.1.jar",
+      "sha1": "5c784bf583eacba5f88b7d3e8bf611cd10e8a359",
+      "sha512": "baaf7c0b1a9bd54d0fbf046e8bd9d59d3a74d0fcdc894db4182edfc82ba2cfa0a1103e106c5d735053e620b6000e7e49d8b9dd23377e498ec4fb18872aa055c0",
+      "fileSize": 86565
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

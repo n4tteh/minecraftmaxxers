@@ -1,0 +1,23 @@
+{
+  "name": "Reliable Gliders",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "pVIWsXir",
+      "slug": "reliable-gliders",
+      "versionId": "xMpRGqA5",
+      "versionNumber": "2.2.3+1.21.1-neoforge",
+      "filename": "reliable_gliders-2.2.3+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/pVIWsXir/versions/xMpRGqA5/reliable_gliders-2.2.3%2B1.21.1-neoforge.jar",
+      "sha1": "7155ceeda41f8bf43e031852eeb4a72168cd46c3",
+      "sha512": "64ebf2dcb59aa349d1184cbf0bc0acd3d9d05bc7c4f47011c8e3faa1c10bb492a226b7e44bbde22780a9b1649051332168938753702f0924fb349739fe9b3f8b",
+      "fileSize": 67470
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -26,6 +26,9 @@
 			unlit_lantern = true
 			unlit_soul_lantern = true
 
+		[types.lantern.subterrous]
+			redstone_lantern = true
+
 		[types.wood_type.caverns_and_chasms]
 			azalea = true
 
@@ -57,6 +60,10 @@
 
 		[types.wood_type.newworld]
 			fir = true
+
+		[types.wood_type.subterrous]
+			rootwood = true
+			virid = true
 
 		[types.leaves_type.minecraft]
 			pale_oak = true
@@ -94,6 +101,10 @@
 
 		[types.leaves_type.newworld]
 			fir = true
+
+		[types.leaves_type.subterrous]
+			yellow_azalea = true
+			white_azalea = true
 
 		[entries.wood_type.farmersdelight]
 			cabinet = true

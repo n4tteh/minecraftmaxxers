@@ -32,6 +32,89 @@
       "title": "Create Simulated",
       "icon": "simulated:contraption_diagram",
       "background": "simulated:textures/gui/advancement.png"
+    },
+    "minecraft:story/root": {
+      "title": "Minecraft",
+      "icon": "minecraft:grass_block",
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "minecraft:nether/root": {
+      "title": "Nether",
+      "icon": "minecraft:red_nether_bricks",
+      "background": "minecraft:textures/gui/advancements/backgrounds/nether.png"
+    },
+    "aquamirae:adventure/root": {
+      "title": "Aquamirae",
+      "icon": "aquamirae:rune_of_the_storm",
+      "background": "minecraft:textures/block/blue_ice.png"
+    },
+    "block_factorys_bosses:die_boss": {
+      "title": "Bosses\u0027 Rise",
+      "icon": "block_factorys_bosses:achievement_icons",
+      "background": "block_factorys_bosses:textures/screens/blackstone.png"
+    },
+    "dungeons_arise:wda_root": {
+      "title": "When Dungeons Arise",
+      "icon": "minecraft:golden_sword",
+      "background": "minecraft:textures/block/mangrove_planks.png"
+    },
+    "irons_artifice:blackpowder_heart": {
+      "title": "Iron\u0027s Arms \u0027n Artifice",
+      "icon": "irons_artifice:blackpowder",
+      "background": "minecraft:textures/block/stripped_dark_oak_log.png"
+    },
+    "nethermore:root": {
+      "title": "Nethermore, Nevermore.",
+      "icon": "minecraft:obsidian",
+      "background": "nethermore:textures/block/tumor_block.png"
+    },
+    "minecraft:husbandry/root": {
+      "title": "Husbandry",
+      "icon": "minecraft:hay_block",
+      "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png"
+    },
+    "minecraft:end/root": {
+      "title": "The End",
+      "icon": "minecraft:end_stone",
+      "background": "minecraft:textures/gui/advancements/backgrounds/end.png"
+    },
+    "deeperdarker:main/root": {
+      "title": "Sculk Story",
+      "icon": "minecraft:sculk",
+      "background": "deeperdarker:textures/gui/advancements/root.png"
+    },
+    "dungeons_arise:find_fishing_hut": {
+      "title": "Fishing In The Dark",
+      "icon": "minecraft:fishing_rod"
+    },
+    "enchantplus:root": {
+      "title": "NeoEnchant+",
+      "icon": "minecraft:enchanting_table",
+      "background": "minecraft:textures/block/quartz_block_side.png"
+    },
+    "fieldguide:root": {
+      "title": "Field Guide",
+      "icon": "minecraft:spyglass",
+      "background": "minecraft:textures/block/oak_log.png"
+    },
+    "irons_spellbooks:irons_spellbooks/root": {
+      "title": "Iron\u0027s Spells \u0027n Spellbooks",
+      "icon": "irons_spellbooks:gold_spell_book",
+      "background": "irons_spellbooks:textures/block/pedestal_side.png"
+    },
+    "netherexp:nether/soul_sand_valley/big_brain_time": {
+      "title": "Yeah, This is Big Brain Time",
+      "icon": "netherexp:cerebrage_claret_stem"
+    },
+    "creaturefeature:root": {
+      "title": "Creature Feature.",
+      "icon": "creaturefeature:sleeping_powder",
+      "background": "creaturefeature:textures/gui/eeper_advancement.png"
+    },
+    "subterrous:root": {
+      "title": "Subterrous",
+      "icon": "subterrous:throwing_pick",
+      "background": "minecraft:textures/block/deepslate.png"
     }
   }
 }

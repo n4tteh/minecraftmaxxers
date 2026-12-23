@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:suspicious_pipes",
+  "type": "remi:group",
+  "contents": [
+    "nirvana:suspicious_pipe"
+  ]
+}

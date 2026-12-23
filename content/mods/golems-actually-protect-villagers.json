@@ -1,0 +1,23 @@
+{
+  "name": "Golems Actually Protect Villagers",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "FbJqfA7u",
+      "slug": "golems-actually-protect-villagers",
+      "versionId": "ten5VR9J",
+      "versionNumber": "3.0.0",
+      "filename": "golems_actually_protect_villagers-neoforge-1.21.1-3.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/FbJqfA7u/versions/ten5VR9J/golems_actually_protect_villagers-neoforge-1.21.1-3.0.0.jar",
+      "sha1": "3769e3de59a6b5e753bd277ba49f2c9069a08bb2",
+      "sha512": "b411d3178df127ae4de0d2c0eb9c235ac10af9f7170511010e0b484160307076daf2d6b07732304f29d81bc4bc5aced3b4598fc30c6419a8f490c695661257b1",
+      "fileSize": 110360
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

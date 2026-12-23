@@ -1,0 +1,14 @@
+# Send babbles for chat messages
+enabled = true
+# Players within this many blocks of the speaker receive the babble
+# Default: 48
+# Range: 8 ~ 256
+range = 48
+# Longer messages are truncated
+# Default: 120
+# Range: 10 ~ 256
+maxMessageLength = 120
+# Minimum ticks between babbles from the same player (anti-spam)
+# Default: 10
+# Range: 0 ~ 200
+cooldownTicks = 10

@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:spears",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:spears"
+  ]
+}

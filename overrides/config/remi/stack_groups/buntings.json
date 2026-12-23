@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:buntings",
+  "type": "remi:group",
+  "contents": [
+    "#supplementaries:buntings"
+  ]
+}

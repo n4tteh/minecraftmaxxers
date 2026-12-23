@@ -26,7 +26,7 @@
 	#keep the experience bar and jump bar visible
 	locator_display_info_bar = true
 	#display compass targets such as Lodestones and death locations
-	locator_display_compass_info = false
+	locator_display_compass_info = true
 	#display player heads instead of colored player markers
 	locator_display_player_heads = true
 	#display cardinal directions [N, S, E, W]

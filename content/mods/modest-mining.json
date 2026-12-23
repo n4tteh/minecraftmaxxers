@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "5QcDoykP",
       "slug": "modest-mining",
-      "versionId": "90MqjPXB",
-      "versionNumber": "1.5.0-1.21.1",
-      "filename": "modestmining-1.21.1-1.5.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/5QcDoykP/versions/90MqjPXB/modestmining-1.21.1-1.5.0.jar",
-      "sha1": "5b6cc6bbaf3e98a35de4f32c0f23c209842c2bbb",
-      "sha512": "a623961464cffe020262f6f19933072fd35d4bf7ded1a1af99c8deec43a5a33db8ec9dfdd58103f3168928d335384fa33eb7e6bf7a99fe0894db579c023f5f3c",
-      "fileSize": 1151908
+      "versionId": "K6Xaa2j7",
+      "versionNumber": "1.6.0-1.21.1",
+      "filename": "modestmining-1.21.1-1.6.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/5QcDoykP/versions/K6Xaa2j7/modestmining-1.21.1-1.6.0.jar",
+      "sha1": "7bc0668bfaeab4970d10c14c0dd3e3e8971a3407",
+      "sha512": "835faa9f01218d5bfa01d3ef383ddf5028338d415c9eefa48c364453f5545645efde271d5f2205c687690d90136ce2d3a51b747be7d5b125e2e58a2c04c3c30a",
+      "fileSize": 1343087
     }
   },
   "dependents": [],

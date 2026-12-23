@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:hammers",
+  "type": "remi:group",
+  "contents": [
+    "#c:tools/hammer"
+  ]
+}

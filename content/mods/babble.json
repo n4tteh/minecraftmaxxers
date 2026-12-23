@@ -1,0 +1,23 @@
+{
+  "name": "Babble",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "xMtMaLeg",
+      "slug": "babble",
+      "versionId": "KPOJI7pR",
+      "versionNumber": "1.21.1-1.0.0",
+      "filename": "babble-1.21.1-1.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/xMtMaLeg/versions/KPOJI7pR/babble-1.21.1-1.0.0.jar",
+      "sha1": "9db744a8078a5000eaec8d520f89d9749881b58e",
+      "sha512": "1dc12b7d1d723c1bb750dded01cc2fa25d1bcc9821f73a12a69403574316544132f31f8c250b2078abf875a45fca612604860147d671052a3bd7febc399f49a7",
+      "fileSize": 52502
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

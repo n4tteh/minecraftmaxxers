@@ -12,6 +12,8 @@
 	generate_clams = true
 	#Generate Meteorites in the Overworld.
 	generate_meteorite = true
+	#Generate Lead Golems guarding loot in Bastion Remnants.
+	generate_lead_golems = true
 
 [loot]
 	#Add a chance for Copper Screws to be found in archaeology loot.

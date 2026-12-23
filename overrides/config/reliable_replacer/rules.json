@@ -22,5 +22,17 @@
             "caverns_and_chasms:deepslate_silver_ore"
         ],
         "output": "modestmining:deepslate_silver_ore"
+    },
+    {
+        "inputs": [
+            "irons_spellbooks:brazier"
+        ],
+        "output": "caverns_and_chasms:brazier"
+    },
+    {
+        "inputs": [
+            "irons_spellbooks:brazier_soul"
+        ],
+        "output": "caverns_and_chasms:soul_brazier"
     }
 ]

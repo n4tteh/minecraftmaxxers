@@ -75,11 +75,11 @@
 	#Restore classic style loading/progress screen when loading worlds, saving worlds, or changing dimensions.
 	oldProgressScreen = true
 	#Replace the vanilla Options screen with Spiced Cider's single settings screen (sidebar pages, curated options). Keybinds the screen hides are unbound.
-	customOptionsScreen = true
+	customOptionsScreen = false
 	#The first time the game starts, a welcome screen offers a Quality or Fast graphics preset before the title screen.
 	firstLaunchScreen = false
 	#Removes the rename text field from the anvil screen.
-	anvilHideNameField = true
+	anvilHideNameField = false
 	#While sleeping, the chat box is replaced by gameplay tips.
 	bedScreenTips = false
 	#Centers the recipe book button under the crafting grid in the inventory screen and keeps it there when the inventory moves.

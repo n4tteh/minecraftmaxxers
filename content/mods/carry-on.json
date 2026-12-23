@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "joEfVgkn",
       "slug": "carry-on",
-      "versionId": "PV8oLZ1q",
-      "versionNumber": "2.2.6",
-      "filename": "carryon-neoforge-1.21.1-2.2.6.13.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/joEfVgkn/versions/PV8oLZ1q/carryon-neoforge-1.21.1-2.2.6.13.jar",
-      "sha1": "2ceb0d9284525b6cb2a214c88cf6511cab91f601",
-      "sha512": "e097b11d6f14e0957bab6c0276b81542e786cb86b9c31d9f25975f8c9fb04a734188b8790683298bbc5c695dc3de7d6e947616a20ad26d4a728a3beb0bb78667",
-      "fileSize": 361486
+      "versionId": "2Zp8DMwR",
+      "versionNumber": "2.2.8",
+      "filename": "carryon-neoforge-1.21.1-2.2.8.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/joEfVgkn/versions/2Zp8DMwR/carryon-neoforge-1.21.1-2.2.8.jar",
+      "sha1": "8c82ba56cc0341633ecebde9480c69cc48d98ddf",
+      "sha512": "c1a5915bdf3f15ebfd51bbf501fc76a5c95508d72557f7ae0cb85af2a63cf35f1b8f7844a705f02c29d86a1b2682b5ef3aae1f32e59194edcae52ea40ed402fe",
+      "fileSize": 370879
     }
   },
   "dependents": [],

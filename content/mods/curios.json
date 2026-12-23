@@ -20,6 +20,9 @@
   "dependents": [
     "s4OWxYQQ"
   ],
+  "optionalDependents": [
+    "pVIWsXir"
+  ],
   "clientSide": "required",
   "serverSide": "required"
 }

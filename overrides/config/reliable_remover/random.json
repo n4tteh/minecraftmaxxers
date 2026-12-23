@@ -21,7 +21,10 @@
             "another_furniture:crimson_drawer",
             "another_furniture:bamboo_drawer",
             "another_furniture:cherry_drawer",
-            "another_furniture:mangrove_drawer"
+            "another_furniture:mangrove_drawer",
+            "irons_spellbooks:brazier_soul",
+            "irons_spellbooks:brazier",
+            "shieldexp:griefer_shield"
         ]
     },
     {
@@ -34,7 +37,7 @@
     {
         "action": "remove",
         "patterns": [
-            "/^valhesiastructures:(?!explorers_tent).*/"
+            "/^valhelsia_structures:(?!explorers_tent$).*/"
         ]
     }
 ]

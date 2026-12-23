@@ -104,7 +104,7 @@
 	#Item id of the sword Quark's Forgotten keep sheathed. Leave empty for an Iron Sword. Requires Quark.
 	forgottenSword = ""
 	#Creepers that get the Peace effect, from someone smoking nearby or from a weed cloud, turn into Reefers. Requires Nirvana.
-	nirvanaHighCreepers = false
+	nirvanaHighCreepers = true
 
 [features]
 	#Combine a named name tag with an item in the crafting grid to rename it. Takes effect after /reload.

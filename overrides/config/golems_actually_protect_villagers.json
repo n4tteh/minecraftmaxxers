@@ -1,0 +1,21 @@
+{
+  "villagerProximityThreatRadius": 10.0,
+  "golemScanRadius": 48.0,
+  "maxPathfindingNodes": 1000,
+  "asyncQueueCapacity": 1000,
+  "enableQueueDebug": false,
+  "enableChatDebug": false,
+  "enableDebugLogs": false,
+  "showPitFallDebug": false,
+  "showPathDebug": false,
+  "maxFallDistance": 32,
+  "mobPursuitSpeedModifier": 0.2,
+  "enableVillagerDistressSignals": true,
+  "villagerDistressBroadcastIntervalTicks": 40,
+  "enableLedgeClimb": true,
+  "maxClimbHeight": 2.0,
+  "ledgeClimbSpeed": 0.35,
+  "climbMalus": 5.0,
+  "fenceProximityMalus": 2.5,
+  "enableRedPursuitEyes": true
+}

@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:awnings",
+  "type": "remi:group",
+  "contents": [
+    "#supplementaries:awnings"
+  ]
+}
