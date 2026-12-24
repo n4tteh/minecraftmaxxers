@@ -85,6 +85,10 @@
       "sha1": "345719b357f6fbbcfb8e0941eb03d9b8d99e2d98"
     },
     {
+      "path": "content/mods/chunksmith.json",
+      "sha1": "e6834e48ca62d9e28bff361711fed50f9d711577"
+    },
+    {
       "path": "content/mods/cider-core.json",
       "sha1": "01f32d604c6aaa64b249802b069afd7646292bc6"
     },

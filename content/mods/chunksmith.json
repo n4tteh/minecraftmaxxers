@@ -1,0 +1,23 @@
+{
+  "name": "Chunksmith",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "4BeAEBIb",
+      "slug": "chunksmith",
+      "versionId": "257YPH68",
+      "versionNumber": "5.1.10+1.21.1-neoforge",
+      "filename": "chunksmith-5.1.10+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/4BeAEBIb/versions/257YPH68/chunksmith-5.1.10%2B1.21.1-neoforge.jar",
+      "sha1": "8c89c8866c7fa221e66f847bc1a5db141f3f67f2",
+      "sha512": "9144f9cbdebe232060a2b723ce969712bcaa2487ae5c320ab62ba8fecb13865a8075404d010fac1b5c733c96f7ef7c154bd5f30e3d8ce16af8cdfe0255ab61d3",
+      "fileSize": 795759
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}
