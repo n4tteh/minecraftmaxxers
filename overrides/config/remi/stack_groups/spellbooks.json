@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:spell_books",
+  "type": "remi:group",
+  "contents": [
+    "#curios:spellbook"
+  ]
+}

@@ -193,9 +193,9 @@
 
 		[general.advancedSettings.coldBreathSettings]
 			#Whether you see your own breath in first person
-			firstPersonBreath = true
+			firstPersonBreath = false
 			#Whether mobs breathe visibly as well as players
-			mobBreath = true
+			mobBreath = false
 
 		[general.advancedSettings.pollenAndSporeSettings]
 			#Chance for a flower to release pollen each time it is ticked (0 = never, 1 = always)

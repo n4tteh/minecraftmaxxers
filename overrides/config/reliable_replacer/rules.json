@@ -34,5 +34,17 @@
             "irons_spellbooks:brazier_soul"
         ],
         "output": "caverns_and_chasms:soul_brazier"
+    },
+    {
+        "inputs": [
+            "supplementaries:gold_bars"
+        ],
+        "output": "caverns_and_chasms:golden_bars"
+    },
+    {
+        "inputs": [
+            "create:copper_bars"
+        ],
+        "output": "caverns_and_chasms:copper_bars"
     }
 ]

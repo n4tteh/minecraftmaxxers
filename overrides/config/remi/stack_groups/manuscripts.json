@@ -1,0 +1,9 @@
+{
+  "id": "voyaged:manuscripts",
+  "type": "remi:group",
+  "contents": [
+    "irons_spellbooks:eldritch_manuscript",
+    "irons_restrictions:manuscript",
+    "irons_restrictions:unfinished_manuscript"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+    "action": "remove",
+    "items": [
+        "mcd_d_nether:bone_fence"
+    ],
+    "replace_with": "netherexp:bone_fence"
+}

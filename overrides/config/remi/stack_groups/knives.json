@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:knives",
+  "type": "remi:group",
+  "contents": [
+    "#c:tools/knife"
+  ]
+}

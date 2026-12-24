@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:hot_air_envelopes",
+  "type": "remi:group",
+  "contents": [
+    "#aeronautics:envelope"
+  ]
+}

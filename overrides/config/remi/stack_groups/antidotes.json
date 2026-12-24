@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:antidotes",
+  "type": "remi:group",
+  "contents": [
+    "netherexp:antidote"
+  ]
+}

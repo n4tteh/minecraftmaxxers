@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:handles",
+  "type": "remi:group",
+  "contents": [
+    "#simulated:handles"
+  ]
+}

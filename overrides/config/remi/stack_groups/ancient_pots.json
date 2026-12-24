@@ -1,0 +1,8 @@
+{
+  "id": "voyaged:wines",
+  "type": "remi:group",
+  "contents": [
+    "nomansland:ancient_pot",
+    "nomansland:large_ancient_pot"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:sheets",
+  "type": "remi:group",
+  "contents": [
+    "#c:plates"
+  ]
+}

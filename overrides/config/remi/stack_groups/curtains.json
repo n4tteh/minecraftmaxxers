@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:curtains",
+  "type": "remi:group",
+  "contents": [
+    "#another_furniture:curtains"
+  ]
+}

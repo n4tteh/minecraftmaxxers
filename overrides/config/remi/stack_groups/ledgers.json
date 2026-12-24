@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:ledgers",
+  "type": "remi:group",
+  "contents": [
+    "#subterrous:ledgers"
+  ]
+}

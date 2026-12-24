@@ -1,0 +1,9 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "create:copper_bars"
+        ],
+        "replace_with": "caverns_and_chasms:copper_bars"
+    }
+]

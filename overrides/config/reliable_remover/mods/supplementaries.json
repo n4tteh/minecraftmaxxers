@@ -1,0 +1,30 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "supplementaries:gold_bars",
+            "supplementaries:golden_gate"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "supplementaries:sconce"
+        ],
+        "replace_with": "nomansland:sconce_torch"
+    },
+    {
+        "action": "remove",
+        "items": [
+            "supplementaries:sconce_soul"
+        ],
+        "replace_with": "nomansland:sconce_soul_torch"
+    },
+    {
+        "action": "remove",
+        "items": [
+            "supplementaries:redstone_lantern"
+        ],
+        "replace_with": "subterrous:redstone_lantern"
+    }
+]

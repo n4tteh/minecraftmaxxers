@@ -1,0 +1,10 @@
+{
+  "id": "voyaged:stone_lamps",
+  "type": "remi:group",
+  "contents": [
+    "supplementaries:stone_lamp",
+    "supplementaries:blackstone_lamp",
+    "supplementaries:deepslate_lamp",
+    "supplementaries:end_stone_lamp"
+  ]
+}

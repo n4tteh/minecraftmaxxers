@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:tables",
+  "type": "remi:group",
+  "contents": [
+    "#another_furniture:tables"
+  ]
+}

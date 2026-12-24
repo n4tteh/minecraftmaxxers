@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:burlap",
+  "type": "remi:group",
+  "contents": [
+    "#nirvana:burlap"
+  ]
+}

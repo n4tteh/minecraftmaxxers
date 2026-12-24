@@ -1,0 +1,8 @@
+{
+  "id": "voyaged:runestones",
+  "type": "remi:group",
+  "contents": [
+    "irons_spellbooks:blank_rune",
+    "#irons_spellbooks:inscribed_rune"
+  ]
+}

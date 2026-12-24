@@ -1,0 +1,11 @@
+{
+  "id": "voyaged:lamps",
+  "type": "remi:group",
+  "contents": [
+    "#another_furniture:lamps",
+    "spelunkery:salt_lamp",
+    "abundant_atmosphere:mud_lamp",
+    "caverns_and_chasms:lava_lamp",
+    "aquamirae:luminescent_lamp"
+  ]
+}

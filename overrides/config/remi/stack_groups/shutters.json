@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:shutters",
+  "type": "remi:group",
+  "contents": [
+    "#shutterup:shutters"
+  ]
+}

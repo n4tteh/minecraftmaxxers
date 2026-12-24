@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:pocket_jukeboxes",
+  "type": "remi:group",
+  "contents": [
+    "#spicedcider:pocket_jukeboxes"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:bandages",
+  "type": "remi:group",
+  "contents": [
+    "nomansland:bandage"
+  ]
+}

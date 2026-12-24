@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:necklaces",
+  "type": "remi:group",
+  "contents": [
+    "#curios:necklace"
+  ]
+}

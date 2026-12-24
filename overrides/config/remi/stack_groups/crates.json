@@ -1,0 +1,23 @@
+{
+  "id": "voyaged:crates",
+  "type": "remi:group",
+  "contents": [
+    "nirvana:hemp_crate",
+    "nirvana:weed_crate",
+    "incubation:chicken_egg_crate",
+    "incubation:turtle_egg_crate",
+    "nomansland:apple_crate",
+    "nomansland:pear_crate",
+    "spicedcider:worm_crate",
+    "spicedcider:golden_worm_crate",
+    "spicedcider:puffball_mushroom_crate",
+    "block_factorys_bosses:crate",
+    "farmersdelight:carrot_crate",
+    "farmersdelight:potato_crate",
+    "farmersdelight:beetroot_crate",
+    "farmersdelight:cabbage_crate",
+    "farmersdelight:tomato_crate",
+    "farmersdelight:onion_crate",
+    "brewinandchewin:ice_crate"
+  ]
+}

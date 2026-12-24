@@ -1,0 +1,14 @@
+{
+  "id": "voyaged:fences",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:fences",
+    "netherexp:polished_blackstone_fence",
+    "mcd_d_nether:dark_nether_brick_fence",
+    "netherexp:claret_fence",
+    "farmersdelight:rope_fence",
+    "supplementaries:wicker_fence",
+    "netherexp:bone_fence"
+  ],
+  "priority": 33
+}

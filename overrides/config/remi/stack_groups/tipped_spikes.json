@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:tipped_bamboo_spikes",
+  "type": "remi:group",
+  "contents": [
+    "supplementaries:bamboo_spikes_tipped"
+  ]
+}

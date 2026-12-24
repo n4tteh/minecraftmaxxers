@@ -1,0 +1,11 @@
+{
+  "id": "voyaged:bookshelves",
+  "type": "remi:group",
+  "contents": [
+    "#nomansland:bookshelves",
+    "irons_spellbooks:wisewood_bookshelf",
+    "minecraft:bookshelf",
+    "nomansland:rootwood_bookshelf",
+    "nomansland:virid_bookshelf"
+  ]
+}

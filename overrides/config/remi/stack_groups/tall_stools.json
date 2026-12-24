@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:tall_stools",
+  "type": "remi:group",
+  "contents": [
+    "#another_furniture:tall_stools"
+  ]
+}

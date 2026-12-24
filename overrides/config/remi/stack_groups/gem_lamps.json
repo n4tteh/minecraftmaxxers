@@ -1,0 +1,15 @@
+{
+  "id": "voyaged:gem_lamps",
+  "type": "remi:group",
+  "contents": [
+    "caverns_and_chasms:emerald_lamp",
+    "create:rose_quartz_lamp",
+    "caverns_and_chasms:lapis_lamp",
+    "caverns_and_chasms:spinel_lamp",
+    "caverns_and_chasms:turquoise_lamp",
+    "caverns_and_chasms:zirconia_lamp",
+    "caverns_and_chasms:diamond_lamp",
+    "caverns_and_chasms:quartz_lamp",
+    "caverns_and_chasms:amethyst_lamp"
+  ]
+}

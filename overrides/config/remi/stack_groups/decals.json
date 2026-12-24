@@ -1,0 +1,26 @@
+{
+  "id": "voyaged:decals",
+  "type": "remi:group",
+  "contents": [
+    "spicedcider:warning_decal",
+    "spicedcider:creeper_decal",
+    "spicedcider:skull_decal",
+    "spicedcider:flow_decal",
+    "spicedcider:ice_decal",
+    "spicedcider:radioactive_decal",
+    "spicedcider:top_left_decal",
+    "spicedcider:up_decal",
+    "spicedcider:top_right_decal",
+    "spicedcider:left_decal",
+    "spicedcider:cross_decal",
+    "spicedcider:right_decal",
+    "spicedcider:down_left_decal",
+    "spicedcider:down_decal",
+    "spicedcider:down_right_decal",
+    "spicedcider:fluid_decal",
+    "spicedcider:fire_decal",
+    "spicedcider:electrical_decal",
+    "spicedcider:fire_diamond_decal",
+    "spicedcider:no_entry_decal"
+  ]
+}

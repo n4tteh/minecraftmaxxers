@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:inventory_nodes",
+  "type": "remi:group",
+  "contents": [
+    "#subterrous:inventory_nodes"
+  ]
+}

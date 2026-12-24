@@ -1,0 +1,8 @@
+{
+  "id": "voyaged:cabinets",
+  "type": "remi:group",
+  "contents": [
+    "#farmersdelight:cabinets",
+    "nethermore:morgue_cabinet"
+  ]
+}

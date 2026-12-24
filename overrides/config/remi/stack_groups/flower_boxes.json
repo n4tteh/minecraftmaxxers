@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:flower_boxes",
+  "type": "remi:group",
+  "contents": [
+    "#another_furniture:flower_boxes"
+  ]
+}

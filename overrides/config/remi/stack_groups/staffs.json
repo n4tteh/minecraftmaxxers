@@ -1,0 +1,14 @@
+{
+  "id": "voyaged:staffs",
+  "type": "remi:group",
+  "contents": [
+    "irons_spellbooks:pyrium_staff",
+    "irons_spellbooks:lightning_rod",
+    "irons_spellbooks:graybeard_staff",
+    "irons_spellbooks:ice_staff",
+    "irons_spellbooks:artificer_cane",
+    "modulation:chain_staff",
+    "modulation:zipline_staff",
+    "deeperdarker:sonorous_staff"
+  ]
+}

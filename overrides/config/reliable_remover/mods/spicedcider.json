@@ -1,10 +1,6 @@
 {
     "action": "remove",
     "items": [
-        "spicedcider:bronze_horse_armor",
-        "spicedcider:bronze_ladder",
-        "spicedcider:bronze_catwalk",
-        "spicedcider:bronze_catwalk_railing",
         "spicedcider:rose_gold_horse_armor",
         "spicedcider:adamantite_horse_armor",
         "spicedcider:mischief_helmet",

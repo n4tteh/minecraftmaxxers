@@ -1,0 +1,8 @@
+{
+  "id": "voyaged:bongs",
+  "type": "remi:group",
+  "contents": [
+    "nirvana:bong",
+    "nirvana:potion_bong"
+  ]
+}

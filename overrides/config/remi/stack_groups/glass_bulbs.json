@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:glass_bulbs",
+  "type": "remi:group",
+  "contents": [
+    "#subterrous:glass_bulbs"
+  ]
+}

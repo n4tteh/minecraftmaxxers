@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:herbal_salves",
+  "type": "remi:group",
+  "contents": [
+    "nirvana:herbal_salve"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:grenade_antidotes",
+  "type": "remi:group",
+  "contents": [
+    "netherexp:grenade_antidote"
+  ]
+}

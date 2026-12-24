@@ -1,0 +1,14 @@
+{
+  "id": "voyaged:torches",
+  "type": "remi:group",
+  "contents": [
+    "minecraft:torch",
+    "minecraft:soul_torch",
+    "netherexp:treacherous_torch",
+    "spicedcider:sulfur_torch",
+    "minecraft:copper_torch",
+    "minecraft:redstone_torch",
+    "block_factorys_bosses:wall_torch",
+    "block_factorys_bosses:underwold_wall_torch"
+  ]
+}

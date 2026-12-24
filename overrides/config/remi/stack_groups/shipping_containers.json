@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:shipping_containers",
+  "type": "remi:group",
+  "contents": [
+    "#spicedcider:shipping_containers"
+  ]
+}

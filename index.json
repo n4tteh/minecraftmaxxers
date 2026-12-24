@@ -794,7 +794,7 @@
     },
     {
       "path": "overrides/config/chat_heads.json5",
-      "sha1": "1fbe7a72d52b51ca9a8a598cf67ed28caa3ed87f"
+      "sha1": "9322699c526670445dd8a33e81bb109862e3d4c3"
     },
     {
       "path": "overrides/config/cirrus-client.json",
@@ -966,7 +966,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "58ebd06ffa48324645385ca6228c8e8c00e817fd"
+      "sha1": "4c63bf6c5c141c5664df32aad3791f990ec84a67"
     },
     {
       "path": "overrides/config/farmersdelight-client.toml",
@@ -1050,7 +1050,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "949096195ffe3ee90d888baf338be39facb16952"
+      "sha1": "d3d7ac7b7bac6d1c565cab75f4242db7463e17ad"
     },
     {
       "path": "overrides/config/irons_artifice-client.toml",
@@ -1238,7 +1238,7 @@
     },
     {
       "path": "overrides/config/particular-common.toml",
-      "sha1": "9b3f157725ed7bebc0d5b5517f8c475c1caefcb0"
+      "sha1": "d81bca57eff59d6b65af47823560cac9f2669903"
     },
     {
       "path": "overrides/config/paxi-neoforge-1_21.toml",
@@ -1301,10 +1301,6 @@
       "sha1": "89178df4f58ef3f4f8dbd8a5510535de188fe82e"
     },
     {
-      "path": "overrides/config/reliable_remover/item_sets/bronze.json",
-      "sha1": "fba627efa856368a21b14accd63d6224f07a99f0"
-    },
-    {
       "path": "overrides/config/reliable_remover/item_sets/copper.json",
       "sha1": "fc62377180a33f102195381c39f947cc895b8017"
     },
@@ -1329,12 +1325,32 @@
       "sha1": "ef78fbe6dfd0bca8373e3ceb74c1d9cba17af3f0"
     },
     {
+      "path": "overrides/config/reliable_remover/mods/caverns_and_chasms.json",
+      "sha1": "2a463b2743cb4063497b693f4f283ca590b14706"
+    },
+    {
+      "path": "overrides/config/reliable_remover/mods/create.json",
+      "sha1": "062f52d8c0252b143bc276a68bb3fdcc178986bd"
+    },
+    {
+      "path": "overrides/config/reliable_remover/mods/mc_d_nether.json",
+      "sha1": "90cb499a12607091113866ae617ae59b0022299a"
+    },
+    {
       "path": "overrides/config/reliable_remover/mods/spicedcider.json",
-      "sha1": "1ea30e9e118ecaf139ce4e8cb1cca1b900ac4909"
+      "sha1": "05ce1e335cf83814dc1d02f984839d8d19d9d674"
+    },
+    {
+      "path": "overrides/config/reliable_remover/mods/subterrous.json",
+      "sha1": "97de789d0b63bba75e69aba010df21136b0ce85f"
+    },
+    {
+      "path": "overrides/config/reliable_remover/mods/supplementaries.json",
+      "sha1": "68ad91f06f024ee65dd46966fa343953782c7274"
     },
     {
       "path": "overrides/config/reliable_remover/random.json",
-      "sha1": "fbb3476d6929f11e0272e9acfa5ceb61d5514619"
+      "sha1": "c52c301c953a311b132e705418e127d2dc6712c8"
     },
     {
       "path": "overrides/config/reliable_remover/removal_example.json.disabled",
@@ -1362,7 +1378,7 @@
     },
     {
       "path": "overrides/config/reliable_replacer/rules.json",
-      "sha1": "080bcdba6146cdb296ded706f3599ff82c2c18f0"
+      "sha1": "a9597a03287720f97d39528c772da59993b4417e"
     },
     {
       "path": "overrides/config/reliable_replacer/swapper.json",
@@ -1370,55 +1386,355 @@
     },
     {
       "path": "overrides/config/remi/remi.json",
-      "sha1": "3e7dcf01aa8871f2f81b3e791ed8337dadbd08a5"
+      "sha1": "e0b5d7243f42147bec4ad5b00635854554296e2e"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/ancient_pots.json",
+      "sha1": "3aa06299c34c8acd54db866df346fbefd63c9606"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/antidotes.json",
+      "sha1": "e7513ad81f4fbf71357b3297cc9d38f005734c61"
     },
     {
       "path": "overrides/config/remi/stack_groups/awnings.json",
       "sha1": "78c0c7cf4f0a480a4fff7acfcc0823f9848368eb"
     },
     {
+      "path": "overrides/config/remi/stack_groups/bandages.json",
+      "sha1": "fbaf41d8df07bf8c972e0df4dbff2bb272c4da09"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/bars.json",
+      "sha1": "e0de8d0fe19b94514973379e04cd52fc43736836"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/benches.json",
+      "sha1": "277a5249a9018662820f843744b5c36cdc22f2f8"
+    },
+    {
       "path": "overrides/config/remi/stack_groups/billowing_potions.json",
       "sha1": "d1ddf32d0b88f280cec9c2d974795dcb4ea22403"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/bongs.json",
+      "sha1": "8adb6de5c0aee4c4f58b7b8481bbe59fc3670d75"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/bookshelves.json",
+      "sha1": "542766c7e6de3583cc085d7beea535966ebc089f"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/braziers.json",
+      "sha1": "0587e090f1251f7449f9bf05f9aa6102379ae400"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/bundles.json",
+      "sha1": "d4020af7b4c8460c108e5c7807a56a9512a5c2fe"
     },
     {
       "path": "overrides/config/remi/stack_groups/buntings.json",
       "sha1": "31087e99f277bc5b4f4b62aa41bc69ea5eafd3fc"
     },
     {
+      "path": "overrides/config/remi/stack_groups/burlap.json",
+      "sha1": "07213d4ec2e3a782da0387fac9d6308dbaf55484"
+    },
+    {
       "path": "overrides/config/remi/stack_groups/burlap_carpets.json",
       "sha1": "103f5eb13791cb907cb6cf707c16450982ca836e"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/cabinets.json",
+      "sha1": "6075945c2cec382d51e2a539c905cc475c09eda7"
     },
     {
       "path": "overrides/config/remi/stack_groups/candle_holders.json",
       "sha1": "4ea85361e2f1e09ced02482a3f4f3077c5612a05"
     },
     {
+      "path": "overrides/config/remi/stack_groups/chains.json",
+      "sha1": "2e3afe5c641cd01d991a90505ff6aa2f85f08430"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/chairs.json",
+      "sha1": "fc69cfbee1d7c02a501e98de70fa1f6988b7bd53"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/chiseled_marlstones.json",
+      "sha1": "9470aa5b580c40a7cee472686b440b9cd5ad5105"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/crates.json",
+      "sha1": "e5a4b035b5adc3e88920896d213f6a86491cc26d"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/creative_items.json",
+      "sha1": "1a528911d50ee9d478f2fec1cea0c75b953c20a9"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/curtains.json",
+      "sha1": "b9b18b98c0b0b3af536a97c7dcf85bc20bb35fbc"
+    },
+    {
       "path": "overrides/config/remi/stack_groups/cushions.json",
       "sha1": "9d10bb0b3cb60a01b36aad0990034658baf0c044"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/decals.json",
+      "sha1": "65347e3820dc56b2b331c6b92200481222fa84f9"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/fence_gates.json",
+      "sha1": "cd345a8799c04a7511689aae6f1c8694d699b1e5"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/fences.json",
+      "sha1": "074c76fb5ffcd3b0a934ac081f463259e5958663"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/floodlights.json",
+      "sha1": "bbf893097fa753e0970be662adfcce70313e95e0"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/flower_boxes.json",
+      "sha1": "11853d9517cccdace8332cc07e7f3242585c2268"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/gem_lamps.json",
+      "sha1": "dc279bbf1b7197782e3b63ed9c895b6f7d4b16b3"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/gem_torches.json",
+      "sha1": "9aac325c3a50500469e6921cd7cc453d01733ecc"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/glass_bulbs.json",
+      "sha1": "03af7693addc2384f23e83b4e38a7be9bd022cd5"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/glazed_marlstones.json",
+      "sha1": "bd6ade4ccba98704f070c9d408ff33ef6f86621f"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/gloomslate_sherds.json",
+      "sha1": "b49542e9121fdbe83b8072931522ccc1d361c96d"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/glowsticks.json",
+      "sha1": "31ada736c4bcb51c258aae223d5533724dbacf00"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/grenade_antidotes.json",
+      "sha1": "636274e7f6986d3dc7fa6bf941e209fc65f9c55a"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/gun_modifiers.json",
+      "sha1": "ba9d0e64b88e94e3e3cbfb13e2a4693f3efac0a3"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/guns.json",
+      "sha1": "433b7d63b92d9c2e49a988e146448c563e6e894e"
     },
     {
       "path": "overrides/config/remi/stack_groups/hammers.json",
       "sha1": "efba07554af7522caf965ba01529e1df792335ab"
     },
     {
+      "path": "overrides/config/remi/stack_groups/handles.json",
+      "sha1": "4e7ba0d419ba5c176e797a01a761f401147f873a"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/harnesses.json",
+      "sha1": "c30bda25fe7898d3f5e42a1192e9b22ba690741d"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/herbal_salves.json",
+      "sha1": "92b215693e0a3b208deed21b153e049a3b8a8ecb"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/hot_air_envelopes.json",
+      "sha1": "3b3ca37aa7dd73a7b6b528fe6affa195d4aeada2"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/inventory_nodes.json",
+      "sha1": "e025a5d586c6359ad60d8cdb2e6c49bcb29165aa"
+    },
+    {
       "path": "overrides/config/remi/stack_groups/javelins.json",
       "sha1": "53940c5894a0263aadf38fa1fc9029e51092889b"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/knives.json",
+      "sha1": "fc6bff4e286a057aa8656e0056132d70fb64d6c0"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/lamps.json",
+      "sha1": "ef9c92c1edc43ebb5025d1baee26e7d8cedb5e60"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/lanterns.json",
+      "sha1": "62afffad9e57770168327d871b096015aad6bc62"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/leaded_glass_windows.json",
+      "sha1": "35b96ac4a55dcb8ff030cea3947605c0c5735148"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/ledgers.json",
+      "sha1": "ef2087d3cd068de4cf791e47818291ad2cdf67cc"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/manuscripts.json",
+      "sha1": "1eaa735323e566fdfe97c792ffd8fc2102d19013"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/marlstone.json",
+      "sha1": "2f5b86730205f66ad7a87ec26ad6e6c93d6ef69b"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/nameplates.json",
+      "sha1": "4e7baf0eed5bf9e2e5b98d60fb71e77c110fc5c4"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/necklaces.json",
+      "sha1": "eb560d3ec14329c56b58c6474c6d43cbb17e4ac3"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/pocket_jukeboxes.json",
+      "sha1": "4b5c56c8998290614a8406bead0e6cebf764d335"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/portable_engines.json",
+      "sha1": "b1b14ddfbc4a39ef26987574825a952b0798db2f"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/presents.json",
+      "sha1": "26eaadb583b7204a1f7b42d83f2637b8fc52484c"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/redstone_lamps.json",
+      "sha1": "931c47b1aa6e43d0ac64a3adf0374b1ee68095ca"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/rings.json",
+      "sha1": "bde36550ba476688b10d15f33e8c4a7cb868bbfc"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/runestones.json",
+      "sha1": "24cade2c13f95047824e5e65713270eb1c6d47ee"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/scaffolding.json",
+      "sha1": "9f1475ccafe7211a4c68aa5c9eb01c35e582f75b"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/sconces.json",
+      "sha1": "34d133a732d628fee21171ef014b9945e627928a"
     },
     {
       "path": "overrides/config/remi/stack_groups/scrolls.json",
       "sha1": "d23fdbadf0d5a1a371ab82aabe12da4678b493e7"
     },
     {
+      "path": "overrides/config/remi/stack_groups/sculk_transmitters.json",
+      "sha1": "42f504e2a6c50216f9b6d2151c8362dce2be85f3"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/sheets.json",
+      "sha1": "7f911d34a2f5576be5315bbe844f94e025afda35"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/shelves.json",
+      "sha1": "e872dc84455e3c334a231d1e2faf27ea64093c68"
+    },
+    {
       "path": "overrides/config/remi/stack_groups/shields.json",
       "sha1": "52514a442058c672218b86671734ce497db2e383"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/shipping_containers.json",
+      "sha1": "91a54e3c11f07397e4a4772fb62712ae070de321"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/shutters.json",
+      "sha1": "2a3277ddf187ac592f2d3a85521e25e582b1c7a4"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/sofas.json",
+      "sha1": "3bed8d651e5d826b0154214f45061d54d8dc2827"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/sparklers.json",
+      "sha1": "f367e3849426e6269e985c8e89df66aa72f5e842"
     },
     {
       "path": "overrides/config/remi/stack_groups/spears.json",
       "sha1": "eff233616f836e275d52dc3c77126390dc14bcb3"
     },
     {
+      "path": "overrides/config/remi/stack_groups/spell_books.json",
+      "sha1": "2186ac6a7ef603808dd19182df843daa344ffa16"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/spellbooks.json",
+      "sha1": "d98e8e5866ba6a4b7925d50f8f80331c63b95e74"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/staffs.json",
+      "sha1": "2ae0d3bb77895dd468c92519833d5be7a82ec988"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/stone_lamps.json",
+      "sha1": "00600f20bd29e1b2db513eb76e43e35e4c042353"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/stools.json",
+      "sha1": "54b815f0f888dbe87471ee60ace651f1ba5c87cf"
+    },
+    {
       "path": "overrides/config/remi/stack_groups/suspicious_pipes.json",
       "sha1": "1a4e12e25c4d6570bd48aa3fcc469daa8aebdba0"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/tables.json",
+      "sha1": "dde664c171168eea071dfcc0a013e0c054e75422"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/tall_stools.json",
+      "sha1": "d5ffad41468fe4cf25a2f323f66f1919d3505c68"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/tipped_bamboo_spikes.json",
+      "sha1": "1fe0b5a23b1d1ddb4396fc87b1e94693fe9f92b0"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/tipped_spikes.json",
+      "sha1": "fcb4b2820bbb07689a6e34d9182edb143617445b"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/torches.json",
+      "sha1": "6b0aa19374ac65d77e462e5e3a2eca2c7bafa2b3"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/trapped_presents.json",
+      "sha1": "7a28d11f92062bdc224d0f8547de262e5e93b396"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/upgrade_orbs.json",
+      "sha1": "5db946657f6e25c26e5c762e3ece7d6d1a44686e"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/way_signs.json",
+      "sha1": "27f3e81d3c87aea17191e3682e8f554a68e6fd37"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/windows.json",
+      "sha1": "3124ac0208d7ab8c6d3770625e5e143ca15cb064"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/woven_burlap.json",
+      "sha1": "c2978c73ef9c2aec69d1d2b1412edc5a631b8a95"
     },
     {
       "path": "overrides/config/remi/stack_groups/woven_burlap_carpets.json",
@@ -1690,7 +2006,7 @@
     },
     {
       "path": "overrides/kubejs/server_scripts/temp.js",
-      "sha1": "cc54ec621073aa5abe7d61bfc4f3925cdeb153f0"
+      "sha1": "546fca829f6de03a9f7eaa040701b99c318f9b14"
     },
     {
       "path": "overrides/mods/nomansland-2.0.0.jar",
@@ -1698,7 +2014,7 @@
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "0a8f01ff172aed0b0883b110f79da39aba9f33d4"
+      "sha1": "a5eff4715a5ea9b7adc1fb15ce9566ddacb3c661"
     },
     {
       "path": "overrides/packweaver.jar",

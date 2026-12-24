@@ -1,0 +1,13 @@
+{
+  "id": "voyaged:braziers",
+  "type": "remi:group",
+  "contents": [
+    "caverns_and_chasms:brazier",
+    "caverns_and_chasms:soul_brazier",
+    "caverns_and_chasms:cupric_brazier",
+    "spicedcider:sulfur_brazier",
+    "netherexp:treacherous_brazier",
+    "abundant_atmosphere:stone_brazier",
+    "abundant_atmosphere:soul_stone_brazier"
+  ]
+}

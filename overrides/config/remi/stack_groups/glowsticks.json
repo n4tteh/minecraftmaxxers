@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:glowsticks",
+  "type": "remi:group",
+  "contents": [
+    "#spelunkery:glowsticks"
+  ]
+}

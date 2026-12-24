@@ -1,0 +1,8 @@
+{
+  "id": "voyaged:chains",
+  "type": "remi:group",
+  "contents": [
+    "#c:chains",
+    "mcd_d_nether:netherite_chain"
+  ]
+}

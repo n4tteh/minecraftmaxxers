@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:sculk_transmitters",
+  "type": "remi:group",
+  "contents": [
+    "#deeperdarker:transmitter"
+  ]
+}

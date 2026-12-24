@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:harnesses",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:harnesses"
+  ]
+}

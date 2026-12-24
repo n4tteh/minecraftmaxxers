@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:guns",
+  "type": "remi:group",
+  "contents": [
+    "#irons_artifice:guns"
+  ]
+}

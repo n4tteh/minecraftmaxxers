@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:bundles",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:bundles"
+  ]
+}

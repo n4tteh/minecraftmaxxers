@@ -1,0 +1,22 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "caverns_and_chasms:cupric_torch"
+        ],
+        "replace_with": "minecraft:copper_torch"
+    },
+    {
+        "action": "remove",
+        "items": [
+            "supplementaries:sconce_green"
+        ],
+        "replace_with": "supplementaries:copper_sconce"
+    },
+    {
+        "action": "remove",
+        "items": [
+            "caverns_and_chasms:copper_horn"
+        ]
+    }
+]
