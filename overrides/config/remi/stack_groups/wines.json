@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:wines",
+  "type": "remi:group",
+  "contents": [
+    "#brewinandchewin:wines"
+  ]
+}

@@ -13,3 +13,4 @@ servers.dat
 mods/
 resourcepacks/
 config/babble-client.toml
+!options.txt#advancedItemTooltips

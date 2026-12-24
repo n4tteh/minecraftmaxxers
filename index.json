@@ -966,7 +966,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "4c63bf6c5c141c5664df32aad3791f990ec84a67"
+      "sha1": "ac4860b150a818240b0ebf99fd1e1b884bfe59cf"
     },
     {
       "path": "overrides/config/farmersdelight-client.toml",
@@ -1050,7 +1050,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "d3d7ac7b7bac6d1c565cab75f4242db7463e17ad"
+      "sha1": "51bda50c125ed3c9d707c8a0cf8c1a258a9866f2"
     },
     {
       "path": "overrides/config/irons_artifice-client.toml",
@@ -1390,7 +1390,7 @@
     },
     {
       "path": "overrides/config/remi/stack_groups/ancient_pots.json",
-      "sha1": "3aa06299c34c8acd54db866df346fbefd63c9606"
+      "sha1": "7fc722eab605b0cde0309070339588ebc720957e"
     },
     {
       "path": "overrides/config/remi/stack_groups/antidotes.json",
@@ -1485,12 +1485,20 @@
       "sha1": "65347e3820dc56b2b331c6b92200481222fa84f9"
     },
     {
+      "path": "overrides/config/remi/stack_groups/distillates.json",
+      "sha1": "3504dd871c5177f4ea5a27cc747a17aedcf4727b"
+    },
+    {
       "path": "overrides/config/remi/stack_groups/fence_gates.json",
       "sha1": "cd345a8799c04a7511689aae6f1c8694d699b1e5"
     },
     {
       "path": "overrides/config/remi/stack_groups/fences.json",
       "sha1": "074c76fb5ffcd3b0a934ac081f463259e5958663"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/fermented_drinks.json",
+      "sha1": "a0e192856361801ce42112009625aa86ba816c96"
     },
     {
       "path": "overrides/config/remi/stack_groups/floodlights.json",
@@ -1731,6 +1739,10 @@
     {
       "path": "overrides/config/remi/stack_groups/windows.json",
       "sha1": "3124ac0208d7ab8c6d3770625e5e143ca15cb064"
+    },
+    {
+      "path": "overrides/config/remi/stack_groups/wines.json",
+      "sha1": "9fff18f3826929e9f836977e3d29a8ac7fde967f"
     },
     {
       "path": "overrides/config/remi/stack_groups/woven_burlap.json",
@@ -2014,7 +2026,7 @@
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "a5eff4715a5ea9b7adc1fb15ce9566ddacb3c661"
+      "sha1": "0a8f01ff172aed0b0883b110f79da39aba9f33d4"
     },
     {
       "path": "overrides/packweaver.jar",

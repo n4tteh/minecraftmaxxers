@@ -1,0 +1,7 @@
+{
+  "id": "voyaged:fermented_drinks",
+  "type": "remi:group",
+  "contents": [
+    "#brewinandchewin:fermented_drinks"
+  ]
+}
