@@ -974,7 +974,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "c5580aab18646bc4348bd7a48212c82e85c1534d"
+      "sha1": "54782bc97ab87e502e258f39f62bec93da3f4121"
     },
     {
       "path": "overrides/config/farmersdelight-client.toml",
@@ -1058,7 +1058,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "43c981c9d429cd8c1cf824f771c9dd9fb0a2319a"
+      "sha1": "09002793123b1077798128b0a9cc9b226ae7b6e3"
     },
     {
       "path": "overrides/config/irons_artifice-client.toml",
@@ -1127,6 +1127,10 @@
     {
       "path": "overrides/config/mobsuseshields-common.toml",
       "sha1": "2ec4b65f94345adf3ccb6e88fd4f4df7eda34020"
+    },
+    {
+      "path": "overrides/config/mod_menu-client.toml",
+      "sha1": "5d2cbb9385b09e386fd93bc05af001fecace988a"
     },
     {
       "path": "overrides/config/modernfix-common.toml",
@@ -1973,6 +1977,10 @@
       "sha1": "71766de50c948cd96be7dbc908c0b7acdb1f560e"
     },
     {
+      "path": "overrides/config/voxyworldgenv2.json",
+      "sha1": "a793a7cc1b8bc0cb4730998b594fbaecda730409"
+    },
+    {
       "path": "overrides/config/wakes-client.toml",
       "sha1": "ec0c534b8c82f6cee3e2cb63e7712c4f96a0c629"
     },
@@ -1994,7 +2002,7 @@
     },
     {
       "path": "overrides/data/fabricDefaultResourcePacks.dat",
-      "sha1": "a3c4a4317e4e7c682d2eff72d0527ee1822167a0"
+      "sha1": "da54c1396ff50ae56e54bb84ab2610f006fcecc8"
     },
     {
       "path": "overrides/data/serilum/cache/config/mod_toggles.json",
