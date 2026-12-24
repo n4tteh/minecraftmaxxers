@@ -45,6 +45,10 @@
       "sha1": "688cf8d574ca22bec97b968ce279bfec398a4461"
     },
     {
+      "path": "content/mods/better-modlist.json",
+      "sha1": "50fdf40123d95982f33096290d40d932ad00e7b6"
+    },
+    {
       "path": "content/mods/betterdays.json",
       "sha1": "a71eb0c24bb48704449bca9f9b0aac883eb98b24"
     },
@@ -85,10 +89,6 @@
       "sha1": "345719b357f6fbbcfb8e0941eb03d9b8d99e2d98"
     },
     {
-      "path": "content/mods/chunksmith.json",
-      "sha1": "e6834e48ca62d9e28bff361711fed50f9d711577"
-    },
-    {
       "path": "content/mods/cider-core.json",
       "sha1": "01f32d604c6aaa64b249802b069afd7646292bc6"
     },
@@ -98,7 +98,7 @@
     },
     {
       "path": "content/mods/cloth-config.json",
-      "sha1": "dec9ffba226d30850aa44e2381549e4de72331f4"
+      "sha1": "1c342a256864555e0fd7640ee4d4f0440a50ec30"
     },
     {
       "path": "content/mods/clutternomore.json",
@@ -601,6 +601,10 @@
       "sha1": "5f81ff67cd567dd17cb58b3a29f1ac6ef41eea3b"
     },
     {
+      "path": "content/mods/voxy-worldgen.json",
+      "sha1": "e0f9aec040e35e321dcecf1214ae9c559b9f7fe9"
+    },
+    {
       "path": "content/mods/voxy.json",
       "sha1": "6b1f850384b56fc9c75cc72f4304a9b052e6ce5c"
     },
@@ -970,7 +974,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "ac4860b150a818240b0ebf99fd1e1b884bfe59cf"
+      "sha1": "c5580aab18646bc4348bd7a48212c82e85c1534d"
     },
     {
       "path": "overrides/config/farmersdelight-client.toml",
@@ -1054,7 +1058,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "51bda50c125ed3c9d707c8a0cf8c1a258a9866f2"
+      "sha1": "43c981c9d429cd8c1cf824f771c9dd9fb0a2319a"
     },
     {
       "path": "overrides/config/irons_artifice-client.toml",

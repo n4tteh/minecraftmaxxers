@@ -1,6 +1,6 @@
 # Minecraftmaxxers
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 136 mods (21 dependencies), 9 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 136 mods (22 dependencies), 9 resource packs, 1 shader
 
 ## Contents
 
@@ -23,7 +23,6 @@
 - [Carry On](https://modrinth.com/project/carry-on) `2.2.8`
 - [Caverns & Chasms](https://modrinth.com/project/caverns-and-chasms) `3.1.2`
 - [Chat Heads](https://modrinth.com/project/chat-heads) `0.15.7`
-- [Chunksmith](https://modrinth.com/project/chunksmith) `5.1.10+1.21.1-neoforge`
 - [Cider Core](https://modrinth.com/project/cider-core) `5.3.0+1.21.1`
 - [Cirrus](https://modrinth.com/project/cirrus) `1.4.3`
 - [Cloth Config API](https://modrinth.com/project/cloth-config) `15.0.166+neoforge`
@@ -145,6 +144,7 @@
 - [Vanilla Backport](https://modrinth.com/project/vanillabackport) `1.2.2`
 - [Veil Bonk](https://modrinth.com/project/veil-bonk) `1.21.1-0.3.4`
 - [voxy](https://modrinth.com/project/voxy) `0.2.16-beta`
+- [Voxygen](https://modrinth.com/project/voxy-worldgen) `2.4.2`
 - [Wakes Reforged](https://modrinth.com/project/wakes-reforged) `1.4.2`
 - [Weaker Spiderwebs](https://modrinth.com/project/weaker-spiderwebs) `1.21.1-4.1-fabric+forge+neo`
 - [When Dungeons Arise](https://modrinth.com/project/when-dungeons-arise) `2.1.68`
