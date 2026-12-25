@@ -26,7 +26,7 @@
     },
     {
       "path": "content/mods/architectury-api.json",
-      "sha1": "9eb157d61a4ac681b501e47a85171285e1ff7abb"
+      "sha1": "a5fb9853b3b541f8f45f9f76014705ef87645e27"
     },
     {
       "path": "content/mods/asphodel-api.json",
@@ -231,6 +231,14 @@
     {
       "path": "content/mods/fragmentum.json",
       "sha1": "eff4c6ebebf77a92cd5ad2056f55e24d73942e69"
+    },
+    {
+      "path": "content/mods/ftb-essentials.json",
+      "sha1": "b7420ddc6f1bb3bbb5b8c7d1304ee6dd6f8c01b4"
+    },
+    {
+      "path": "content/mods/ftb-library-forge.json",
+      "sha1": "21c7bbc179da22908fa01d7c9fe366aef9c334e0"
     },
     {
       "path": "content/mods/fusion-connected-textures.json",
@@ -950,7 +958,7 @@
     },
     {
       "path": "overrides/config/everycomp-entries.toml",
-      "sha1": "01e8717a99b6b36508557c21df926f102083def6"
+      "sha1": "393e3b8e301b2b38b336c97b73326eb658e0493b"
     },
     {
       "path": "overrides/config/everycomp-hazardous.toml",
@@ -974,7 +982,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "54782bc97ab87e502e258f39f62bec93da3f4121"
+      "sha1": "a031903879c33d6dd24ca3bf8a0fbb837bcfeed9"
     },
     {
       "path": "overrides/config/farmersdelight-client.toml",
@@ -1007,6 +1015,14 @@
     {
       "path": "overrides/config/fml.toml",
       "sha1": "5448b202d300702f6b654b522bbd2c39743702c0"
+    },
+    {
+      "path": "overrides/config/ftbessentials.snbt",
+      "sha1": "56f2df521e763ec37b09c480b3c1fad6266300e0"
+    },
+    {
+      "path": "overrides/config/ftblibrary-client.snbt",
+      "sha1": "f38dc00aadd45911cd610917e11e3c30f2d5d6f3"
     },
     {
       "path": "overrides/config/fzzy_config/keybinds.toml",
@@ -1058,7 +1074,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "09002793123b1077798128b0a9cc9b226ae7b6e3"
+      "sha1": "e9560defd67d51ce33455adf8dfb91ea41917828"
     },
     {
       "path": "overrides/config/irons_artifice-client.toml",
@@ -2013,12 +2029,20 @@
       "sha1": "67fc13adf7658431900e6a4a8c686644764dfb1e"
     },
     {
+      "path": "overrides/defaultconfigs/ftbessentials-server.snbt",
+      "sha1": "ed02540f4ec4c6983ddbb120f504e79cdebef0ce"
+    },
+    {
       "path": "overrides/icon.png",
       "sha1": "4b3e0a6318cc7e197e49acbe3b4d346a7b84a4dd"
     },
     {
       "path": "overrides/kubejs/README.txt",
       "sha1": "3e56c097cd0c5be61b767a9a9ae73ae083d2eca9"
+    },
+    {
+      "path": "overrides/kubejs/assets/clinker/lang/en_us.json",
+      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
     },
     {
       "path": "overrides/kubejs/config/client.json",

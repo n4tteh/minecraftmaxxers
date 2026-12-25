@@ -65,6 +65,10 @@
 			rootwood = true
 			virid = true
 
+		[types.wood_type.clinker]
+			locust = true
+			dismal_aspen = true
+
 		[types.leaves_type.minecraft]
 			pale_oak = true
 			red_poplar = true

@@ -1,6 +1,6 @@
 # Minecraftmaxxers
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 136 mods (22 dependencies), 9 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 138 mods (22 dependencies), 9 resource packs, 1 shader
 
 ## Contents
 
@@ -61,6 +61,8 @@
 - [Field Guide](https://modrinth.com/project/field-guide) `1.27.6+1.21.1-neoforge`
 - [Forgified Fabric API](https://modrinth.com/project/forgified-fabric-api) `0.116.15+2.3.6+1.21.1`
 - [Fragmentum](https://modrinth.com/project/fragmentum) `5.6.0`
+- [FTB Essentials (Forge & Fabric)](https://www.curseforge.com/projects/410811) `[NEOFORGE][1.21.1] FTB Essentials 2101.1.10`
+- [FTB Library (NeoForge)](https://www.curseforge.com/projects/404465) `[NEOFORGE][1.21.1] FTB Library 2101.1.41`
 - [Fusion (Connected Textures)](https://modrinth.com/project/fusion-connected-textures) `1.3.18-neoforge-mc1.21.1`
 - [Geckolib](https://modrinth.com/project/geckolib) `4.9.6`
 - [Golems Actually Protect Villagers](https://modrinth.com/project/golems-actually-protect-villagers) `3.0.0`

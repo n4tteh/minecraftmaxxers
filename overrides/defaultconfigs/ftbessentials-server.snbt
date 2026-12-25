@@ -1,0 +1,128 @@
+# Default config file that will be copied to instance's config/ftbessentials.snbt location
+# Copy values you wish to override in here
+# Example:
+# 
+# {
+# 	misc: {
+# 		enderchest: {
+# 			enabled: false
+# 		}
+# 	}
+# }
+
+{
+    admin: {
+        extinguish: {
+            enabled: false
+        }
+
+        feed: {
+            enabled: false
+        }
+
+        god: {
+            enabled: false
+        }
+
+        heal: {
+            enabled: false
+        }
+
+        kit: {
+            enabled: false
+        }
+
+        mute: {
+            enabled: false
+        }
+
+        speed: {
+            enabled: false
+        }
+
+        tp_offline: {
+            enabled: false
+        }
+    }
+    integration: {
+        team_bases_spawn_override: false
+    }
+	misc: {
+		anvil: {
+			enabled: false
+		}
+		
+		crafting: {
+			enabled: false
+		}
+		
+		enderchest: {
+			enabled: false
+		}
+		
+		hat: {
+			enabled: false
+		}
+		
+		leaderboard: {
+			enabled: false
+		}
+		
+		near: {
+			enabled: false
+		}
+		
+		nick: {
+			enabled: false
+		}
+		
+		smithing: {
+			enabled: false
+		}
+		
+		stonecutter: {
+			enabled: false
+		}
+		
+		trashcan: {
+			enabled: false
+		}
+	}
+	# Teleportation-related settings
+	teleportation: {
+		
+		back: {
+			warmup: 5
+		}
+		
+		home: {
+			cooldown: 30
+			warmup: 5
+		}
+		
+		playerspawn: {
+			enabled: false
+		}
+		
+		rtp: {
+			enabled: false
+		}
+		
+		spawn: {
+			enabled: false
+		}
+		
+		tpa: {
+			warmup: 5
+		}
+		
+		tpl: {
+			enabled: false
+		}
+		
+		warp: {
+			cooldown: 30
+			warmup: 5
+		}
+	}
+}
