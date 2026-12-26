@@ -1,6 +1,6 @@
 # Minecraftmaxxers
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 138 mods (22 dependencies), 9 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 137 mods (22 dependencies), 9 resource packs, 1 shader
 
 ## Contents
 
@@ -108,7 +108,6 @@
 - [Particular ✨ Reforged](https://modrinth.com/project/particular-reforged) `1.6.3`
 - [Pet Cemetery](https://modrinth.com/project/pet-cemetery) `3.0.1`
 - [playerAnimator](https://modrinth.com/project/playeranimator) `2.0.4+1.21.1-forge`
-- [project-1853450](https://www.curseforge.com/projects/1853450) `AE2 & Addons - Traduction FR v1.0 (1.21.1)`
 - [quick pack](https://modrinth.com/project/quick-pack) `neoforge-1.5.2+1.21.1`
 - [Raised](https://modrinth.com/project/raised) `NeoForge-1.21.1-6.0.3`
 - [Reconnectible Chains](https://modrinth.com/project/reconnectible-chains) `2.7.0+1.21.1-neoforge`

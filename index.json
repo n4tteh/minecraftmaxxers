@@ -449,10 +449,6 @@
       "sha1": "7ee3a2826bcb850807118d002cf0678aa1d2ccde"
     },
     {
-      "path": "content/mods/project-1853450.json",
-      "sha1": "baf88cfc5b0d310a0b6f2f2c6460ebdfe3392e18"
-    },
-    {
       "path": "content/mods/puzzles-lib.json",
       "sha1": "7d6e57ddca8f18d04e3966bd13a4b9ea59e5f21d"
     },
@@ -2059,6 +2055,10 @@
     {
       "path": "overrides/kubejs/server_scripts/temp.js",
       "sha1": "546fca829f6de03a9f7eaa040701b99c318f9b14"
+    },
+    {
+      "path": "overrides/mods/BrewinAndChewin-neoforge-5.0.0+1.21.1.jar",
+      "sha1": "f2906a0c7b08834a6ad3237d8b069291f0a61f44"
     },
     {
       "path": "overrides/mods/nomansland-2.0.0.jar",
