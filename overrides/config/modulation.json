@@ -9,7 +9,7 @@
     "stoves_place_unlit": true
   },
   "reconnectible_chains": {
-    "enabled": false,
+    "enabled": true,
     "charge_up_ticks": 10,
     "consume_durability": true,
     "consume_chains": true
@@ -110,7 +110,7 @@
     "no_dinnerlava": true,
     "ender_pearl_sound": true,
     "cracking_spawn_eggs": true,
-    "disable_anvil_damage": false,
+    "disable_anvil_damage": true,
     "tridents_in_void_return": true,
     "cactus_punching_hurts": true,
     "chaining_creepers": true,
@@ -131,6 +131,7 @@
     "water_bottles_on_concrete": true,
     "leaves_support_blocks": true,
     "monsters_leave_boats": true,
+    "launching_pistons": true,
     "localized_boss_sounds": true,
     "private_advancement_messages": true
   },
@@ -155,6 +156,7 @@
     "less_annoying_fire": true,
     "pixel_consistent_block_drops": false,
     "hide_own_effect_particles": true,
+    "procedural_lava": false,
     "smooth_light": true,
     "smooth_light_fade_out_only": true,
     "smooth_light_fade_speed": 2,

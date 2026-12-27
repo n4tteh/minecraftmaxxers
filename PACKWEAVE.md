@@ -1,6 +1,6 @@
 # Minecraftmaxxers
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 142 mods (22 dependencies), 9 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 143 mods (22 dependencies), 9 resource packs, 1 shader
 
 ## Contents
 
@@ -23,7 +23,7 @@
 - [BSL Shaders](https://modrinth.com/project/bsl-shaders) `10.1.8`
 - [Carry On](https://modrinth.com/project/carry-on) `2.2.8`
 - [Caverns & Chasms](https://modrinth.com/project/caverns-and-chasms) `3.1.2`
-- [Chat Heads](https://modrinth.com/project/chat-heads) `0.15.7`
+- [Chat Heads](https://modrinth.com/project/chat-heads) `0.15.9`
 - [Cider Core](https://modrinth.com/project/cider-core) `5.4.0+1.21.1`
 - [Cirrus](https://modrinth.com/project/cirrus) `1.4.3`
 - [Cloth Config API](https://modrinth.com/project/cloth-config) `15.0.166+neoforge`
@@ -31,7 +31,7 @@
 - [Combat Nouveau](https://modrinth.com/project/combat-nouveau) `v21.1.2-1.21.1-NeoForge`
 - [Comfortable Campfires](https://modrinth.com/project/comfortable-campfires) `2.0.1+1.21.1-neoforge`
 - [Concurrent Chunk Management Engine (NeoForge)](https://modrinth.com/project/c2me-neoforge) `0.4.0-alpha.0.124+1.21.1`
-- [Contraption Lights (Bi-directional Coloured Dynamic Lights)](https://modrinth.com/project/contraption-lights) `1.6.2`
+- [Contraption Lights (Bi-directional Coloured Dynamic Lights)](https://modrinth.com/project/contraption-lights) `1.6.3`
 - [Create Aeronautics](https://modrinth.com/project/create-aeronautics) `1.3.3+mc1.21.1`
 - [Create: Coasters Simulated](https://modrinth.com/project/create-coasters-simulated) `0.1.6`
 - [Creature Feature](https://modrinth.com/project/creature-feature) `1.3.0`
@@ -64,8 +64,9 @@
 - [Fragmentum](https://modrinth.com/project/fragmentum) `5.6.0`
 - [FTB Essentials (Forge & Fabric)](https://www.curseforge.com/projects/410811) `[NEOFORGE][1.21.1] FTB Essentials 2101.1.10`
 - [FTB Library (NeoForge)](https://www.curseforge.com/projects/404465) `[NEOFORGE][1.21.1] FTB Library 2101.1.41`
-- [Fusion (Connected Textures)](https://modrinth.com/project/fusion-connected-textures) `1.3.18-neoforge-mc1.21.1`
+- [Fusion (Connected Textures)](https://modrinth.com/project/fusion-connected-textures) `1.3.20-neoforge-mc1.21.1`
 - [Geckolib](https://modrinth.com/project/geckolib) `4.9.6`
+- [Get Over It](https://modrinth.com/project/get-over-it) `1.0.2`
 - [Golems Actually Protect Villagers](https://modrinth.com/project/golems-actually-protect-villagers) `3.0.0`
 - [Held Item Tooltips](https://modrinth.com/project/held-item-tooltips) `v21.1.0-1.21.1-NeoForge`
 - [HLScenery - Terrain & Trees](https://modrinth.com/project/hlscenery) `4.3.1`
@@ -90,11 +91,11 @@
 - [Luki's Woodland Mansions](https://modrinth.com/project/lukis-woodland-mansions) `v1.0+mod`
 - [Manual Labour](https://modrinth.com/project/manual-labour) `2.8.3-1.21.1`
 - [Meek's Stylized Water](https://modrinth.com/project/meeks-stylized-water) `1.0`
-- [ModernFix](https://modrinth.com/project/modernfix) `5.29.0+mc1.21.1`
+- [ModernFix](https://modrinth.com/project/modernfix) `5.29.2+mc1.21.1`
 - [Modest Magic](https://modrinth.com/project/modest-magic) `1.4.2-1.21.1-neoforge`
 - [Modest Masonry](https://modrinth.com/project/modest-masonry) `0.3.0-1.21.1`
 - [Modest Mining](https://modrinth.com/project/modest-mining) `1.6.1-1.21.1`
-- [Modulation](https://modrinth.com/project/modulation) `4.5.6+1.21.1-neoforge`
+- [Modulation](https://modrinth.com/project/modulation) `5.0.1+1.21.1-neoforge`
 - [More Culling](https://modrinth.com/project/moreculling) `1.0.11`
 - [Neo Enchant+](https://modrinth.com/project/neoenchant) `5.14.0`
 - [Nethermore](https://modrinth.com/project/nethermore) `1.2.0`
@@ -126,7 +127,7 @@
 - [Showcase Item](https://modrinth.com/project/showcase-item) `1.21.1-1.1.1`
 - [Shutter Up!](https://modrinth.com/project/shutter-up) `2.0.0-1.21.1-neoforge`
 - [Simple Nicknames](https://modrinth.com/project/simple-nicknames) `1.21.1-neoforge-0.10.0`
-- [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.22`
+- [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.28`
 - [Skin Restorer](https://modrinth.com/project/skinrestorer) `2.11.1+1.21-neoforge`
 - [Slime Time](https://modrinth.com/project/slime-time) `1.2.3+1.21.1-neoforge`
 - [Sneaky Link](https://modrinth.com/project/sneaky-link) `3.1.0`
@@ -138,7 +139,7 @@
 - [Structurify - Structure Control](https://modrinth.com/project/structurify) `neoforge-2.0.43+mc1.21.1`
 - [Subterrous](https://modrinth.com/project/subterrous) `1.0.2`
 - [Subtle Name Tags](https://modrinth.com/project/subtle-name-tags) `0.3`
-- [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-4.1.8`
+- [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-4.1.9`
 - [Teal Lib](https://modrinth.com/project/teallib) `1.3.teal`
 - [Tolerable Creeper Overhaul Retexture](https://modrinth.com/project/tolerable-creeper-overhaul-retexture) `1`
 - [Tolerable Creepers](https://modrinth.com/project/tolerable-creepers) `2.3.0-1.21.1-neoforge`

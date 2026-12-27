@@ -51,6 +51,8 @@
 	deriveColorFromTexture = true
 	#Let a resource pack give a block a colour that cycles, such as a rainbow lamp. Off holds every such light at the average of its colours.
 	animatedLightColors = true
+	#Colour the light that blocks give off, placed or riding a build. Off leaves block light as the game or another mod draws it, so only held, dropped, worn and entity light has a colour.
+	colorBlockLight = true
 
 #Fixes and improvements for other mods.
 [fixesAndImprovements]

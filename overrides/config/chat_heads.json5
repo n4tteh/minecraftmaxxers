@@ -8,5 +8,6 @@
 	"drawShadow": true,
 	"nameAliases": {
 		"Inventory": "empty."
-	}
+	},
+	"detectNameAliases": true
 }

@@ -86,7 +86,7 @@
     },
     {
       "path": "content/mods/chat-heads.json",
-      "sha1": "345719b357f6fbbcfb8e0941eb03d9b8d99e2d98"
+      "sha1": "bee18e587d69c16b29c8dc83e4352dcad04e9192"
     },
     {
       "path": "content/mods/cider-core.json",
@@ -106,7 +106,7 @@
     },
     {
       "path": "content/mods/collective.json",
-      "sha1": "64ea5d136202d55949dae5dc65deefcdb288d8be"
+      "sha1": "9f88adce89d64f60cfdc2a3a1e8879d757dca8d4"
     },
     {
       "path": "content/mods/combat-nouveau.json",
@@ -118,7 +118,7 @@
     },
     {
       "path": "content/mods/contraption-lights.json",
-      "sha1": "a43cdb08fb681ce6a92ab124a1ff3cdb283245bc"
+      "sha1": "ae53033be44d6d5e0322f93f8445afac68b31bbe"
     },
     {
       "path": "content/mods/create-aeronautics.json",
@@ -246,7 +246,7 @@
     },
     {
       "path": "content/mods/fusion-connected-textures.json",
-      "sha1": "8ead9e8fb225fc1a8ca162582e336a03d0601dfd"
+      "sha1": "9a22dde90212ab20ce95bb9ee42f884099135bc2"
     },
     {
       "path": "content/mods/fzzy-config.json",
@@ -255,6 +255,10 @@
     {
       "path": "content/mods/geckolib.json",
       "sha1": "54f3ddaac1290b2ec97773c18dcba9bde1d3341d"
+    },
+    {
+      "path": "content/mods/get-over-it.json",
+      "sha1": "b046151efa5a032c1a218c44085eea8b7884d4cb"
     },
     {
       "path": "content/mods/golems-actually-protect-villagers.json",
@@ -370,7 +374,7 @@
     },
     {
       "path": "content/mods/modernfix.json",
-      "sha1": "1ff6c285033d0a98df65794f4be3dcdb9832e115"
+      "sha1": "19e83eaae6c46fb6392ec17729325f55b501a0d4"
     },
     {
       "path": "content/mods/modest-magic.json",
@@ -386,11 +390,11 @@
     },
     {
       "path": "content/mods/modulation.json",
-      "sha1": "03215b65749a155626da31608d72d01fa1074efc"
+      "sha1": "83fc09ba82fcf43170c16182ce2c0cd2b2bd4456"
     },
     {
       "path": "content/mods/moonlight.json",
-      "sha1": "3e151c2be25df3dff499e1949de944b8cfa0e974"
+      "sha1": "7af1d2abe6f8d78a39176c737b1395215b18f6ad"
     },
     {
       "path": "content/mods/moreculling.json",
@@ -534,7 +538,7 @@
     },
     {
       "path": "content/mods/simple-voice-chat.json",
-      "sha1": "a80de437f8b610e5e75e35971b1dd11c641d608d"
+      "sha1": "60f1ad40fb9e8dba67745c41d5d75dee9368e87d"
     },
     {
       "path": "content/mods/skinrestorer.json",
@@ -582,7 +586,7 @@
     },
     {
       "path": "content/mods/supplementaries.json",
-      "sha1": "bf81b3e098cca58a071ea10ae03b33f774411ce9"
+      "sha1": "442b7c4d3f8d936ffd13a314c78353139fcf520b"
     },
     {
       "path": "content/mods/teallib.json",
@@ -622,7 +626,7 @@
     },
     {
       "path": "content/mods/veil.json",
-      "sha1": "5f81ff67cd567dd17cb58b3a29f1ac6ef41eea3b"
+      "sha1": "4e84e09cdbb6f074947d537bc8c24fc7832a6e0c"
     },
     {
       "path": "content/mods/voxy-worldgen.json",
@@ -830,7 +834,7 @@
     },
     {
       "path": "overrides/config/chat_heads.json5",
-      "sha1": "9322699c526670445dd8a33e81bb109862e3d4c3"
+      "sha1": "4a9fcf223d1fce5c3f6502d41c4ee6c2b56ec345"
     },
     {
       "path": "overrides/config/cirrus-client.json",
@@ -874,7 +878,7 @@
     },
     {
       "path": "overrides/config/contraptionlights-client.toml",
-      "sha1": "6b3f01064e8d2f373ab7162e84736d6e8d30be24"
+      "sha1": "b01c3ec5a90d271ea64a9411da8ae808c840ad55"
     },
     {
       "path": "overrides/config/contraptionlights-server.toml",
@@ -1002,7 +1006,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "6fe0e027ce25667c00cec11f2e7fc06f2df82ecb"
+      "sha1": "079d568ee238390cba875f0c31a7fb3114fa7149"
     },
     {
       "path": "overrides/config/farmersdelight-client.toml",
@@ -1094,7 +1098,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "b3480a0e3d4689cefa7350375fcd1fd12dc8491b"
+      "sha1": "17a9f1098f0ac1553b89a9c9f64c70f35e8ea3a9"
     },
     {
       "path": "overrides/config/irons_artifice-client.toml",
@@ -1186,7 +1190,7 @@
     },
     {
       "path": "overrides/config/modulation.json",
-      "sha1": "a26ae0d1e63f38169b6e68c983993f9f39cfdbc2"
+      "sha1": "7380e47e447d80cb1d567353be78c6f6a18867c0"
     },
     {
       "path": "overrides/config/moonlight-client.toml",
@@ -1865,6 +1869,10 @@
       "sha1": "2a889942ea0d4d0ebaa5375698050afff74facf0"
     },
     {
+      "path": "overrides/config/skinrestorer/mojang_profile_cache.json",
+      "sha1": "51991957006f2efd3d2e66d8bdad49d803a60571"
+    },
+    {
       "path": "overrides/config/slime_time.toml",
       "sha1": "e3f576cd2b731a1d390b4841ad3931467caf4d4f"
     },
@@ -1879,6 +1887,22 @@
     {
       "path": "overrides/config/sodium-options.json",
       "sha1": "d765f2ae5a5f66d8959683081dcb56142cf861fa"
+    },
+    {
+      "path": "overrides/config/sound_physics_remastered/occlusion.properties",
+      "sha1": "0c39bc1ec4b2ac839c49d38abbded87f25755eb8"
+    },
+    {
+      "path": "overrides/config/sound_physics_remastered/reflectivity.properties",
+      "sha1": "f535269c4173ed9c499611b9f595befc02d512cf"
+    },
+    {
+      "path": "overrides/config/sound_physics_remastered/sound_rates.properties",
+      "sha1": "e8553839cde7ef0c954c0f49c23b94a3499fe64f"
+    },
+    {
+      "path": "overrides/config/sound_physics_remastered/soundphysics.properties",
+      "sha1": "f19e89b002596ede2b4b5a528ddb12180db6ac93"
     },
     {
       "path": "overrides/config/spawn-client.toml",
@@ -1902,7 +1926,7 @@
     },
     {
       "path": "overrides/config/spicedcider-common.toml",
-      "sha1": "90b10ff22b3fcaf425970044f2ec65ef6b1f07d7"
+      "sha1": "f0dbd69cc32c1c6755e71ddc698be8841f94b667"
     },
     {
       "path": "overrides/config/spicedcider-startup.toml",
@@ -1950,7 +1974,7 @@
     },
     {
       "path": "overrides/config/supplementaries-common.toml",
-      "sha1": "d4c4e3603b85e646cbef4b3ff348a20e08e05d46"
+      "sha1": "f6bfe0e109c95fded988faf76a8e643f1829ccc5"
     },
     {
       "path": "overrides/config/teallib-client.toml",
@@ -2014,11 +2038,11 @@
     },
     {
       "path": "overrides/config/voicechat/voicechat-client.properties",
-      "sha1": "6d64fb5eba8146b11587df9fecc1e947ea3108d2"
+      "sha1": "0226baeb3e2a5c042b9db0c19ca68614d95bca2f"
     },
     {
       "path": "overrides/config/voicechat/voicechat-server.properties",
-      "sha1": "141f7d7ace9514ee20baad70a5effabe4bde14f1"
+      "sha1": "1ea11ee88b714c3e843301eb81d569fbf55c4d08"
     },
     {
       "path": "overrides/config/voxy-config.json",
