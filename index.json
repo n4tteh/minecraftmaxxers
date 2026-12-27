@@ -1006,7 +1006,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "079d568ee238390cba875f0c31a7fb3114fa7149"
+      "sha1": "e0153673c3b86846b890653082b9747c1f11f5a1"
     },
     {
       "path": "overrides/config/farmersdelight-client.toml",
@@ -1098,7 +1098,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "17a9f1098f0ac1553b89a9c9f64c70f35e8ea3a9"
+      "sha1": "7a429c427ebe3747008fa76a7fed9941e69b6a6c"
     },
     {
       "path": "overrides/config/irons_artifice-client.toml",
