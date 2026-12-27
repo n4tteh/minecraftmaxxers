@@ -1,6 +1,6 @@
 # Minecraftmaxxers
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 141 mods (22 dependencies), 9 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 142 mods (22 dependencies), 9 resource packs, 1 shader
 
 ## Contents
 
@@ -131,6 +131,7 @@
 - [Slime Time](https://modrinth.com/project/slime-time) `1.2.3+1.21.1-neoforge`
 - [Sneaky Link](https://modrinth.com/project/sneaky-link) `3.1.0`
 - [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.15-neoforge`
+- [Sound Physics Remastered](https://modrinth.com/project/sound-physics-remastered) `neoforge-1.21.1-1.5.5`
 - [Spawn](https://modrinth.com/project/spawn-mod) `4.0.8`
 - [Spelunkery](https://modrinth.com/project/spelunkery) `1.21.1-0.4.5`
 - [Stormie's Spiders](https://modrinth.com/project/stormies-spiders) `3.3.3-neoforge`

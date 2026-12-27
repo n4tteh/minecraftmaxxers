@@ -98,7 +98,7 @@
     },
     {
       "path": "content/mods/cloth-config.json",
-      "sha1": "1c342a256864555e0fd7640ee4d4f0440a50ec30"
+      "sha1": "00ca318dc1c97b7158f2bdce8d5d0168f2d17dbc"
     },
     {
       "path": "content/mods/clutternomore.json",
@@ -534,7 +534,7 @@
     },
     {
       "path": "content/mods/simple-voice-chat.json",
-      "sha1": "524198b96dc71a6a3b33d85e1dc620be8740d302"
+      "sha1": "a80de437f8b610e5e75e35971b1dd11c641d608d"
     },
     {
       "path": "content/mods/skinrestorer.json",
@@ -551,6 +551,10 @@
     {
       "path": "content/mods/sodium.json",
       "sha1": "8e640115bee55e660e6af671481d1a3067562dcf"
+    },
+    {
+      "path": "content/mods/sound-physics-remastered.json",
+      "sha1": "bf3464341e93d6286f264f3cc58217b7284a6d16"
     },
     {
       "path": "content/mods/spawn-mod.json",
