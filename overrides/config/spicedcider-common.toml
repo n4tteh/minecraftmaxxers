@@ -74,7 +74,7 @@
 	#Dyes added to a water Basin colour the water and blend together. Dip wool, glass, leather and other dyeable things in it to dye them, or fill bottles with it. Requires Create and Moonlight.
 	basinDyeing = true
 	#Animals that flee after seeing one of their herd hurt run at a normal panic speed instead of sprinting away, and calm down 10 seconds later. Requires Big Brain.
-	calmerHerdPanic = false
+	calmerHerdPanic = true
 	#Rabbits don't run from players who are sneaking.
 	sneakUpOnRabbits = true
 	#Leapers deal a third less explosion damage. Requires Adapted Mobs.
@@ -97,7 +97,7 @@
 	gliderClutch = false
 	#You can't sit on a cushion while already sitting on one, so lines of cushions can't be used to travel. Requires Vanilla Backport.
 	noCushionHopping = true
-	#Food fills a hunger bar instead of healing directly. Hunger turns into health a few seconds after you were last hurt, and a fuller bar refills stamina faster. Better food tiers can fill more of the bar. Tuned in config/spicedcider/food_tiers.json. Requires Modest Meals.
+	#Food fills a hunger bar instead of healing directly. Hunger turns into health a few seconds after you were last hurt. Better food tiers can fill more of the bar. Tuned in config/spicedcider/food_tiers.json. Requires Modest Meals.
 	hungerBar = false
 	#Quark's Forgotten spawn with a Musket instead of a bow. Their shots blind, like their arrows did. Requires Quark.
 	forgottenMuskets = false
@@ -105,6 +105,8 @@
 	forgottenSword = ""
 	#Creepers that get the Peace effect, from someone smoking nearby or from a weed cloud, turn into Reefers. Requires Nirvana.
 	nirvanaHighCreepers = true
+	#Using an armor stand with an empty hand opens its posing screen, no sneaking needed.
+	armorStandEmptyHandMenu = false
 
 [features]
 	#Combine a named name tag with an item in the crafting grid to rename it. Takes effect after /reload.
@@ -137,7 +139,7 @@
 	placedSticks = true
 	#Mining an ore also drops the stone it sits in, such as deepslate or netherrack. Takes effect after /reload.
 	oreStoneDrops = true
-	#Netherite tools drop the smelted form of what they mine, except ores, logs and crops. Silk Touch turns it off. Needs /reload.
+	#Netherite tools drop the smelted form of what they mine, except logs and crops. Only Netherite pickaxes and hammers smelt ores, one ingot per raw ore. Silk Touch turns it off. Needs /reload.
 	autoSmelting = true
 	#Two flint craft a single-use Fire Striker. Takes effect after /reload.
 	fireStriker = true
@@ -175,7 +177,7 @@
 	persistentWildCats = true
 	#Lumberjack Dwarves can be built from a log and a carved pumpkin.
 	lumberjackDwarves = true
-	#Steaming Thermal Calcite generates around sulfur pools and spring pools; when off, plain Calcite generates instead. Only affects new chunks.
+	#Steaming Thermal Calcite generates around sulfur pools and spring pools. When off, plain Calcite generates instead. Only affects new chunks.
 	thermalCalcite = true
 	#Glimmering spots appear in shallow water near players carrying a Pan, and can be sifted with it. Takes effect after /reload.
 	panning = true
@@ -191,6 +193,12 @@
 	bookshelvesDropThemselves = true
 	#Dropped Concrete Powder turns into Concrete when it lands in water.
 	concretePowderItemsHarden = true
+	#Fog sometimes rolls in on dry days and settles in low ground, and mist hangs over valleys on some mornings, always after a rainy night. Adds /weather fog. Requires a restart.
+	fogWeather = true
+	#Zebra herds spawn with 4 to 8 zebras instead of 18 to 24.
+	smallZebraHerds = true
+	#Small flowers stack up to four to a block: use a flower on the same kind to add another. Wild flowers generate in clusters of one to four.
+	flowerClusters = true
 
 	[features.gameplay]
 		#Using a bladed tool or weapon on a grindstone sharpens it once, giving it 20% more max durability.
@@ -311,7 +319,7 @@
 		tameableSkeletonHorses = true
 		#Entries like 'mod:used_item=mod:leftover': when the first item breaks in a hand or armor slot, the second takes its place.
 		breakRemainders = []
-		#The grindstone no longer combines two damaged tools into one; repair them at an anvil instead.
+		#The grindstone no longer combines two damaged tools into one. Repair them at an anvil instead.
 		grindstoneNoMerging = true
 		#Prismarite tools mine at full speed while you're wet, even underwater or swimming, and deal 2 extra damage when you or your target is wet. Prismarite armor gives extra air instead of magic resistance, and the helmet lets you see clearly underwater. Requires Modest Mining.
 		tidalPrismarite = true
@@ -328,14 +336,14 @@
 		#1% of skeletons spawn holding a Musket. They load it, take aim and fire.
 		musketSkeletons = true
 		#Wither skeletons spawn holding a Flint Hatchet instead of a stone sword or axe.
-		witherSkeletonHatchets = false
+		witherSkeletonHatchets = true
 		#Items you fish up fly straight to you.
 		magneticFishing = true
 		#Saplings falling from leaves sometimes plant themselves where they land.
 		saplingsReplant = true
 		#The Builder's Wrench connects and disconnects the sides of fences, walls, panes and bars. Requires Supplementaries.
 		wrenchConnections = true
-		#Supplementaries Keys can lock chests and Create Item Vaults. Players without the key can't open them; automation still works. Requires Supplementaries.
+		#Supplementaries Keys can lock chests and Create Item Vaults. Players without the key can't open them, but automation still works. Requires Supplementaries.
 		keyLockContainers = true
 
 	[features.voidWater]
@@ -441,6 +449,8 @@
 		# Default: 0.5
 		# Range: 0.1 ~ 2.0
 		staticMuleJump = 0.5
+		#Ridden horses are steered with left and right, so looking around no longer turns them. They turn gradually, trot by default and gallop while you sprint. Holding jump while standing still makes them rear. Horses standing around no longer turn at random.
+		realisticHorses = true
 
 	[features.wind]
 		#Wind that shifts through the day, picks up in storms and moves particles, clouds and hanging blocks. Adds /wind. Requires a restart.

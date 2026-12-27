@@ -90,7 +90,7 @@
     },
     {
       "path": "content/mods/cider-core.json",
-      "sha1": "01f32d604c6aaa64b249802b069afd7646292bc6"
+      "sha1": "4e90c74a8ef51fdd80c58f0ff234effe3ae40202"
     },
     {
       "path": "content/mods/cirrus.json",
@@ -102,7 +102,7 @@
     },
     {
       "path": "content/mods/clutternomore.json",
-      "sha1": "19d1cdbb44f52d902ea8fe2bc2ed98f3c507c30f"
+      "sha1": "330e6c3761a6afc8a1f42139cd6ae56302f188f7"
     },
     {
       "path": "content/mods/collective.json",
@@ -125,12 +125,16 @@
       "sha1": "322a44457b40fbe8bb2c83e68b9478985b7ccd9a"
     },
     {
+      "path": "content/mods/create-alloyed.json",
+      "sha1": "1aa2d6854390f388cfd6ca206a987133415b75ec"
+    },
+    {
       "path": "content/mods/create-coasters-simulated.json",
       "sha1": "9484a9e6e7f1d49a6f72e535513e82563ad6528e"
     },
     {
       "path": "content/mods/create.json",
-      "sha1": "33216ba132f5612ab6bfab5de96350e99a3cf71d"
+      "sha1": "38a0f4067fe6000926c8312d32fe698cafd0b016"
     },
     {
       "path": "content/mods/creature-feature.json",
@@ -182,7 +186,7 @@
     },
     {
       "path": "content/mods/emi.json",
-      "sha1": "2ef0d48570d7c639fee4f96cf48fb6fd0f32330e"
+      "sha1": "8feac7361b7423dc6cfc55e6e772b9142140106b"
     },
     {
       "path": "content/mods/entity-pin-cushions.json",
@@ -226,7 +230,7 @@
     },
     {
       "path": "content/mods/forgified-fabric-api.json",
-      "sha1": "36207e68c52968a6be5d582ea75b0877cb44f4dd"
+      "sha1": "76f3b49f0ea8ec40f187c6d42932b0ab5b9b974c"
     },
     {
       "path": "content/mods/fragmentum.json",
@@ -378,7 +382,7 @@
     },
     {
       "path": "content/mods/modest-mining.json",
-      "sha1": "62ebd9f5f00d16c971a1f9292eb86b549856c031"
+      "sha1": "5c6ebcdad36cb51f929760b8dce3e426258ad515"
     },
     {
       "path": "content/mods/modulation.json",
@@ -415,6 +419,10 @@
     {
       "path": "content/mods/nofun-dnt.json",
       "sha1": "be1316d5643e52bade2ed05e4e45e8de54a48b3a"
+    },
+    {
+      "path": "content/mods/not-enough-animations.json",
+      "sha1": "27d7a2ae95f776475bf2dc4b5d9c9629b4356a57"
     },
     {
       "path": "content/mods/offgrid.json",
@@ -505,6 +513,10 @@
       "sha1": "941f9e9befa813884ab28d39dfd317e28b9184b9"
     },
     {
+      "path": "content/mods/roxy.json",
+      "sha1": "e50b5439dea567d27295c4f8bb8a956421ca3720"
+    },
+    {
       "path": "content/mods/sable.json",
       "sha1": "2188b09843694a5a1712e721b42bfccd9392d789"
     },
@@ -538,7 +550,7 @@
     },
     {
       "path": "content/mods/sodium.json",
-      "sha1": "66222e54c8362619039a768f8c90bfa8c8e62265"
+      "sha1": "8e640115bee55e660e6af671481d1a3067562dcf"
     },
     {
       "path": "content/mods/spawn-mod.json",
@@ -597,6 +609,10 @@
       "sha1": "d13e7a4bc6cfd00081900e6e254e9d75e2994482"
     },
     {
+      "path": "content/mods/vanity-core.json",
+      "sha1": "79ef8cf89c816560b9bf5fa6a2f7696b7ef23d43"
+    },
+    {
       "path": "content/mods/veil-bonk.json",
       "sha1": "0e1725700382cef56f96a208429bde13ac7a23be"
     },
@@ -610,7 +626,7 @@
     },
     {
       "path": "content/mods/voxy.json",
-      "sha1": "6b1f850384b56fc9c75cc72f4304a9b052e6ce5c"
+      "sha1": "26de1813fd3089fb7f64deb93bcaf0e2c595fbfd"
     },
     {
       "path": "content/mods/wakes-reforged.json",
@@ -691,6 +707,10 @@
     {
       "path": "overrides/config/aileron.json",
       "sha1": "260723a6dca5b9c535776de4ca7e8d407f782887"
+    },
+    {
+      "path": "overrides/config/alloyed.toml",
+      "sha1": "c19838083cca9833388f8c69d68bffff3f898b6f"
     },
     {
       "path": "overrides/config/alltuttasneeds-client.toml",
@@ -954,7 +974,7 @@
     },
     {
       "path": "overrides/config/everycomp-entries.toml",
-      "sha1": "393e3b8e301b2b38b336c97b73326eb658e0493b"
+      "sha1": "4784d4f6e52d2999d154d15cb5fd165ade902342"
     },
     {
       "path": "overrides/config/everycomp-hazardous.toml",
@@ -978,7 +998,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "a031903879c33d6dd24ca3bf8a0fbb837bcfeed9"
+      "sha1": "6fe0e027ce25667c00cec11f2e7fc06f2df82ecb"
     },
     {
       "path": "overrides/config/farmersdelight-client.toml",
@@ -1070,7 +1090,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "e9560defd67d51ce33455adf8dfb91ea41917828"
+      "sha1": "b3480a0e3d4689cefa7350375fcd1fd12dc8491b"
     },
     {
       "path": "overrides/config/irons_artifice-client.toml",
@@ -1217,6 +1237,10 @@
       "sha1": "3cadc314a7670122172bb760631912b958c2ed01"
     },
     {
+      "path": "overrides/config/notenoughanimations.json",
+      "sha1": "f102807aca4ae0902c349cc3c68ad7561b373ceb"
+    },
+    {
       "path": "overrides/config/nowheel.json",
       "sha1": "6eccb5ca76c6b48970da886e377ff96276102062"
     },
@@ -1314,11 +1338,15 @@
     },
     {
       "path": "overrides/config/reliable_recipes/generated_removals.json",
-      "sha1": "6eb3760dcc162ef2530ff594ae1d97c43f1cfcf4"
+      "sha1": "c0b1cf233d2fb8c643e655431292f5ff0388a35b"
     },
     {
       "path": "overrides/config/reliable_recipes/recipe_example.json.disabled",
       "sha1": "d82ebcadb5085e4d1f8da80b811d21b3b6ce1d9c"
+    },
+    {
+      "path": "overrides/config/reliable_recipes/rules.json",
+      "sha1": "dc98a766d5a970720b90848a12625166851956a6"
     },
     {
       "path": "overrides/config/reliable_remover.json",
@@ -1326,15 +1354,11 @@
     },
     {
       "path": "overrides/config/reliable_remover/item_sets/copper.json",
-      "sha1": "fc62377180a33f102195381c39f947cc895b8017"
-    },
-    {
-      "path": "overrides/config/reliable_remover/item_sets/flint.json",
-      "sha1": "8a65b6eaf80975e20f72212b1dbd205e08912562"
+      "sha1": "3a47d82211fa5929e9884b30ab5b48f9a0aec5b4"
     },
     {
       "path": "overrides/config/reliable_remover/item_sets/hammers.json",
-      "sha1": "334f9bf528dbec434de0a1f6e5c2d22bdfcdf01d"
+      "sha1": "691dedf9448f36f083adf571b309e11f6cc4abe1"
     },
     {
       "path": "overrides/config/reliable_remover/item_sets/silver.json",
@@ -1342,7 +1366,11 @@
     },
     {
       "path": "overrides/config/reliable_remover/item_sets/steel.json",
-      "sha1": "c5c48ff0bb7461ebdd2a735904a4d634feaff51c"
+      "sha1": "9e10dfc7954302202f659cd2e5d79ea879030c5d"
+    },
+    {
+      "path": "overrides/config/reliable_remover/mods/alloyed.json",
+      "sha1": "a4c87c09f5b23717ca5c7f569cd4790a20eee20c"
     },
     {
       "path": "overrides/config/reliable_remover/mods/anotherfurniture.json",
@@ -1777,6 +1805,10 @@
       "sha1": "73aba056efe8c38d39ac18d68d5e2a3be7d69f4a"
     },
     {
+      "path": "overrides/config/roxy-compat.json",
+      "sha1": "84f4035371b43affb3087d438ab4a6c1e4570d74"
+    },
+    {
       "path": "overrides/config/roxy-fog.json",
       "sha1": "81e5da105f68e2937407dacad720ebac2dac09a3"
     },
@@ -1862,11 +1894,11 @@
     },
     {
       "path": "overrides/config/spicedcider-client.toml",
-      "sha1": "74d40058627e88035cfa255593bfb5bbd3b5612a"
+      "sha1": "0065450f3960d9c8b4c5b74b327d83bc6e9a625a"
     },
     {
       "path": "overrides/config/spicedcider-common.toml",
-      "sha1": "cc0d6f3040cde25232520785095a1974ca7bc4ae"
+      "sha1": "90b10ff22b3fcaf425970044f2ec65ef6b1f07d7"
     },
     {
       "path": "overrides/config/spicedcider-startup.toml",
@@ -2053,8 +2085,24 @@
       "sha1": "a1afd25e6ee2715acc52eef986fd199c5905c6f3"
     },
     {
+      "path": "overrides/kubejs/server_scripts/copper.js",
+      "sha1": "37adf416386193dcaceeebcf9ac7c511722370e6"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/silver.js",
+      "sha1": "11864f15b4b73e34602b8aa12a4dae3fdd79c630"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/steel.js",
+      "sha1": "bbdf97dd3c17de03ca48138c8049c0f25012ba29"
+    },
+    {
       "path": "overrides/kubejs/server_scripts/temp.js",
-      "sha1": "546fca829f6de03a9f7eaa040701b99c318f9b14"
+      "sha1": "c595c08b5f41653506f4e1562a6ef3b4e2fd1b97"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/wolfram.js",
+      "sha1": "7df3caedce85a3901bce6a0ae71b05c858b58373"
     },
     {
       "path": "overrides/mods/BrewinAndChewin-neoforge-5.0.0+1.21.1.jar",
@@ -2066,7 +2114,7 @@
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "0a8f01ff172aed0b0883b110f79da39aba9f33d4"
+      "sha1": "0c05814249fb18010420858601e9c073578ef515"
     },
     {
       "path": "overrides/packweaver.jar",

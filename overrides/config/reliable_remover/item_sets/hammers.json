@@ -3,6 +3,7 @@
         "action": "remove",
         "items": [
             "spelunkery:obsidian_hammer_and_chisel",
+            "spelunkery:flint_hammer_and_chisel",
             "modestmining:wooden_hammer",
             "modestmining:stone_hammer",
             "modestmining:iron_hammer",

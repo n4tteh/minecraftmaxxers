@@ -1,12 +1,13 @@
 # Minecraftmaxxers
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 137 mods (22 dependencies), 9 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 141 mods (22 dependencies), 9 resource packs, 1 shader
 
 ## Contents
 
 - [(Bee's) Serified Font](https://modrinth.com/project/serified-font) `1.2`
 - [Abundant Atmosphere](https://modrinth.com/project/abundant-atmosphere) `1.21.1-2.0.0-beta2.1`
 - [All Tutta's Needs](https://modrinth.com/project/alltuttasneeds) `3.4.0`
+- [Alloyed](https://modrinth.com/project/create-alloyed) `3.0.12+1.21.1-neoforge`
 - [Alternate Current](https://modrinth.com/project/alternate-current) `neoforge-mc1.21-1.9.0`
 - [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.7`
 - [Another Furniture](https://modrinth.com/project/another-furniture) `4.0.3`
@@ -23,10 +24,10 @@
 - [Carry On](https://modrinth.com/project/carry-on) `2.2.8`
 - [Caverns & Chasms](https://modrinth.com/project/caverns-and-chasms) `3.1.2`
 - [Chat Heads](https://modrinth.com/project/chat-heads) `0.15.7`
-- [Cider Core](https://modrinth.com/project/cider-core) `5.3.0+1.21.1`
+- [Cider Core](https://modrinth.com/project/cider-core) `5.4.0+1.21.1`
 - [Cirrus](https://modrinth.com/project/cirrus) `1.4.3`
 - [Cloth Config API](https://modrinth.com/project/cloth-config) `15.0.166+neoforge`
-- [Clutter No More](https://modrinth.com/project/clutternomore) `3.1.6+1.21.1-neoforge`
+- [Clutter No More](https://modrinth.com/project/clutternomore) `3.1.7+1.21.1-neoforge`
 - [Combat Nouveau](https://modrinth.com/project/combat-nouveau) `v21.1.2-1.21.1-NeoForge`
 - [Comfortable Campfires](https://modrinth.com/project/comfortable-campfires) `2.0.1+1.21.1-neoforge`
 - [Concurrent Chunk Management Engine (NeoForge)](https://modrinth.com/project/c2me-neoforge) `0.4.0-alpha.0.124+1.21.1`
@@ -92,7 +93,7 @@
 - [ModernFix](https://modrinth.com/project/modernfix) `5.29.0+mc1.21.1`
 - [Modest Magic](https://modrinth.com/project/modest-magic) `1.4.2-1.21.1-neoforge`
 - [Modest Masonry](https://modrinth.com/project/modest-masonry) `0.3.0-1.21.1`
-- [Modest Mining](https://modrinth.com/project/modest-mining) `1.6.0-1.21.1`
+- [Modest Mining](https://modrinth.com/project/modest-mining) `1.6.1-1.21.1`
 - [Modulation](https://modrinth.com/project/modulation) `4.5.6+1.21.1-neoforge`
 - [More Culling](https://modrinth.com/project/moreculling) `1.0.11`
 - [Neo Enchant+](https://modrinth.com/project/neoenchant) `5.14.0`
@@ -101,6 +102,7 @@
 - [NexusLib](https://modrinth.com/project/nexuslib) `1.2.3`
 - [Nirvana](https://modrinth.com/project/nirvana-mod) `2.0.11`
 - [NoFun DnT](https://modrinth.com/project/nofun-dnt) `1.1+mod`
+- [Not Enough Animations](https://modrinth.com/project/not-enough-animations) `1.12.8`
 - [Offgrid](https://modrinth.com/project/offgrid) `1.0.7+1.21.1-neoforge`
 - [Particle Core](https://modrinth.com/project/particle-core) `0.3.3+1.21+neoforge`
 - [Particle Interactions](https://modrinth.com/project/particle-interactions) `0.4.1`
@@ -120,6 +122,7 @@
 - [Reliable Remover](https://modrinth.com/project/reliable-remover) `3.10.1+1.21.1-neoforge`
 - [Reliable Replacer](https://modrinth.com/project/reliable-replacer) `1.10.0+1.21.1-neoforge`
 - [Restless Legions](https://modrinth.com/project/restless-legions) `1.0.1`
+- [Roxy](https://modrinth.com/project/roxy) `0.4.2.1-neoforge+mc1.21.1`
 - [Showcase Item](https://modrinth.com/project/showcase-item) `1.21.1-1.1.1`
 - [Shutter Up!](https://modrinth.com/project/shutter-up) `2.0.0-1.21.1-neoforge`
 - [Simple Nicknames](https://modrinth.com/project/simple-nicknames) `1.21.1-neoforge-0.10.0`
@@ -143,6 +146,7 @@
 - [Valhelsia Core](https://modrinth.com/project/valhelsia-core) `1.1.4`
 - [Valhelsia Structures](https://modrinth.com/project/valhelsia-structures) `1.1.2`
 - [Vanilla Backport](https://modrinth.com/project/vanillabackport) `1.2.2`
+- [Vanity: Core](https://modrinth.com/project/vanity-core) `5.0.3`
 - [Veil Bonk](https://modrinth.com/project/veil-bonk) `1.21.1-0.3.4`
 - [voxy](https://modrinth.com/project/voxy) `0.2.16-beta`
 - [Voxygen](https://modrinth.com/project/voxy-worldgen) `2.4.2`

@@ -56,6 +56,14 @@
 	itemWheels = true
 	#When a tool breaks or the last item of a stack is used, a matching one from your inventory takes its place in your hand.
 	quarkAutoRestock = true
+	#Toolboxes you placed show on the locator bar, even in singleplayer. Requires Vanilla Backport.
+	toolboxLocatorBar = true
+	#While a compass bound to a Lodestone is in your inventory, that Lodestone shows on the locator bar. Requires Vanilla Backport.
+	lodestoneLocatorBar = true
+	#Your pets wearing a Collar Tag show on the locator bar, at their last known spot when far away. Requires Vanilla Backport and Redomesticate.
+	petLocatorBar = true
+	#Horses, donkeys and mules get their own animations for walking, trotting, galloping, jumping and turning.
+	horseGaits = true
 
 [naming]
 	#Auto-generates a random world name on the world creation screen, with a reroll button if Modern World Creation is present.
@@ -82,7 +90,7 @@
 	anvilHideNameField = false
 	#While sleeping, the chat box is replaced by gameplay tips.
 	bedScreenTips = false
-	#Centers the recipe book button under the crafting grid in the inventory screen and keeps it there when the inventory moves.
+	#Shrinks the recipe book button in the inventory screen and moves it next to the sort button.
 	moveRecipeBookButton = true
 	#Click and drag your player model in the inventory to turn it around.
 	inventoryModelRotation = true
@@ -128,6 +136,14 @@
 	honeySuperGlue = false
 	#Holding Shift over an item with durability shows what repairs it, and whether it can still be sharpened on a grindstone.
 	repairMaterialTooltip = true
+	#Chests keep their normal look around Christmas instead of turning into presents.
+	noChristmasChests = false
+	#Trimmed armor items show their trim pattern on the icon instead of one shared trim shape for every pattern. Needs a resource reload (F3+T).
+	armorTrimPatternIcons = true
+	#Trimmed tools show their trim pattern on the item. Needs a resource reload (F3+T).
+	toolTrimIcons = true
+	#Creaking Hearts are surrounded by thick fog, and awake ones drain the color from the world nearby. Requires Vanilla Backport.
+	creakingHeartFog = true
 
 [vista]
 	#Applies performance fixes to Vista's mirror/TV reflection rendering (better culling, better shared-states, re-render throttling). Requires Vista (obviously).
@@ -370,6 +386,16 @@
 	# Default: 100
 	# Range: 10 ~ 200
 	renderScale = 100
+	#Draws fog and morning mist as soft drifting banks that pool in valleys, glow around the sun and change with the biome. Higher quality looks smoother and reaches farther but costs more on weaker graphics cards. Off uses simple flat fog instead.
+	#Allowed Values: OFF, LOW, MEDIUM, HIGH
+	volumetricFog = "HIGH"
+	#How many blocks around a placed Wayward Lantern stay clear of fog and mist. 0 turns it off.
+	# Default: 64
+	# Range: 0 ~ 128
+	waywardLanternFogRadius = 64
+	#The graphics preset last chosen in the video settings. Reset buttons go back to its values.
+	#Allowed Values: POTATO, LOW, MEDIUM, HIGH
+	graphicsPreset = "HIGH"
 
 [ponders]
 	#Building an Iron Golem
