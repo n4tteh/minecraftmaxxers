@@ -65,6 +65,13 @@
     },
     {
         "action": "remove",
+        "items": [
+            "supplementaries:rope"
+        ],
+        "replace_with": "farmersdelight:rope"
+    },
+    {
+        "action": "remove",
         "patterns": [
             "/^valhelsia_structures:(?!explorers_tent$).*/"
         ]

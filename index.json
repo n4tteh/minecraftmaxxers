@@ -1010,7 +1010,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "6fdba255d7c8e9faebad325659d45ff6794c6790"
+      "sha1": "453d4fbf38f615c1b674442a92f03b5d69e072c5"
     },
     {
       "path": "overrides/config/farmersdelight-client.toml",
@@ -1102,7 +1102,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "8b14fb042f800adf103a6db676e2b1b2d947dcf7"
+      "sha1": "29f330d9acf7f16b11e6d81e28c8743c0bd32969"
     },
     {
       "path": "overrides/config/irons_artifice-client.toml",
@@ -1350,7 +1350,7 @@
     },
     {
       "path": "overrides/config/reliable_recipes/generated_removals.json",
-      "sha1": "c0b1cf233d2fb8c643e655431292f5ff0388a35b"
+      "sha1": "1b2caa2de1ce95f5a0779996b70464327fc8bfa1"
     },
     {
       "path": "overrides/config/reliable_recipes/recipe_example.json.disabled",
@@ -1414,7 +1414,7 @@
     },
     {
       "path": "overrides/config/reliable_remover/random.json",
-      "sha1": "c52c301c953a311b132e705418e127d2dc6712c8"
+      "sha1": "45e4660240004af8f3d82e13c6c30a240f6a4cd8"
     },
     {
       "path": "overrides/config/reliable_remover/removal_example.json.disabled",
@@ -2130,7 +2130,7 @@
     },
     {
       "path": "overrides/kubejs/server_scripts/temp.js",
-      "sha1": "c595c08b5f41653506f4e1562a6ef3b4e2fd1b97"
+      "sha1": "5e2e52fbf28a9b288bdafa7ec51756feff3abf28"
     },
     {
       "path": "overrides/kubejs/server_scripts/wolfram.js",

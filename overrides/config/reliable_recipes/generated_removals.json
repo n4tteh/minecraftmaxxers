@@ -49,7 +49,10 @@
       "subterrous:wolfram_chestplate",
       "subterrous:wolfram_leggings",
       "subterrous:wolfram_boots",
-      "subterrous:wolfram_knife"
+      "subterrous:wolfram_knife",
+      "farmersdelight:canvas_from_canvas_rug",
+      "farmersdelight:canvas",
+      "supplementaries:sack"
     ]
   }
 ]
