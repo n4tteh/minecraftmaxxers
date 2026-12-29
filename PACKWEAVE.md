@@ -1,6 +1,6 @@
 # Minecraftmaxxers
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 143 mods (22 dependencies), 9 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 144 mods (22 dependencies), 9 resource packs, 1 shader
 
 ## Contents
 
@@ -9,7 +9,7 @@
 - [All Tutta's Needs](https://modrinth.com/project/alltuttasneeds) `3.4.0`
 - [Alloyed](https://modrinth.com/project/create-alloyed) `3.0.12+1.21.1-neoforge`
 - [Alternate Current](https://modrinth.com/project/alternate-current) `neoforge-mc1.21-1.9.0`
-- [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.7`
+- [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.8`
 - [Another Furniture](https://modrinth.com/project/another-furniture) `4.0.3`
 - [Aquamirae](https://modrinth.com/project/aquamirae) `7.2.13`
 - [Babble](https://modrinth.com/project/babble) `1.21.1-1.0.0`
@@ -17,14 +17,14 @@
 - [Better Cloud Shadows](https://modrinth.com/project/better-cloud-shadows) `1.4.4-1.21.1-neoforge`
 - [Better Days](https://modrinth.com/project/betterdays) `1.21.1-3.3.6.3-NEOFORGE`
 - [Big Brain](https://modrinth.com/project/big-brain) `2.2.10`
-- [Big Water](https://modrinth.com/project/big-water) `1.2.0-neoforge+mc1.21.1`
+- [Big Water](https://modrinth.com/project/big-water) `1.3.0-neoforge+mc1.21.1`
 - [Blocky Leaves](https://modrinth.com/project/blocky-leaves) `1.0.0`
 - [Bosses'Rise](https://modrinth.com/project/bossesrise) `2.1.2`
 - [BSL Shaders](https://modrinth.com/project/bsl-shaders) `10.1.8`
 - [Carry On](https://modrinth.com/project/carry-on) `2.2.8`
 - [Caverns & Chasms](https://modrinth.com/project/caverns-and-chasms) `3.1.2`
 - [Chat Heads](https://modrinth.com/project/chat-heads) `0.15.9`
-- [Cider Core](https://modrinth.com/project/cider-core) `5.4.0+1.21.1`
+- [Cider Core](https://modrinth.com/project/cider-core) `5.6.0+1.21.1`
 - [Cirrus](https://modrinth.com/project/cirrus) `1.4.3`
 - [Cloth Config API](https://modrinth.com/project/cloth-config) `15.0.166+neoforge`
 - [Clutter No More](https://modrinth.com/project/clutternomore) `3.1.7+1.21.1-neoforge`
@@ -49,7 +49,7 @@
 - [Entity Culling](https://modrinth.com/project/entityculling) `1.12.3`
 - [Entity Pin Cushions](https://modrinth.com/project/entity-pin-cushions) `1.0`
 - [Etched](https://modrinth.com/project/etched) `5.1.0`
-- [Every Compat (Wood Good)](https://modrinth.com/project/every-compat) `1.21-2.11.65`
+- [Every Compat (Wood Good)](https://modrinth.com/project/every-compat) `1.21-2.11.66`
 - [Experience Obliterator](https://modrinth.com/project/experience-obliterator) `2.2.0+1.21.1-neoforge`
 - [Exposure](https://modrinth.com/project/exposure) `1.9.21`
 - [Farcr's Better Dirt](https://modrinth.com/project/farcrs-better-dirt) `V1.2`
@@ -59,7 +59,7 @@
 - [Farmer's Delight](https://modrinth.com/project/farmers-delight) `1.21.1-1.3.4`
 - [Featurify - WorldGen Control](https://modrinth.com/project/featurify) `neoforge-2.0.17+mc1.21.1`
 - [FerriteCore](https://modrinth.com/project/ferrite-core) `7.0.3-neoforge`
-- [Field Guide](https://modrinth.com/project/field-guide) `1.27.6+1.21.1-neoforge`
+- [Field Guide](https://modrinth.com/project/field-guide) `2.0.0+1.21.1-neoforge`
 - [Forgified Fabric API](https://modrinth.com/project/forgified-fabric-api) `0.116.15+2.3.6+1.21.1`
 - [Fragmentum](https://modrinth.com/project/fragmentum) `5.6.0`
 - [FTB Essentials (Forge & Fabric)](https://www.curseforge.com/projects/410811) `[NEOFORGE][1.21.1] FTB Essentials 2101.1.10`
@@ -71,7 +71,7 @@
 - [Held Item Tooltips](https://modrinth.com/project/held-item-tooltips) `v21.1.0-1.21.1-NeoForge`
 - [HLScenery - Terrain & Trees](https://modrinth.com/project/hlscenery) `4.3.1`
 - [Horseman](https://modrinth.com/project/horseman) `1.5.15`
-- [ImmediatelyFast](https://modrinth.com/project/immediatelyfast) `1.6.15+1.21.1-neoforge`
+- [ImmediatelyFast](https://modrinth.com/project/immediatelyfast) `1.6.16+1.21.1-neoforge`
 - [Immersive Pillagers](https://modrinth.com/project/immersive-pillagers) `0.1.5+1.21.1`
 - [Incubation](https://modrinth.com/project/incubation) `5.0.2`
 - [Iris Shaders](https://modrinth.com/project/iris) `1.8.14-beta.1+1.21.1-neoforge`
@@ -95,7 +95,7 @@
 - [Modest Magic](https://modrinth.com/project/modest-magic) `1.4.2-1.21.1-neoforge`
 - [Modest Masonry](https://modrinth.com/project/modest-masonry) `0.3.0-1.21.1`
 - [Modest Mining](https://modrinth.com/project/modest-mining) `1.6.1-1.21.1`
-- [Modulation](https://modrinth.com/project/modulation) `5.0.1+1.21.1-neoforge`
+- [Modulation](https://modrinth.com/project/modulation) `5.0.3+1.21.1-neoforge`
 - [More Culling](https://modrinth.com/project/moreculling) `1.0.11`
 - [Neo Enchant+](https://modrinth.com/project/neoenchant) `5.14.0`
 - [Nethermore](https://modrinth.com/project/nethermore) `1.2.0`
@@ -104,7 +104,7 @@
 - [Nirvana](https://modrinth.com/project/nirvana-mod) `2.0.11`
 - [NoFun DnT](https://modrinth.com/project/nofun-dnt) `1.1+mod`
 - [Not Enough Animations](https://modrinth.com/project/not-enough-animations) `1.12.8`
-- [Offgrid](https://modrinth.com/project/offgrid) `1.0.7+1.21.1-neoforge`
+- [Offgrid](https://modrinth.com/project/offgrid) `2.0.0+1.21.1-neoforge`
 - [Particle Core](https://modrinth.com/project/particle-core) `0.3.3+1.21+neoforge`
 - [Particle Interactions](https://modrinth.com/project/particle-interactions) `0.4.1`
 - [Particle Rain](https://modrinth.com/project/particle-rain) `v4.0.5+1.21.1-neoforge`
@@ -113,17 +113,18 @@
 - [playerAnimator](https://modrinth.com/project/playeranimator) `2.0.4+1.21.1-forge`
 - [quick pack](https://modrinth.com/project/quick-pack) `neoforge-1.5.2+1.21.1`
 - [Raised](https://modrinth.com/project/raised) `NeoForge-1.21.1-6.0.3`
-- [Reconnectible Chains](https://modrinth.com/project/reconnectible-chains) `2.7.0+1.21.1-neoforge`
+- [Reconnectible Chains](https://modrinth.com/project/reconnectible-chains) `3.0.0+1.21.1-neoforge`
 - [Redelight-map](https://modrinth.com/project/redelight-map) `1.3.0+1.20.5-1.21.1-neoforge`
 - [Reliable Advancements](https://modrinth.com/project/reliable-advancements) `6.4.0+1.21.1-neoforge`
 - [Reliable Backpacks](https://modrinth.com/project/reliable-backpacks) `1.10.0-1.21.1-neoforge`
 - [Reliable EMI (REMI)](https://modrinth.com/project/reliable-emi) `4.10.0-1.21.1-neoforge`
 - [Reliable Gliders](https://modrinth.com/project/reliable-gliders) `2.2.3+1.21.1-neoforge`
-- [Reliable Recipes](https://modrinth.com/project/reliable-recipes) `3.9.1+1.21.1-neoforge`
-- [Reliable Remover](https://modrinth.com/project/reliable-remover) `3.10.1+1.21.1-neoforge`
+- [Reliable Recipes](https://modrinth.com/project/reliable-recipes) `4.0.0+1.21.1-neoforge`
+- [Reliable Remover](https://modrinth.com/project/reliable-remover) `4.0.0+1.21.1-neoforge`
 - [Reliable Replacer](https://modrinth.com/project/reliable-replacer) `1.10.0+1.21.1-neoforge`
 - [Restless Legions](https://modrinth.com/project/restless-legions) `1.0.1`
-- [Roxy](https://modrinth.com/project/roxy) `0.4.2.1-neoforge+mc1.21.1`
+- [Roxy](https://modrinth.com/project/roxy) `0.5.1+1.21.1-neoforge`
+- [Shield Expansion](https://modrinth.com/project/shield-expansion) `1.4.3`
 - [Showcase Item](https://modrinth.com/project/showcase-item) `1.21.1-1.1.1`
 - [Shutter Up!](https://modrinth.com/project/shutter-up) `2.0.0-1.21.1-neoforge`
 - [Simple Nicknames](https://modrinth.com/project/simple-nicknames) `1.21.1-neoforge-0.10.0`
@@ -139,7 +140,7 @@
 - [Structurify - Structure Control](https://modrinth.com/project/structurify) `neoforge-2.0.43+mc1.21.1`
 - [Subterrous](https://modrinth.com/project/subterrous) `1.0.2`
 - [Subtle Name Tags](https://modrinth.com/project/subtle-name-tags) `0.3`
-- [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-4.1.9`
+- [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-4.1.10`
 - [Teal Lib](https://modrinth.com/project/teallib) `1.3.teal`
 - [Tolerable Creeper Overhaul Retexture](https://modrinth.com/project/tolerable-creeper-overhaul-retexture) `1`
 - [Tolerable Creepers](https://modrinth.com/project/tolerable-creepers) `2.3.0-1.21.1-neoforge`

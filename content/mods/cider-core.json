@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "Fg6qWws8",
       "slug": "cider-core",
-      "versionId": "RkWU4DJP",
-      "versionNumber": "5.4.0+1.21.1",
-      "filename": "spicedcider-5.4.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/Fg6qWws8/versions/RkWU4DJP/spicedcider-5.4.0.jar",
-      "sha1": "264c48c03e8f5b0ca1f4b571a7d2a2af4e00f42a",
-      "sha512": "de37c6a1b38e035e51fc15ad53cfcbd3a6697cd8046f60e97a8cc6eef5d1d591b04a99991aa578154b6fe916720cadadbe731fcca30f5b63e7b403231bcbbff0",
-      "fileSize": 20558311
+      "versionId": "gt9wk4f9",
+      "versionNumber": "5.6.0+1.21.1",
+      "filename": "spicedcider-5.6.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Fg6qWws8/versions/gt9wk4f9/spicedcider-5.6.0.jar",
+      "sha1": "b82e283b8eec4d99a341e699911d4f3c80dc3f25",
+      "sha512": "e0d6fcf6e72b4b10f453ed9a591a9e6495f2121c171516cbcd161bd23ef3a0da800ae27f85896c8241bcb2811f5cbafd2ca377dfac925e737c696be1caa88008",
+      "fileSize": 20854393
     }
   },
   "dependents": [],

@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "5pzBXDS3",
       "slug": "reconnectible-chains",
-      "versionId": "UAITuNsU",
-      "versionNumber": "2.7.0+1.21.1-neoforge",
-      "filename": "connectiblechains-2.7.0+1.21.1-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/5pzBXDS3/versions/UAITuNsU/connectiblechains-2.7.0%2B1.21.1-neoforge.jar",
-      "sha1": "9949a98b6a0e435381424d79880e4420c9cd442b",
-      "sha512": "c4b85a38689a737afa655372b5328648b0c64a25ae45f2ca3c4424157b600f9ebc8070696cfc17812920b8f5222d3ee72c4015bb30415cbb63f89ed00cc26bac",
-      "fileSize": 315817
+      "versionId": "KoqllXiZ",
+      "versionNumber": "3.0.0+1.21.1-neoforge",
+      "filename": "connectiblechains-3.0.0+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/5pzBXDS3/versions/KoqllXiZ/connectiblechains-3.0.0%2B1.21.1-neoforge.jar",
+      "sha1": "ac8fae440c5b33d2c063ede5f6af43316fcf7255",
+      "sha512": "dd181cfb4542781579f3e648f9b711e72ac37a979912ce340186882124dee1abd4daba5834ebb2e357f4f37268be13fc1ad8628d9948e3a61c2667c62e28949a",
+      "fileSize": 317011
     }
   },
   "dependents": [],

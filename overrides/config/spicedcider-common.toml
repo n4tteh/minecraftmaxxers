@@ -37,18 +37,8 @@
 	sittingStaminaRegen = false
 	#Eating never restores Modest Meals stamina directly, and food tooltips and the HUD preview stop showing it. Food can still give stamina effects. Requires Modest Meals.
 	noFoodStamina = false
-	#Turns off Modest Meals' build-your-own meals. Dishes that were made as meals go back to their own recipes. Requires Modest Meals and a world reload.
-	noDynamicMeals = false
 	#Foods sorted into tiers (Ingredient, Processed, Prepared, Meal) heal a set amount at a set speed and give one bonus effect, scaled by tier. Needs config/spicedcider/food_tiers.json and the tier item tags. Requires Modest Meals.
 	foodTiers = false
-	#Healing food can't be eaten while your health plus the healing still being digested would reach your max health. Requires Modest Meals.
-	foodOvereatingCap = false
-	#An ingredient never adds less health to a Modest Meals meal than it heals when eaten on its own. Requires Modest Meals.
-	mealIngredientsKeepHealth = false
-	#Percentage of Farmer's Delight Nourishment duration kept when Modest Meals turns it into stamina nourishment, in tooltips too. Requires Modest Meals and Farmer's Delight.
-	# Default: 100
-	# Range: 1 ~ 100
-	nourishmentDurationPercent = 100
 	#The shortest time in ticks a Modest Mining forge recipe can take. Faster recipes are slowed to this. 0 keeps every recipe at its own time.
 	# Default: 0
 	# Range: 0 ~ 2400
@@ -107,6 +97,8 @@
 	nirvanaHighCreepers = true
 	#Using an armor stand with an empty hand opens its posing screen, no sneaking needed.
 	armorStandEmptyHandMenu = false
+	#Mortars only mix dry ingredients and no longer catch drips. Use a Basin for anything with fluids. Requires Create and Manual Labour.
+	dryMortars = false
 
 [features]
 	#Combine a named name tag with an item in the crafting grid to rename it. Takes effect after /reload.
@@ -199,6 +191,8 @@
 	smallZebraHerds = true
 	#Small flowers stack up to four to a block: use a flower on the same kind to add another. Wild flowers generate in clusters of one to four.
 	flowerClusters = true
+	#Parrying with a shield plays a ringing deflect sound and throws sparks.
+	parryEffects = true
 
 	[features.gameplay]
 		#Using a bladed tool or weapon on a grindstone sharpens it once, giving it 20% more max durability.
@@ -345,6 +339,8 @@
 		wrenchConnections = true
 		#Supplementaries Keys can lock chests and Create Item Vaults. Players without the key can't open them, but automation still works. Requires Supplementaries.
 		keyLockContainers = true
+		#Braziers and pyres are placed unlit and need to be lit like campfires.
+		unlitBraziers = false
 
 	[features.voidWater]
 		#Fluids at the bottom of the world spill into the void as fading trails you can swim in. Takes effect when a world is next loaded.
@@ -423,7 +419,7 @@
 		frequentValleyGhasts = true
 
 	[features.horses]
-		#Every horse, donkey and mule gets the same speed and jump strength for its kind instead of random ones. Applies to entities in the spicedcider:static_horse_stats tag.
+		#Every horse, donkey and mule gets the same speed, jump strength and health for its kind instead of random ones. Applies to entities in the spicedcider:static_horse_stats tag.
 		staticHorseStats = true
 		#Movement speed given to every horse when Fixed Horse Stats is on. 0.3375 is the fastest a vanilla horse can be.
 		# Default: 0.3375
@@ -451,6 +447,18 @@
 		staticMuleJump = 0.5
 		#Ridden horses are steered with left and right, so looking around no longer turns them. They turn gradually, trot by default and gallop while you sprint. Holding jump while standing still makes them rear. Horses standing around no longer turn at random.
 		realisticHorses = true
+		#Max health given to every horse when Fixed Horse Stats is on. Vanilla ranges from 15 to 30.
+		# Default: 30.0
+		# Range: 1.0 ~ 100.0
+		staticHorseHealth = 30.0
+		#Max health given to every donkey when Fixed Horse Stats is on. Vanilla ranges from 15 to 30.
+		# Default: 30.0
+		# Range: 1.0 ~ 100.0
+		staticDonkeyHealth = 30.0
+		#Max health given to every mule when Fixed Horse Stats is on. Vanilla ranges from 15 to 30.
+		# Default: 30.0
+		# Range: 1.0 ~ 100.0
+		staticMuleHealth = 30.0
 
 	[features.wind]
 		#Wind that shifts through the day, picks up in storms and moves particles, clouds and hanging blocks. Adds /wind. Requires a restart.
