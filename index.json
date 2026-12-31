@@ -1010,7 +1010,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "453d4fbf38f615c1b674442a92f03b5d69e072c5"
+      "sha1": "96b16cbc9228ae5821ca681cfc2d84958b7f0c50"
     },
     {
       "path": "overrides/config/farmersdelight-client.toml",
@@ -1046,7 +1046,7 @@
     },
     {
       "path": "overrides/config/ftbessentials.snbt",
-      "sha1": "56f2df521e763ec37b09c480b3c1fad6266300e0"
+      "sha1": "caeb98253a847f4a90227033e2ae3380f79cd944"
     },
     {
       "path": "overrides/config/ftblibrary-client.snbt",
@@ -1102,7 +1102,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "29f330d9acf7f16b11e6d81e28c8743c0bd32969"
+      "sha1": "fdf276a51494b304b6cf98849ecdc21bd0f45245"
     },
     {
       "path": "overrides/config/irons_artifice-client.toml",
@@ -2090,7 +2090,7 @@
     },
     {
       "path": "overrides/defaultconfigs/ftbessentials-server.snbt",
-      "sha1": "ed02540f4ec4c6983ddbb120f504e79cdebef0ce"
+      "sha1": "58a5345d43f43c53caf707c5be48f94389bfdb89"
     },
     {
       "path": "overrides/icon.png",

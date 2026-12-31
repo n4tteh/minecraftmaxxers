@@ -91,13 +91,8 @@
 	# Teleportation-related settings
 	teleportation: {
 		
-		back: {
-			warmup: 5
-		}
-		
 		home: {
 			cooldown: 30
-			warmup: 5
 		}
 		
 		playerspawn: {
@@ -112,17 +107,12 @@
 			enabled: false
 		}
 		
-		tpa: {
-			warmup: 5
-		}
-		
 		tpl: {
 			enabled: false
 		}
 		
 		warp: {
 			cooldown: 30
-			warmup: 5
 		}
 	}
 }
