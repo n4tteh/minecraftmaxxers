@@ -23,3 +23,4 @@ config/sound_physics_remastered/sound_rates.properties
 config/sound_physics_remastered/soundphysics.properties
 config/fabric/indigo-renderer.properties#always-tesselate-blocks
 config/iris.properties#allowUnknownShaders
+!options.txt#tutorialStep

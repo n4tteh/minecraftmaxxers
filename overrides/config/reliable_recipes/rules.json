@@ -2,5 +2,32 @@
     {
         "action": "remove_recipe",
         "type": "alloyed:forging"
+    },
+    {
+        "action": "set_repair_material",
+        "target": [
+            "minecraft:netherite_shovel",
+            "minecraft:netherite_pickaxe",
+            "minecraft:netherite_axe",
+            "minecraft:netherite_hoe",
+            "manual_labour:netherite_hammer",
+            "minecraft:netherite_sword",
+            "minecraft:netherite_spear",
+            "modestmining:netherite_javelin",
+            "minecraft:netherite_helmet",
+            "minecraft:netherite_chestplate",
+            "minecraft:netherite_leggings",
+            "minecraft:netherite_boots",
+            "minecraft:netherite_horse_armor",
+            "create:netherite_backtank",
+            "create:netherite_diving_helmet",
+            "create:netherite_diving_boots",
+            "irons_spellbooks:netherite_mage_helmet",
+            "irons_spellbooks:netherite_mage_chestplate",
+            "irons_spellbooks:netherite_mage_leggings",
+            "irons_spellbooks:netherite_mage_boots",
+            "farmersdelight:netherite_knife"
+        ],
+        "material": "minecraft:netherite_scrap"
     }
 ]

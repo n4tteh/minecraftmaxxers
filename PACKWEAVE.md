@@ -1,6 +1,6 @@
 # Minecraftmaxxers
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 144 mods (22 dependencies), 9 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 145 mods (22 dependencies), 9 resource packs, 1 shader
 
 ## Contents
 
@@ -22,7 +22,7 @@
 - [Bosses'Rise](https://modrinth.com/project/bossesrise) `2.1.2`
 - [BSL Shaders](https://modrinth.com/project/bsl-shaders) `10.1.8`
 - [Carry On](https://modrinth.com/project/carry-on) `2.2.8`
-- [Caverns & Chasms](https://modrinth.com/project/caverns-and-chasms) `3.1.2`
+- [Caverns & Chasms](https://modrinth.com/project/caverns-and-chasms) `3.1.3`
 - [Chat Heads](https://modrinth.com/project/chat-heads) `0.15.9`
 - [Cider Core](https://modrinth.com/project/cider-core) `5.6.0+1.21.1`
 - [Cirrus](https://modrinth.com/project/cirrus) `1.4.3`
@@ -72,7 +72,7 @@
 - [HLScenery - Terrain & Trees](https://modrinth.com/project/hlscenery) `4.3.1`
 - [Horseman](https://modrinth.com/project/horseman) `1.5.15`
 - [ImmediatelyFast](https://modrinth.com/project/immediatelyfast) `1.6.16+1.21.1-neoforge`
-- [Immersive Pillagers](https://modrinth.com/project/immersive-pillagers) `0.1.5+1.21.1`
+- [Immersive Pillagers](https://modrinth.com/project/immersive-pillagers) `0.1.6+1.21.1`
 - [Incubation](https://modrinth.com/project/incubation) `5.0.2`
 - [Iris Shaders](https://modrinth.com/project/iris) `1.8.14-beta.1+1.21.1-neoforge`
 - [Iris Veil Compat](https://modrinth.com/project/iris-veil-compat) `1.21.1+0.4.0-alpha`
@@ -89,7 +89,7 @@
 - [Luki's Grand Capitals](https://modrinth.com/project/lukis-grand-capitals) `1.1.3+mod`
 - [Luki's Strongholds](https://modrinth.com/project/lukis-strongholds) `v1.0+mod`
 - [Luki's Woodland Mansions](https://modrinth.com/project/lukis-woodland-mansions) `v1.0+mod`
-- [Manual Labour](https://modrinth.com/project/manual-labour) `2.8.3-1.21.1`
+- [Manual Labour](https://modrinth.com/project/manual-labour) `2.9.0-1.21.1`
 - [Meek's Stylized Water](https://modrinth.com/project/meeks-stylized-water) `1.0`
 - [ModernFix](https://modrinth.com/project/modernfix) `5.29.2+mc1.21.1`
 - [Modest Magic](https://modrinth.com/project/modest-magic) `1.4.2-1.21.1-neoforge`
@@ -104,7 +104,7 @@
 - [Nirvana](https://modrinth.com/project/nirvana-mod) `2.0.11`
 - [NoFun DnT](https://modrinth.com/project/nofun-dnt) `1.1+mod`
 - [Not Enough Animations](https://modrinth.com/project/not-enough-animations) `1.12.8`
-- [Offgrid](https://modrinth.com/project/offgrid) `2.0.0+1.21.1-neoforge`
+- [Offgrid](https://modrinth.com/project/offgrid) `2.0.1+1.21.1-neoforge`
 - [Particle Core](https://modrinth.com/project/particle-core) `0.3.3+1.21+neoforge`
 - [Particle Interactions](https://modrinth.com/project/particle-interactions) `0.4.1`
 - [Particle Rain](https://modrinth.com/project/particle-rain) `v4.0.5+1.21.1-neoforge`
@@ -136,12 +136,13 @@
 - [Sound Physics Remastered](https://modrinth.com/project/sound-physics-remastered) `neoforge-1.21.1-1.5.5`
 - [Spawn](https://modrinth.com/project/spawn-mod) `4.0.8`
 - [Spelunkery](https://modrinth.com/project/spelunkery) `1.21.1-0.4.5`
-- [Stormie's Spiders](https://modrinth.com/project/stormies-spiders) `3.3.3-neoforge`
+- [Stormie's Spiders](https://modrinth.com/project/stormies-spiders) `3.3.4-neoforge`
 - [Structurify - Structure Control](https://modrinth.com/project/structurify) `neoforge-2.0.43+mc1.21.1`
 - [Subterrous](https://modrinth.com/project/subterrous) `1.0.2`
 - [Subtle Name Tags](https://modrinth.com/project/subtle-name-tags) `0.3`
 - [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-4.1.10`
 - [Teal Lib](https://modrinth.com/project/teallib) `1.3.teal`
+- [TMRV Updated](https://www.curseforge.com/projects/1727144) `TooManyRecipeViewers 0.9.4 (NeoForge 1.21.1)`
 - [Tolerable Creeper Overhaul Retexture](https://modrinth.com/project/tolerable-creeper-overhaul-retexture) `1`
 - [Tolerable Creepers](https://modrinth.com/project/tolerable-creepers) `2.3.0-1.21.1-neoforge`
 - [Tree Physics](https://modrinth.com/project/tree-physics) `neoforge-2.4`

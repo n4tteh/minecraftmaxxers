@@ -1,0 +1,22 @@
+{
+  "name": "TMRV Updated",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1727144",
+      "slug": "tmrv-updated",
+      "versionId": "9600357",
+      "versionNumber": "TooManyRecipeViewers 0.9.4 (NeoForge 1.21.1)",
+      "filename": "toomanyrecipeviewers-0.9.4-mc.21.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9600/357/toomanyrecipeviewers-0.9.4-mc.21.1.jar",
+      "sha1": "b0f5b0a8defeb63528f048c9071d1e8e628acdc0",
+      "fileSize": 1843232
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}
